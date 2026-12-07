@@ -485,6 +485,8 @@ export default function EVBatteryExpertWebsite() {
             <a href={`mailto:${profile.email}`} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">Email</a>
             <a href={profile.calendly} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">Call</a>
             <a href={profile.linkedIn} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">LinkedIn</a>
+            <a href="/privacy.html" className="px-2 py-2 text-slate-500 hover:text-sky-700">Privacy</a>
+            <button type="button" onClick={() => window.amaShowConsent && window.amaShowConsent()} className="px-2 py-2 text-slate-500 hover:text-sky-700">Cookie settings</button>
           </div>
         </div>
       </footer>

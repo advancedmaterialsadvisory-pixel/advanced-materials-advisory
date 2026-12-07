@@ -1,6 +1,26 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <!-- Google Analytics 4 (Google tag GTM-NCSPSTWH) with Consent Mode v2.
+       Default = denied: no analytics cookies are set until the visitor accepts in the cookie banner. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      wait_for_update: 500
+    });
+    try {
+      if (localStorage.getItem('ama-consent') === 'granted') {
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+    } catch (e) {}
+    gtag('js', new Date());
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NCSPSTWH"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -104,5 +124,34 @@
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+
+    <!-- Cookie consent banner (plain JS, outside the React root) -->
+    <div id="ama-consent" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden
+      style="position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;background:#0f172a;color:#f1f5f9;border-radius:16px;padding:18px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif">
+      <p style="margin:0 0 12px">This site uses Google Analytics to understand how visitors use it. Analytics cookies are only set if you accept. You can change your choice any time via "Cookie settings" in the footer. <a href="/privacy.html" style="color:#7dd3fc;text-decoration:underline">Privacy notice</a></p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end">
+        <button type="button" id="ama-consent-decline" style="cursor:pointer;border:1px solid #64748b;background:transparent;color:#f1f5f9;border-radius:999px;padding:8px 18px;font-weight:600">Decline</button>
+        <button type="button" id="ama-consent-accept" style="cursor:pointer;border:0;background:#0284c7;color:#fff;border-radius:999px;padding:8px 18px;font-weight:600">Accept</button>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var box = document.getElementById('ama-consent');
+        function save(v) { try { localStorage.setItem('ama-consent', v); } catch (e) {} }
+        function choice() { try { return localStorage.getItem('ama-consent'); } catch (e) { return null; } }
+        document.getElementById('ama-consent-accept').onclick = function () {
+          save('granted');
+          gtag('consent', 'update', { analytics_storage: 'granted' });
+          box.hidden = true;
+        };
+        document.getElementById('ama-consent-decline').onclick = function () {
+          save('denied');
+          gtag('consent', 'update', { analytics_storage: 'denied' });
+          box.hidden = true;
+        };
+        window.amaShowConsent = function () { box.hidden = false; };
+        if (!choice()) box.hidden = false;
+      })();
+    </script>
   </body>
 </html>
