@@ -1,0 +1,26 @@
+# Advanced Materials Advisory
+
+> Independent technical-commercial advisory by Darek Swidron for automotive OEMs, Tier-1 suppliers and advanced material suppliers. Focus: adhesives, sealants, functional tapes, spacers, potting, thermal interface materials and composites for EV battery packs, automotive body-in-white (BIW), ADAS and vehicle electronics, EV charging, power electronics and battery energy storage systems (BESS), across EMEA.
+
+Darek Swidron has 25+ years of international commercial leadership in adhesives, sealants, tapes and advanced materials, with a focus on OEM, Tier-1, e-mobility and EV battery applications. Based in Germany (Lower Saxony), serving clients across Europe and EMEA.
+
+Services: material and application fit mapping, supplier and customer landscape, technical-commercial positioning, EMEA market entry for material suppliers, and support with OEM/Tier-1 material qualification. Flagship offer: a fixed-scope "Advanced Materials Market & Application Sprint" (starting around EUR 1,500-2,500 depending on scope).
+
+Contact: advanced.materials.advisory@gmail.com · LinkedIn: https://www.linkedin.com/in/darek-swidron/ · Book a call: https://calendly.com/advanced-materials-advisory/30min
+
+## Main pages
+
+- [Home](https://advanced-materials-advisory.com/): services, applications, material expertise and contact
+- [Insights](https://advanced-materials-advisory.com/insights/): expert Q&A articles on adhesives and EV battery materials
+
+## Insights
+
+- [How do you choose a structural adhesive for an EV battery pack?](https://advanced-materials-advisory.com/insights/structural-adhesives-ev-battery-packs/): PU, epoxy, MMA and silicone compared; requirements to define; common mistakes
+- [Thermal gap fillers vs thermally conductive adhesives in EV batteries](https://advanced-materials-advisory.com/insights/thermal-gap-fillers-vs-thermal-adhesives-ev-batteries/): when to use each and how to compare beyond W/m·K
+- [Adhesive bonding vs mechanical fastening in EV battery packs](https://advanced-materials-advisory.com/insights/adhesive-bonding-vs-mechanical-fastening-battery-packs/): weight, sealing, crash, process and serviceability trade-offs
+- [How adhesive qualification with automotive OEMs and Tier-1s works](https://advanced-materials-advisory.com/insights/adhesive-qualification-automotive-oem-tier-1/): stages from screening to PPAP, IMDS and series supply
+
+## Optional
+
+- [Impressum](https://advanced-materials-advisory.com/impressum.html)
+- [Privacy notice](https://advanced-materials-advisory.com/privacy.html)
