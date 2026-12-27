@@ -1,4 +1,5 @@
 import React from "react";
+import { insights } from "../content/insights.mjs";
 
 const profile = {
   name: "Darek Swidron",
@@ -213,6 +214,7 @@ export default function EVBatteryExpertWebsite() {
             <a href="#applications" className="hover:text-slate-950">Applications</a>
             <a href="#materials" className="hover:text-slate-950">Materials</a>
             <a href="#process" className="hover:text-slate-950">Process</a>
+            <a href="/insights/" className="hover:text-slate-950">Insights</a>
             <a href="#contact" className="hover:text-slate-950">Contact</a>
           </nav>
           <div className="flex flex-none flex-col gap-2">
@@ -460,6 +462,26 @@ export default function EVBatteryExpertWebsite() {
           </div>
         </section>
 
+        <section id="insights" className="bg-slate-100 py-14 sm:py-20">
+          <div className="mx-auto max-w-7xl px-4 sm:px-5 lg:px-8">
+            <div className="max-w-3xl">
+              <SectionLabel>Insights</SectionLabel>
+              <h2 className="text-3xl font-black tracking-tight sm:text-4xl md:text-5xl">Expert answers on adhesives and EV battery materials</h2>
+              <p className="mt-5 text-base leading-8 text-slate-700 sm:text-lg">Practical answers to the questions engineers, buyers and material suppliers ask most often.</p>
+            </div>
+            <div className="mt-10 grid gap-5 sm:grid-cols-2">
+              {insights.map((item) => (
+                <a key={item.slug} href={`/insights/${item.slug}/`} className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:p-6">
+                  <h3 className="text-base font-black sm:text-lg">{item.question}</h3>
+                  <p className="mt-3 text-sm leading-7 text-slate-700">{item.description}</p>
+                  <p className="mt-4 text-sm font-semibold text-sky-700">Read the answer →</p>
+                </a>
+              ))}
+            </div>
+            <p className="mt-8"><a href="/insights/" className="text-sm font-semibold text-sky-700 hover:text-sky-900">All insights →</a></p>
+          </div>
+        </section>
+
         <section id="contact" className="bg-white py-14 sm:py-20">
           <div className="mx-auto max-w-5xl px-4 text-center sm:px-5 lg:px-8">
             <SectionLabel>Contact</SectionLabel>
@@ -485,6 +507,7 @@ export default function EVBatteryExpertWebsite() {
             <a href={`mailto:${profile.email}`} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">Email</a>
             <a href={profile.calendly} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">Call</a>
             <a href={profile.linkedIn} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">LinkedIn</a>
+            <a href="/insights/" className="px-2 py-2 text-slate-500 hover:text-sky-700">Insights</a>
             <a href="/impressum.html" className="px-2 py-2 text-slate-500 hover:text-sky-700">Impressum</a>
             <a href="/privacy.html" className="px-2 py-2 text-slate-500 hover:text-sky-700">Privacy</a>
             <button type="button" onClick={() => window.amaShowConsent && window.amaShowConsent()} className="px-2 py-2 text-slate-500 hover:text-sky-700">Cookie settings</button>
