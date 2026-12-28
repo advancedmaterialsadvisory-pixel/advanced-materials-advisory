@@ -27,6 +27,15 @@ export const METHODS = {
   none: { group: null, text: 'Test method not stated in the source' },
 }
 
+// Numbers that the maker itself describes as the same tape with another liner.
+// 3M: "(P) or (F) after the product number designates that both a paper and film liner
+// product version are available" (VHB technical data) and, for RP+, products of the family
+// vary "in thickness and liner type". Other entries in a tape's `aliases` are only for the search.
+export const LINER_VERSIONS = [
+  { brand: '3m', number: /^(49\d\dF|RP\d\dF)$/, liner: 'film' },
+  { brand: '3m', number: /^(59\d\dP|RP\+\d{3}GP)$/, liner: 'paper' },
+]
+
 const CHECKED = '2026-12-28'
 const M = 'https://multimedia.3m.com/mws/media/'
 const src = (title, url, date, method = 'none') => ({ title, url, date, method, checked: CHECKED })
@@ -128,7 +137,7 @@ const threeM = [
     ['RP+160GF', 1.6, 'Grey', 56, 750, 680, 230, 121, 705, ['RP+160GP', 'RP+160'], 'rp160'],
     ['RP+230GF', 2.3, 'Grey', _, _, _, 230, 121, 705, ['RP+230GP', 'RP+230']],
   ]),
-  ...family({ brand: '3m', family: 'Max family', foam: 'firm', surfaces: 'h', source: 'max110' }, [
+  ...family({ brand: '3m', family: 'Max family', foam: 'firm', surfaces: 'h', source: 'max110', note: 'Made to be used with the 3M VHB Tape Max Promoter.' }, [
     ['Max-060GF', 0.6, 'Grey', 69, 2200, 3200, 180, 121, 870, ['Max-060'], 'max060'],
     ['Max-110GF', 1.1, 'Grey', 92, 1900, 2700, 180, 121, 850, ['Max-110'], 'max110'],
     ['Max-160GF', 1.6, 'Grey', 111, 1700, 2400, 180, 121, 830, ['Max-160'], 'max160'],
@@ -222,12 +231,13 @@ const threeM = [
     ['86425', 0.25, 'Black', _, _, _, _, _, _],
     ['86430', 0.3, 'Black', _, _, _, _, _, _],
   ]),
-  ...family({ brand: '3m', family: 'Y-4825K series', foam: null, surfaces: 'hm', region: 'Korea and Japan', source: 'y4825', note: 'Temperature limits come from the Korean dealer list.' }, [
-    ['Y-4825K-04', 0.4, 'White', 24, 760, 1560, 120, 90, 780],
-    ['Y-4825K-06', 0.6, 'White', 30, 730, 1530, 120, 90, 780],
-    ['Y-4825K-08', 0.8, 'White', 38, 720, 1510, 120, 90, 780],
-    ['Y-4825K-12', 1.2, 'White', 52, 620, 1290, 120, 90, 780],
-    ['Y-4825K-20', 2.0, 'White', 53, 530, 870, 120, 90, 780],
+  ...family({ brand: '3m', family: 'Y-4825K series', foam: null, surfaces: 'hm', region: 'Korea and Japan', source: 'y4825', note: 'Temperature limits, where given, come from the Korean dealer list.' }, [
+    ['Y-4825P-02', 0.2, 'White', 17, 890, 1600, _, _, 780],
+    ['Y-4825K-04', 0.4, 'White', 24, 760, 1560, 120, 90, 780, ['Y-4825F-04']],
+    ['Y-4825K-06', 0.6, 'White', 30, 730, 1530, 120, 90, 780, ['Y-4825F-06']],
+    ['Y-4825K-08', 0.8, 'White', 38, 720, 1510, 120, 90, 780, ['Y-4825F-08']],
+    ['Y-4825K-12', 1.2, 'White', 52, 620, 1290, 120, 90, 780, ['Y-4825F-12']],
+    ['Y-4825K-20', 2.0, 'White', 53, 530, 870, 120, 90, 780, ['Y-4825F-20']],
   ]),
   ...family({ brand: '3m', family: 'Y-4180 series', foam: null, surfaces: 'hm', region: 'Japan', source: 'y4180' }, [
     ['Y-4180-04', 0.4, 'Grey', 20, 730, 1610, _, _, 650],

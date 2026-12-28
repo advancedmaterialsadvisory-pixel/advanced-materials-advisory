@@ -1,9 +1,12 @@
 // Matching rules for the tape finder. No page code, so that an app can reuse them.
 // All rule settings are in RULES: change a number there to change the results.
-import { METHODS, SOURCES } from './tapes.js'
+import { LINER_VERSIONS, METHODS, SOURCES } from './tapes.js'
 
 export const RULES = {
-  maxResults: 3,
+  maxResults: 5,
+  // Tapes of ONE maker count as "same or nearly the same values" when the thickness and the
+  // long-term temperature are equal and the other values differ by no more than this share.
+  siblings: { strength: 0.12, density: 0.05, thickness: 0.02 },
   // A tape outside this thickness window is never shown.
   thickness: { share: 0.35, min: 0.15, minThin: 0.05, thinBelow: 0.4, points: 40 },
   // `uncertain` is a fixed deduction when the test methods differ, so that a tape
@@ -24,6 +27,8 @@ export const RULES = {
   // Points left out of 100.
   close: 75,
   show: 45,
+  // Results after the third one must be better than this, so that the list is not filled up.
+  showExtra: { after: 3, points: 55 },
 }
 
 const FOAM = ['firm', 'medium', 'soft']
@@ -154,6 +159,43 @@ function compare(own, other) {
   return { tape: other, points, level, good, watch }
 }
 
+// Numbers of the same tape with another liner, as stated by the maker.
+export const linerVersions = (t) =>
+  t.aliases.flatMap((number) => LINER_VERSIONS.filter((v) => v.brand === t.brand && v.number.test(number)).map((v) => ({ number, liner: v.liner })))
+
+const SIBLING_VALUES = [['peel', 'peel', 'N/cm'], ['tensile', 'tensile', 'kPa'], ['shear', 'shear', 'kPa'], ['tShort', 'short-term limit', '°C']]
+const SURFACE_NAMES = { h: 'metal and glass', m: 'ABS, PC and acrylic', l: 'PP and TPO' }
+
+// Other tapes of the same maker with the same or nearly the same data sheet values.
+// This compares published values only. It does not prove that the tapes are identical.
+export function siblings(tapes, own) {
+  const limit = RULES.siblings
+  const near = (a, b, share) => a !== null && b !== null && Math.abs(a - b) <= share * Math.max(a, b)
+  return tapes
+    .filter((t) =>
+      t !== own && t.brand === own.brand && t.type === own.type && sameMethod(t, own) &&
+      Math.abs(t.thickness - own.thickness) <= limit.thickness && t.tLong !== null && t.tLong === own.tLong &&
+      ['peel', 'tensile', 'shear'].every((k) => near(t[k], own[k], limit.strength)) && near(t.density, own.density, limit.density) &&
+      ['clear', 'flameRetardant', 'automotive', 'pet'].every((k) => Boolean(t[k]) === Boolean(own[k])))
+    .map((tape) => {
+      const differences = []
+      if (tape.colour !== own.colour) differences.push(`colour ${tape.colour.toLowerCase()}`)
+      let same = true
+      for (const [key, name, unit] of SIBLING_VALUES) {
+        if (tape[key] === own[key]) continue
+        same = false
+        differences.push(`${name} ${tape[key] ?? 'not stated'}${tape[key] === null ? '' : ` ${unit}`} instead of ${own[key] ?? 'not stated'}`)
+      }
+      for (const [s, name] of Object.entries(SURFACE_NAMES)) {
+        if (has(tape, s) !== has(own, s)) differences.push(`${has(tape, s) ? 'also' : 'not'} listed for ${name}`)
+      }
+      if (Boolean(tape.plasticizer) !== Boolean(own.plasticizer)) differences.push(tape.plasticizer ? 'also listed for soft PVC' : 'not listed for soft PVC')
+      if (tape.family !== own.family) differences.push(`sold in the ${tape.family.replace(/ family/, '')} range`)
+      return { tape, same, differences }
+    })
+    .sort((a, b) => b.same - a.same || a.tape.number.localeCompare(b.tape.number))
+}
+
 const EMPTY = {
   clear: 'We have no transparent acrylic tape of this brand in our data.',
   flame: 'We have no flame retardant acrylic foam tape of this brand in our data.',
@@ -166,6 +208,7 @@ const EMPTY = {
 const ORDER = ['clear', 'flame', 'lse', 'thickness', 'temperature', 'strength']
 
 // Closest tapes of one other brand. `reason` is filled when there is no match.
+// Tapes with nearly the same values share one result, so that they do not fill the list.
 export function matchBrand(tapes, own, brand) {
   const others = tapes.filter((t) => t.brand === brand && t.type === own.type)
   const reasons = []
@@ -175,10 +218,18 @@ export function matchBrand(tapes, own, brand) {
     if (why) reasons.push(why)
     else results.push(compare(own, other))
   }
-  const matches = results
+  const ranked = results
     .filter((r) => r.points >= RULES.show)
     .sort((a, b) => b.points - a.points || a.tape.number.localeCompare(b.tape.number))
-    .slice(0, RULES.maxResults)
+  const matches = []
+  const used = new Set()
+  for (const result of ranked) {
+    if (used.has(result.tape) || matches.length === RULES.maxResults) continue
+    if (matches.length >= RULES.showExtra.after && result.points < RULES.showExtra.points) break
+    const twins = siblings(tapes, result.tape).filter((s) => !used.has(s.tape) && ranked.some((r) => r.tape === s.tape))
+    for (const t of [result.tape, ...twins.map((s) => s.tape)]) used.add(t)
+    matches.push({ ...result, siblings: twins })
+  }
   if (matches.length) return { matches, reason: null }
   // Report the furthest step any tape reached, which is the real reason nothing is left.
   const furthest = ORDER.filter((r) => reasons.includes(r)).pop()

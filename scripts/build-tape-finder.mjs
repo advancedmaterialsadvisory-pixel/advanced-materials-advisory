@@ -49,6 +49,11 @@ const css = `
   .tf-card table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4;margin-top:8px}
   .tf-card :is(th,td){text-align:left;vertical-align:top;padding:7px 8px 7px 0;border-bottom:1px solid #e2e8f0;overflow-wrap:anywhere}
   .tf-card tbody th{font-weight:500;color:#475569;width:36%}
+  .tf-twins{margin-top:12px;background:#f0f9ff;border-radius:12px;padding:10px 14px 12px}
+  .tf-twins h4{margin:0;font-size:15px}
+  .tf-twins ul{margin:4px 0 0;padding-left:20px;font-size:15px}
+  .tf-twins li{margin:4px 0}
+  .tf-link{font:inherit;font-weight:700;color:#0369a1;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
   .tf-source{font-size:14px;line-height:1.5;color:#475569;margin:8px 0 0}
   .tf-warning{background:#fef3c7;border-radius:16px;padding:14px 18px}
   .tf-ask{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
@@ -65,6 +70,7 @@ const description =
 const faq = [
   ['Is a tape from the results a direct replacement?', 'No. The results are the closest tapes by published data sheet values. Surface, joint design, temperature, ageing and approvals decide whether a change works, so test on your own parts first.'],
   ['Why is a result only called a possible match?', 'Suppliers measure peel and shear in different ways. For example, Nitto states peel after 30 minutes, while 3M and tesa state it after 72 hours. If the methods differ or are not stated, the numbers cannot be compared directly. A result is also only possible when other values differ more.'],
+  ['Why do some tapes of one maker have the same values?', 'Makers sometimes sell a tape under several numbers, for example with a paper or a film liner, in another colour or in another product range. We show these numbers together, because price and availability can differ. Only the liner versions are confirmed by the maker. For the others we compare published values, which does not prove that the tapes are identical.'],
   ['Where do the values come from?', 'From public supplier data sheets, brochures and, for a few Korean types, a dealer list. Each result names its source and the date it was read. The current data sheet of the supplier always applies.'],
 ]
 const ld = {
@@ -77,7 +83,7 @@ const ld = {
 const option = (o) => `<option value="${o.id}">${esc(o.name)}</option>`
 const content = `    <p class="crumbs"><a href="/">Home</a> › Tape finder</p>
     <h1>Find a similar acrylic foam tape from 3M, tesa or Nitto</h1>
-    <p class="meta">Enter the tape you use today. You get up to three of the closest tapes from each of the other two brands, and what to check before you change.</p>
+    <p class="meta">Enter the tape you use today. You get up to five of the closest tapes from each of the other two brands, what to check before you change, and other numbers of the same maker with the same or nearly the same values.</p>
     <form class="tf-form" id="tf-form" autocomplete="off">
       <div><label for="tf-brand">Brand</label><select id="tf-brand">${BRANDS.map(option).join('')}</select></div>
       <div><label for="tf-type">Type of tape</label><select id="tf-type">${TYPES.map(option).join('')}</select></div>

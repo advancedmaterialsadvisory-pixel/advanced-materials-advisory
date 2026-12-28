@@ -1,6 +1,6 @@
 // Browser code for /tape-finder/. The data and the rules live in tapes.js and matching.js.
 import { BRANDS, METHODS, SOURCES, TAPES } from './tapes.js'
-import { findTape, matchBrand, suggest } from './matching.js'
+import { findTape, linerVersions, matchBrand, siblings, suggest } from './matching.js'
 
 const $ = (id) => document.getElementById(id)
 const brandSelect = $('tf-brand')
@@ -59,6 +59,21 @@ function table(own, other) {
 const bullets = (title, items, cls) =>
   items.length ? el('div', { class: cls }, el('h4', {}, title), el('ul', {}, ...items.map((i) => el('li', {}, i)))) : null
 
+// Other numbers of the same maker: other liner (stated by the maker), then the same or
+// nearly the same data sheet values (our comparison).
+function otherNumbers(t, list) {
+  const liners = linerVersions(t)
+  if (!liners.length && !list.length) return null
+  const item = (number, text) => el('li', {}, number, text)
+  const link = (tape) => el('button', { type: 'button', class: 'tf-link', onclick: () => { brandSelect.value = tape.brand; choose(tape); output.scrollIntoView({ block: 'start' }) } }, tape.number)
+  return el('div', { class: 'tf-twins' },
+    el('h4', {}, `Other ${brandName(t.brand)} numbers to ask for`),
+    el('ul', {},
+      ...liners.map((v) => item(el('strong', {}, v.number), `: same tape with a ${v.liner} liner, according to ${brandName(t.brand)}`)),
+      ...list.map((s) => item(link(s.tape), `: ${s.same ? 'same' : 'nearly the same'} data sheet values${s.differences.length ? ` (${s.differences.join('; ')})` : ''}`))),
+    el('p', { class: 'tf-source' }, `${list.length ? 'Similar values do not prove that the tapes are identical. ' : ''}Prices can differ by number, so ask for a quote for each.`))
+}
+
 function card(own, match) {
   const t = match.tape
   return el('article', { class: 'tf-card' },
@@ -66,6 +81,7 @@ function card(own, match) {
     el('p', { class: 'tf-family' }, t.family),
     bullets('Why it is close', match.good, 'tf-good'),
     bullets('What to check', match.watch, 'tf-watch'),
+    otherNumbers(t, match.siblings),
     el('details', {}, el('summary', {}, 'Compare the values'), table(own, t), t.note ? el('p', { class: 'tf-source' }, t.note) : null, source(own), source(t)))
 }
 
@@ -80,7 +96,8 @@ function show(own) {
       el('p', { class: 'tf-label' }, 'Your tape'), el('h2', {}, fullName(own)),
       el('p', { class: 'tf-family' }, `${own.family} · ${own.thickness} mm · ${own.colour.toLowerCase()}${own.region ? ` · mainly offered in ${own.region}` : ''}`),
       own.note ? el('p', { class: 'tf-family' }, own.note) : null,
-      own.peel === null ? el('p', { class: 'tf-family' }, 'We found no peel value for this tape, so the matches rest mainly on thickness and type.') : null),
+      own.peel === null ? el('p', { class: 'tf-family' }, 'We found no peel value for this tape, so the matches rest mainly on thickness and type.') : null,
+      otherNumbers(own, siblings(TAPES, own))),
   ]
   for (const brand of BRANDS.filter((b) => b.id !== own.brand)) {
     const { matches, reason } = matchBrand(TAPES, own, brand.id)
