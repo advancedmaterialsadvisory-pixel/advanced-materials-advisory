@@ -214,7 +214,7 @@ export default function EVBatteryExpertWebsite() {
             <a href="#applications" className="hover:text-slate-950">Applications</a>
             <a href="#materials" className="hover:text-slate-950">Materials</a>
             <a href="#process" className="hover:text-slate-950">Process</a>
-            <a href="/tape-finder/" className="hover:text-slate-950">Tape finder</a>
+            <a href="/tape-finder/" className="hover:text-slate-950">Tape comparison</a>
             <a href="/insights/" className="hover:text-slate-950">Insights</a>
             <a href="#contact" className="hover:text-slate-950">Contact</a>
           </nav>
@@ -229,7 +229,7 @@ export default function EVBatteryExpertWebsite() {
       <main id="top">
         <section className="relative overflow-hidden bg-white">
           <div className="absolute inset-0 bg-gradient-to-br from-sky-50 via-white to-slate-100" />
-          <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-4 py-12 sm:px-5 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:py-24 xl:gap-14">
+          <div className="relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 py-12 sm:px-5 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:px-8 lg:py-24 xl:gap-14">
             <div>
               <div className="mb-5 inline-flex max-w-full items-center rounded-full border border-sky-200 bg-sky-50 px-4 py-2 text-xs font-semibold text-sky-900 sm:text-sm">
                 <span className="truncate">Automotive • BIW • EV Batteries • ADAS • EV Charging • Power Electronics • BESS • Composites</span>
@@ -288,6 +288,20 @@ export default function EVBatteryExpertWebsite() {
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section id="tape-comparison" className="bg-slate-950 py-14 text-white sm:py-16">
+          <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-5 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:px-8">
+            <div>
+              <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-sky-300 sm:text-sm">Free tool</p>
+              <h2 className="text-3xl font-black tracking-tight sm:text-4xl">Compare acrylic foam tapes from 3M, tesa and Nitto</h2>
+              <p className="mt-4 text-base leading-8 text-slate-300 sm:text-lg">Enter the tape you use today and see the closest tapes from the other two brands, with the reasons and the data sheets.</p>
+              <p className="mt-3 text-base leading-8 text-slate-300">The comparison keeps growing: more tape types and brands will follow.</p>
+            </div>
+            <a href="/tape-finder/" className="flex w-full items-center justify-center gap-3 rounded-2xl bg-sky-400 px-8 py-7 text-center text-2xl font-black text-slate-950 shadow-lg transition hover:bg-sky-300 sm:text-3xl">
+              Tape comparison <span aria-hidden="true">→</span>
+            </a>
           </div>
         </section>
 
@@ -463,17 +477,6 @@ export default function EVBatteryExpertWebsite() {
           </div>
         </section>
 
-        <section id="tape-finder" className="bg-white py-14 sm:py-20">
-          <div className="mx-auto max-w-7xl px-4 sm:px-5 lg:px-8">
-            <div className="max-w-3xl">
-              <SectionLabel>Free tool</SectionLabel>
-              <h2 className="text-3xl font-black tracking-tight sm:text-4xl md:text-5xl">Find a similar tape from 3M, tesa or Nitto</h2>
-              <p className="mt-5 text-base leading-8 text-slate-700 sm:text-lg">Enter the acrylic foam tape you use today and see the closest tapes from the other two brands, with the reasons and the data sheets.</p>
-              <div className="mt-8"><ButtonLink href="/tape-finder/">Open the tape finder</ButtonLink></div>
-            </div>
-          </div>
-        </section>
-
         <section id="insights" className="bg-slate-100 py-14 sm:py-20">
           <div className="mx-auto max-w-7xl px-4 sm:px-5 lg:px-8">
             <div className="max-w-3xl">
@@ -519,7 +522,7 @@ export default function EVBatteryExpertWebsite() {
             <a href={`mailto:${profile.email}`} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">Email</a>
             <a href={profile.calendly} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">Call</a>
             <a href={profile.linkedIn} className="rounded-full bg-white px-4 py-2 text-slate-700 shadow-sm hover:text-sky-700">LinkedIn</a>
-            <a href="/tape-finder/" className="px-2 py-2 text-slate-500 hover:text-sky-700">Tape finder</a>
+            <a href="/tape-finder/" className="px-2 py-2 text-slate-500 hover:text-sky-700">Tape comparison</a>
             <a href="/insights/" className="px-2 py-2 text-slate-500 hover:text-sky-700">Insights</a>
             <a href="/impressum.html" className="px-2 py-2 text-slate-500 hover:text-sky-700">Impressum</a>
             <a href="/privacy.html" className="px-2 py-2 text-slate-500 hover:text-sky-700">Privacy</a>

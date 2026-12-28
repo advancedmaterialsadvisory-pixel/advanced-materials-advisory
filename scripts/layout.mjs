@@ -82,7 +82,7 @@ ${jsonLd(ld)}
   <header>
     <div class="wrap">
       <a class="brand" href="/">Darek Swidron<small>Advanced Materials Advisory</small></a>
-      <nav><a href="/tape-finder/">Tape finder</a><a href="/insights/">Insights</a><a href="/#contact">Contact</a></nav>
+      <nav><a href="/tape-finder/">Tape comparison</a><a href="/insights/">Insights</a><a href="/#contact">Contact</a></nav>
     </div>
   </header>
   <main class="wrap">
@@ -95,7 +95,7 @@ ${content}
   </main>
   <footer>
     <div class="wrap">
-      <a href="/">Home</a><a href="/tape-finder/">Tape finder</a><a href="/insights/">Insights</a><a href="/impressum.html">Impressum</a><a href="/privacy.html">Privacy</a>
+      <a href="/">Home</a><a href="/tape-finder/">Tape comparison</a><a href="/insights/">Insights</a><a href="/impressum.html">Impressum</a><a href="/privacy.html">Privacy</a>
       <p>General technical-commercial guidance based on industry experience and public information. Always validate materials for your own application.</p>
     </div>
   </footer>
