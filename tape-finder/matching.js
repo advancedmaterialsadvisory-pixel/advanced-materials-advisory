@@ -1,0 +1,186 @@
+// Matching rules for the tape finder. No page code, so that an app can reuse them.
+// All rule settings are in RULES: change a number there to change the results.
+import { METHODS, SOURCES } from './tapes.js'
+
+export const RULES = {
+  maxResults: 3,
+  // A tape outside this thickness window is never shown.
+  thickness: { share: 0.35, min: 0.15, minThin: 0.05, thinBelow: 0.4, points: 40 },
+  // `uncertain` is a fixed deduction when the test methods differ, so that a tape
+  // with less comparable data does not rank above one with better data.
+  peel: { points: 25, pointsOtherMethod: 10, uncertain: 5, unknown: 10 },
+  shear: { points: 15, pointsOtherMethod: 5, uncertain: 3, unknown: 7 },
+  // Never show a tape that is far weaker than the original (share of its value).
+  weakest: { peel: 0.5, shear: 0.4, peelOtherMethod: 0.4 },
+  // Long-term temperature: never show a tape more than `maxBelow` °C under the original.
+  temperature: { maxBelow: 45, pointsPerDegree: 0.6, unknown: 6, warnFrom: 10 },
+  foamStep: 5,
+  plasticizer: 10,
+  mediumSurfaces: 10,
+  automotive: 10,
+  filmReinforced: 12,
+  lseNotNeeded: 5,
+  colour: 2,
+  // Points left out of 100.
+  close: 75,
+  show: 45,
+}
+
+const FOAM = ['firm', 'medium', 'soft']
+const has = (t, s) => t.surfaces.includes(s)
+const group = (t) => METHODS[SOURCES[t.source].method].group
+const round = (n) => Math.round(n * 100) / 100
+
+export const sameMethod = (a, b) => group(a) !== null && group(a) === group(b)
+
+// "tesa® 7055", "vhb 4941 f" and "RP+110" all have to work.
+export const normalise = (text) =>
+  String(text).toUpperCase().replace(/3M|VHB|TESA|ACXPLUS|NITTO|HYPERJOINT/g, '').replace(/[^A-Z0-9]/g, '')
+
+export function findTape(tapes, brand, text) {
+  const key = normalise(text)
+  if (!key) return null
+  const own = tapes.filter((t) => t.brand === brand)
+  return own.find((t) => normalise(t.number) === key) || own.find((t) => t.aliases.some((a) => normalise(a) === key)) || null
+}
+
+export function suggest(tapes, brand, text, limit = 8) {
+  const key = normalise(text)
+  if (!key) return []
+  const names = (t) => [t.number, ...t.aliases].map(normalise)
+  const own = tapes.filter((t) => t.brand === brand)
+  const starts = own.filter((t) => names(t).some((n) => n.startsWith(key)))
+  const contains = own.filter((t) => !starts.includes(t) && names(t).some((n) => n.includes(key)))
+  return [...starts, ...contains].slice(0, limit)
+}
+
+export function thicknessWindow(mm) {
+  const r = RULES.thickness
+  return Math.max(mm < r.thinBelow ? r.minThin : r.min, mm * r.share)
+}
+
+// Reasons why a tape can never be a match. null = it can.
+function blocked(own, other) {
+  if (Boolean(own.clear) !== Boolean(other.clear)) return own.clear ? 'clear' : 'notClear'
+  if (Boolean(own.flameRetardant) !== Boolean(other.flameRetardant)) return own.flameRetardant ? 'flame' : 'notFlame'
+  if (has(own, 'l') && !has(other, 'l')) return 'lse'
+  if (Math.abs(own.thickness - other.thickness) > thicknessWindow(own.thickness) + 1e-9) return 'thickness'
+  if (own.tLong !== null && other.tLong !== null && own.tLong - other.tLong > RULES.temperature.maxBelow) return 'temperature'
+  const share = (key) => (own[key] === null || other[key] === null ? 1 : other[key] / own[key])
+  const limit = RULES.weakest
+  if (sameMethod(own, other) ? share('peel') < limit.peel || share('shear') < limit.shear : share('peel') < limit.peelOtherMethod) return 'strength'
+  return null
+}
+
+function compare(own, other) {
+  let points = 100
+  const good = []
+  const watch = []
+  const same = sameMethod(own, other)
+
+  const gap = Math.abs(own.thickness - other.thickness)
+  points -= RULES.thickness.points * (gap / thicknessWindow(own.thickness))
+  if (gap < 0.005) good.push('Same thickness')
+  else {
+    const text = `${round(gap)} mm ${other.thickness > own.thickness ? 'thicker' : 'thinner'}`
+    if (gap <= thicknessWindow(own.thickness) / 2) good.push(`Similar thickness (${text})`)
+    else watch.push(`It is ${text}`)
+  }
+
+  for (const [key, name] of [['peel', 'Peel'], ['shear', 'Shear']]) {
+    const rule = RULES[key]
+    if (own[key] === null || other[key] === null) {
+      points -= rule.unknown
+      continue
+    }
+    const ratio = Math.min(own[key], other[key]) / Math.max(own[key], other[key])
+    points -= same ? rule.points * (1 - ratio) : rule.uncertain + rule.pointsOtherMethod * (1 - ratio)
+    if (!same) continue
+    if (ratio >= 0.8) good.push(`${name} strength in the same range`)
+    else if (other[key] < own[key]) watch.push(`${name} strength is ${Math.round((1 - ratio) * 100)}% lower on paper`)
+    else good.push(`${name} strength is higher on paper`)
+  }
+  const bothMeasured = ['peel', 'shear'].some((k) => own[k] !== null && other[k] !== null)
+  if (bothMeasured && !same) watch.push('Peel and shear were not measured in the same way, or the method is not stated, so do not compare the numbers directly')
+
+  if (own.tLong !== null && other.tLong !== null) {
+    const below = own.tLong - other.tLong
+    if (below > 0) points -= below * RULES.temperature.pointsPerDegree
+    if (below >= RULES.temperature.warnFrom) watch.push(`Long-term temperature limit is ${below} °C lower`)
+    else good.push(below < -RULES.temperature.warnFrom ? 'Higher long-term temperature limit' : 'Similar long-term temperature limit')
+  } else {
+    points -= RULES.temperature.unknown
+    watch.push('Long-term temperature limits cannot be compared, because one is not stated')
+  }
+
+  if (FOAM.includes(own.foam) && FOAM.includes(other.foam)) {
+    const steps = Math.abs(FOAM.indexOf(own.foam) - FOAM.indexOf(other.foam))
+    points -= steps * RULES.foamStep
+    if (steps === 0) good.push('Similar foam softness')
+    else watch.push(FOAM.indexOf(other.foam) > FOAM.indexOf(own.foam) ? 'Softer foam' : 'Firmer foam')
+  }
+  if (own.clear) good.push('Also transparent')
+  if (own.flameRetardant) good.push('Also flame retardant. Check the exact standard you need')
+  if (has(own, 'l')) good.push('Also made for low surface energy plastics')
+  else if (has(other, 'l')) points -= RULES.lseNotNeeded
+  if (own.plasticizer) {
+    if (other.plasticizer) good.push('Also resists plasticisers in soft PVC')
+    else {
+      points -= RULES.plasticizer
+      watch.push('Resistance to plasticisers in soft PVC is not confirmed')
+    }
+  }
+  if (has(own, 'm') && !has(other, 'm')) {
+    points -= RULES.mediumSurfaces
+    watch.push('Mainly for metal and glass. Check it on plastics and paints')
+  }
+  if (Boolean(own.automotive) !== Boolean(other.automotive)) {
+    points -= RULES.automotive
+    watch.push(other.automotive ? 'Made for automotive parts' : 'Not from an automotive range')
+  }
+  if (Boolean(own.pet) !== Boolean(other.pet)) {
+    points -= RULES.filmReinforced
+    watch.push(other.pet ? 'Reinforced with a film, so it conforms less' : 'Not reinforced with a film')
+  }
+  if (own.colour !== other.colour && !own.clear && own.colour !== 'Not stated' && other.colour !== 'Not stated' && !other.colour.toLowerCase().includes(own.colour.toLowerCase())) {
+    points -= RULES.colour
+    watch.push(`Different colour: ${other.colour.toLowerCase()}`)
+  }
+  if (other.region) watch.push(`Mainly offered in ${other.region}`)
+
+  const limited = own.peel === null || other.peel === null
+  // "close" needs peel values that can really be compared.
+  const level = limited ? 'limited' : same && points >= RULES.close ? 'close' : 'possible'
+  return { tape: other, points, level, good, watch }
+}
+
+const EMPTY = {
+  clear: 'We have no transparent acrylic tape of this brand in our data.',
+  flame: 'We have no flame retardant acrylic foam tape of this brand in our data.',
+  lse: 'We have no acrylic foam tape of this brand for low surface energy plastics in our data.',
+  thickness: 'None of the suitable tapes in our data is close enough in thickness.',
+  temperature: 'The tapes with a similar thickness have a much lower temperature limit.',
+  strength: 'The tapes with a similar thickness are much weaker on paper.',
+  score: 'The tapes with a similar thickness differ too much in the other values.',
+}
+const ORDER = ['clear', 'flame', 'lse', 'thickness', 'temperature', 'strength']
+
+// Closest tapes of one other brand. `reason` is filled when there is no match.
+export function matchBrand(tapes, own, brand) {
+  const others = tapes.filter((t) => t.brand === brand && t.type === own.type)
+  const reasons = []
+  const results = []
+  for (const other of others) {
+    const why = blocked(own, other)
+    if (why) reasons.push(why)
+    else results.push(compare(own, other))
+  }
+  const matches = results
+    .filter((r) => r.points >= RULES.show)
+    .sort((a, b) => b.points - a.points || a.tape.number.localeCompare(b.tape.number))
+    .slice(0, RULES.maxResults)
+  if (matches.length) return { matches, reason: null }
+  // Report the furthest step any tape reached, which is the real reason nothing is left.
+  const furthest = ORDER.filter((r) => reasons.includes(r)).pop()
+  return { matches, reason: EMPTY[results.length ? 'score' : furthest || 'score'] }
+}
