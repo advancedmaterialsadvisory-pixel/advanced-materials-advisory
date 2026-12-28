@@ -11,6 +11,7 @@ Contact: advanced.materials.advisory@gmail.com · LinkedIn: https://www.linkedin
 ## Main pages
 
 - [Home](https://advanced-materials-advisory.com/): services, applications, material expertise and contact
+- [Tape finder](https://advanced-materials-advisory.com/tape-finder/): enter a 3M VHB, tesa ACXplus or Nitto HYPERJOINT acrylic foam tape and see the closest tapes of the other two brands by data sheet
 - [Insights](https://advanced-materials-advisory.com/insights/): expert Q&A articles on adhesives and EV battery materials
 
 ## Insights
