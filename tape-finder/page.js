@@ -63,14 +63,20 @@ const bullets = (title, items, cls) =>
 // nearly the same data sheet values (our comparison).
 function otherNumbers(t, list) {
   const liners = linerVersions(t)
-  if (!liners.length && !list.length) return null
+  const colours = t.colour.includes(' or ') ? el('p', { class: 'tf-source' }, `${t.number} comes in ${t.colour.toLowerCase()}. State the colour when you order.`) : null
+  if (!liners.length && !list.length) return colours
   const item = (number, text) => el('li', {}, number, text)
   const link = (tape) => el('button', { type: 'button', class: 'tf-link', onclick: () => { brandSelect.value = tape.brand; choose(tape); output.scrollIntoView({ block: 'start' }) } }, tape.number)
+  const describe = (s) => {
+    if (s.colour) return `: ${s.colour.toLowerCase()} version, ${s.tape.peel === null ? 'strength values not stated' : 'same data sheet values'}`
+    return `: ${s.same ? 'same' : 'nearly the same'} data sheet values${s.differences.length ? ` (${s.differences.join('; ')})` : ''}`
+  }
   return el('div', { class: 'tf-twins' },
     el('h4', {}, `Other ${brandName(t.brand)} numbers to ask for`),
     el('ul', {},
       ...liners.map((v) => item(el('strong', {}, v.number), `: same tape with a ${v.liner} liner, according to ${brandName(t.brand)}`)),
-      ...list.map((s) => item(link(s.tape), `: ${s.same ? 'same' : 'nearly the same'} data sheet values${s.differences.length ? ` (${s.differences.join('; ')})` : ''}`))),
+      ...list.map((s) => item(link(s.tape), describe(s)))),
+    colours,
     el('p', { class: 'tf-source' }, `${list.length ? 'Similar values do not prove that the tapes are identical. ' : ''}Prices can differ by number, so ask for a quote for each.`))
 }
 

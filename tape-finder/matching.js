@@ -166,18 +166,24 @@ export const linerVersions = (t) =>
 const SIBLING_VALUES = [['peel', 'peel', 'N/cm'], ['tensile', 'tensile', 'kPa'], ['shear', 'shear', 'kPa'], ['tShort', 'short-term limit', '°C']]
 const SURFACE_NAMES = { h: 'metal and glass', m: 'ABS, PC and acrylic', l: 'PP and TPO' }
 
+// Same range, same published values, other colour.
+const isColourVersion = (a, b) =>
+  a.family === b.family && a.brand === b.brand && a.colour !== b.colour &&
+  ['thickness', 'peel', 'tensile', 'shear', 'tShort', 'tLong', 'density', 'surfaces'].every((k) => a[k] === b[k])
+
 // Other tapes of the same maker with the same or nearly the same data sheet values.
 // This compares published values only. It does not prove that the tapes are identical.
 export function siblings(tapes, own) {
   const limit = RULES.siblings
   const near = (a, b, share) => a !== null && b !== null && Math.abs(a - b) <= share * Math.max(a, b)
   return tapes
-    .filter((t) =>
+    .filter((t) => isColourVersion(t, own) || (
       t !== own && t.brand === own.brand && t.type === own.type && sameMethod(t, own) &&
       Math.abs(t.thickness - own.thickness) <= limit.thickness && t.tLong !== null && t.tLong === own.tLong &&
       ['peel', 'tensile', 'shear'].every((k) => near(t[k], own[k], limit.strength)) && near(t.density, own.density, limit.density) &&
-      ['clear', 'flameRetardant', 'automotive', 'pet'].every((k) => Boolean(t[k]) === Boolean(own[k])))
+      ['clear', 'flameRetardant', 'automotive', 'pet'].every((k) => Boolean(t[k]) === Boolean(own[k]))))
     .map((tape) => {
+      if (isColourVersion(tape, own)) return { tape, colour: tape.colour, same: true, differences: [] }
       const differences = []
       if (tape.colour !== own.colour) differences.push(`colour ${tape.colour.toLowerCase()}`)
       let same = true
@@ -191,9 +197,9 @@ export function siblings(tapes, own) {
       }
       if (Boolean(tape.plasticizer) !== Boolean(own.plasticizer)) differences.push(tape.plasticizer ? 'also listed for soft PVC' : 'not listed for soft PVC')
       if (tape.family !== own.family) differences.push(`sold in the ${tape.family.replace(/ family/, '')} range`)
-      return { tape, same, differences }
+      return { tape, colour: null, same, differences }
     })
-    .sort((a, b) => b.same - a.same || a.tape.number.localeCompare(b.tape.number))
+    .sort((a, b) => Boolean(b.colour) - Boolean(a.colour) || b.same - a.same || a.tape.number.localeCompare(b.tape.number))
 }
 
 const EMPTY = {
