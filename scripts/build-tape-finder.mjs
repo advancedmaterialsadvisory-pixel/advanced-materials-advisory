@@ -86,7 +86,7 @@ const ld = {
   ],
 }
 const option = (o) => `<option value="${o.id}">${esc(o.name)}</option>`
-const content = `    <p class="crumbs"><a href="/">Home</a> › Tape comparison</p>
+const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <h1>Find a similar acrylic foam tape from ${BRANDS.length} brands</h1>
     <p class="meta">Enter the tape you use today. You get up to ${RULES.maxTotal} of the closest tapes from the other brands, what to check before you change, and other numbers of the same maker with the same or nearly the same values.</p>
     <p class="meta">Brands: ${esc(BRANDS.map((b) => b.name).join(', '))}. This comparison keeps growing: more tape types and brands will follow.</p>

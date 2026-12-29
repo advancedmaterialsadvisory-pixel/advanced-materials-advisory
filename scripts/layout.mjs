@@ -22,15 +22,15 @@ export const person = {
 
 const css = `
   *{box-sizing:border-box}
-  body{margin:0;font:17px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#0f172a;background:#f8fafc}
+  body{margin:0;font:17px/1.7 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#122a3a;background:#f1f6f7}
   a{color:#0369a1}
   header,footer{background:#fff;border-bottom:1px solid #e2e8f0}
   footer{border-top:1px solid #e2e8f0;border-bottom:0;margin-top:48px}
   .wrap{max-width:780px;margin:0 auto;padding:0 20px}
-  header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px}
-  .brand{font-weight:800;text-decoration:none;color:#0f172a}
-  .brand small{display:block;font-weight:500;color:#64748b;font-size:13px}
-  nav a{margin-left:16px;font-size:15px;text-decoration:none;font-weight:600}
+  header .wrap{max-width:1280px;display:flex;justify-content:space-between;align-items:center;gap:18px;padding:14px 20px}
+  .brand{display:inline-flex;align-items:center;gap:11px;font-weight:800;text-decoration:none;color:#122a3a;line-height:1.25;font-size:15px}.brand-mark{display:grid;place-items:center;flex:none;width:49px;height:49px;border-radius:11px;background:#0b2233;color:#fff;font-size:13px;font-weight:850;position:relative}.brand-mark:after{content:'';position:absolute;bottom:10px;left:12px;right:12px;height:3px;border-radius:3px;background:#58b9c9}
+  .brand small{display:block;font-weight:500;color:#4e6472;font-size:11px;margin-top:3px}
+  nav a{margin-left:18px;font-size:14px;text-decoration:none;font-weight:650;color:#122a3a}nav a:hover{text-decoration:underline}
   main{padding:36px 0 0}
   .crumbs{font-size:14px;color:#64748b;margin-bottom:12px}
   h1{font-size:2.1rem;line-height:1.2;margin:0 0 10px}
@@ -41,7 +41,7 @@ const css = `
   .answer strong{display:block;text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:#075985;margin-bottom:6px}
   .answer p{margin:0}
   li{margin:6px 0}
-  .cta{margin-top:40px;background:#0f172a;color:#f1f5f9;border-radius:20px;padding:24px}
+  .cta{margin-top:40px;background:#0b2233;color:#f1f5f9;border-radius:13px;padding:24px}
   .cta h2{margin-top:0;color:#fff}
   .cta a{color:#7dd3fc}
   .card{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:18px 20px;margin:14px 0;text-decoration:none;color:#0f172a}
@@ -49,7 +49,8 @@ const css = `
   footer .wrap{padding:20px;font-size:14px;color:#64748b}
   footer a{display:inline-block;margin-right:14px}
   nav a{white-space:nowrap}
-  @media (max-width:560px){h1{font-size:1.6rem}header .wrap{flex-wrap:wrap;gap:6px}nav a{margin:0 16px 0 0}}
+  @media (max-width:900px){header .wrap{flex-wrap:wrap;gap:12px}header nav{display:flex;flex-wrap:wrap;gap:8px 14px}header nav a{margin:0}}
+  @media (max-width:560px){h1{font-size:1.6rem}header .wrap{gap:9px}header nav{font-size:13px}}
 `
 
 export function layout({ title, description, url, ld, content, type = 'article', head = '' }) {
@@ -81,8 +82,8 @@ ${jsonLd(ld)}
 <body>
   <header>
     <div class="wrap">
-      <a class="brand" href="/">Darek Swidron<small>Advanced Materials Advisory</small></a>
-      <nav><a href="/tape-finder/">Tape comparison</a><a href="/insights/">Insights</a><a href="/#contact">Contact</a></nav>
+      <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">AMA</span><span>Advanced Materials Advisory<small>By Darek Swidron</small></span></a>
+      <nav aria-label="Main navigation"><a href="/tape-finder/">Tape Finder</a><a href="/#applications">Applications</a><a href="/#services">Advisory</a><a href="/insights/">Insights</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
     </div>
   </header>
   <main class="wrap">
@@ -95,7 +96,7 @@ ${content}
   </main>
   <footer>
     <div class="wrap">
-      <a href="/">Home</a><a href="/tape-finder/">Tape comparison</a><a href="/insights/">Insights</a><a href="/impressum.html">Impressum</a><a href="/privacy.html">Privacy</a>
+      <a href="/">Home</a><a href="/tape-finder/">Tape Finder</a><a href="/insights/">Insights</a><a href="/impressum.html">Impressum</a><a href="/privacy.html">Privacy</a>
       <p>General technical-commercial guidance based on industry experience and public information. Always validate materials for your own application.</p>
     </div>
   </footer>
@@ -103,3 +104,4 @@ ${content}
 </html>
 `
 }
+
