@@ -2,7 +2,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { BRANDS, METHODS, SOURCES, TAPES } from './tapes.js'
-import { RULES, conditionGap, findTape, matchAll, matchBrand } from './matching.js'
+import { RULES, conditionGap, findTape, matchAll, matchBrand, numberForStatistics } from './matching.js'
 
 const tape = (id) => TAPES.find((t) => t.id === id) ?? assert.fail(`${id} is not in the data`)
 const all = (own) => matchAll(TAPES, own, BRANDS.map((b) => b.id).filter((b) => b !== own.brand)).flatMap((r) => r.matches)
@@ -47,6 +47,11 @@ test('a tape that is not foam is marked', () => warns(match('3m-4950', 'sekisui-
 test('decimal points in a tape number count', () => {
   assert.equal(findTape(TAPES, 'saintgobain', 'A7200 10'), null)
   for (const text of ['A7200 1.0', 'a7200 1,0', 'Norbond A7200 1.0 mm']) assert.equal(findTape(TAPES, 'saintgobain', text)?.id, 'saintgobain-A7200 1.0 mm')
+})
+test('only text that looks like a tape number is recorded', () => {
+  assert.equal(numberForStatistics('tesa 62932'), '62932')
+  assert.equal(numberForStatistics('3M VHB 5925-F'), '5925F')
+  for (const text of ['Max Mustermann', 'max1@firma.de', '0160 93831455', '+49 160 9383145', 'I need a tape for 2 parts', 'Musterstr. 12, 21522 Ort']) assert.equal(numberForStatistics(text), null, text)
 })
 test('every number and alias finds its own tape', () => {
   for (const t of TAPES) for (const n of [t.number, ...t.aliases]) assert.equal(findTape(TAPES, t.brand, n)?.id, t.id, n)

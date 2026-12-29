@@ -1,6 +1,6 @@
 // Browser code for /tape-finder/. The data and the rules live in tapes.js and matching.js.
 import { BRANDS, METHODS, SOURCES, TAPES } from './tapes.js'
-import { findTape, linerVersions, matchAll, siblings, suggest } from './matching.js'
+import { findTape, linerVersions, matchAll, numberForStatistics, siblings, suggest } from './matching.js'
 
 const $ = (id) => document.getElementById(id)
 const brandSelect = $('tf-brand')
@@ -18,6 +18,9 @@ const LEVELS = {
 const brandName = (id) => BRANDS.find((b) => b.id === id).name
 const colourText = (t) => (t.colour === 'Not stated' ? 'colour not stated' : t.colour.toLowerCase())
 const fullName = (t) => `${brandName(t.brand)} ${t.number}`
+
+// Anonymous statistics, see public/ama-events.js.
+const record = (name, data) => window.amaEvent?.(name, data)
 
 function el(tag, props = {}, ...children) {
   const node = document.createElement(tag)
@@ -68,7 +71,7 @@ function otherNumbers(t, list) {
   const colours = t.colour.includes(' or ') ? el('p', { class: 'tf-source' }, `${t.number} comes in ${t.colour.toLowerCase()}. State the colour when you order.`) : null
   if (!liners.length && !list.length) return colours
   const item = (number, text) => el('li', {}, number, text)
-  const link = (tape) => el('button', { type: 'button', class: 'tf-link', onclick: () => { brandSelect.value = tape.brand; choose(tape); output.scrollIntoView({ block: 'start' }) } }, tape.number)
+  const link = (tape) => el('button', { type: 'button', class: 'tf-link', onclick: () => { brandSelect.value = tape.brand; choose(tape, 'Result link'); output.scrollIntoView({ block: 'start' }) } }, tape.number)
   const describe = (s) => {
     if (s.colour) return `: ${s.colour.toLowerCase()} version, ${s.tape.peel === null ? 'strength values not stated' : 'same data sheet values'}`
     return `: ${s.same ? 'same' : 'nearly the same'} data sheet values${s.differences.length ? ` (${s.differences.join('; ')})` : ''}`
@@ -123,7 +126,8 @@ function show(own) {
   output.replaceChildren(...parts)
 }
 
-function choose(tape) {
+function choose(tape, how = 'Search') {
+  record('Tape search', { brand: brandName(tape.brand), tape: tape.number, how })
   input.value = tape.number
   close()
   history.replaceState(null, '', `?brand=${tape.brand}&tape=${encodeURIComponent(tape.number)}`)
@@ -136,6 +140,7 @@ function notFound(text) {
   const options = elsewhere ? [elsewhere, ...near] : near
   // Norbond numbers name a series. The thickness is part of our number.
   const versions = near.length > 0 && near.some((t) => t.number.startsWith(`${text.toUpperCase()} `))
+  if (!versions) record('Tape not found', { brand: brandName(brandSelect.value), tape: numberForStatistics(text) ?? 'Other text' })
   output.replaceChildren(
     versions ? el('p', { class: 'tf-none' }, el('strong', {}, `${brandName(brandSelect.value)} ${text.toUpperCase()} comes in several thicknesses. `), 'Which one do you use?') :
     el('p', { class: 'tf-none' }, el('strong', {}, `We do not have ${brandName(brandSelect.value)} ${text} in our data. `), options.length ? 'Did you mean one of these?' : 'Check the number on the roll or the data sheet.'),
@@ -208,4 +213,4 @@ const params = new URLSearchParams(location.search)
 if (BRANDS.some((b) => b.id === params.get('brand'))) brandSelect.value = params.get('brand')
 setExample()
 const start = findTape(TAPES, brandSelect.value, params.get('tape') || '')
-if (start) choose(start)
+if (start) choose(start, 'Page link')

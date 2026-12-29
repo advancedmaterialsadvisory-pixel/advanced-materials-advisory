@@ -64,6 +64,13 @@ const BRAND_WORDS = /3M|VHB|TESA|ACXPLUS|NITTO|HYPERJOINT|SAINT[ -]?GOBAIN|NORBO
 export const normalise = (text) =>
   String(text).toUpperCase().replace(BRAND_WORDS, '').replace(/(\d)[.,](?=\d)/g, '$1P').replace(/[^A-Z0-9]/g, '')
 
+// The text of a failed search, only when it looks like a tape number. Everything else (names, phone
+// numbers, email addresses, sentences) gives null, so that it is never recorded.
+export function numberForStatistics(text) {
+  const key = normalise(text)
+  return !/[@\n]/.test(text) && /^(?=.*\d)[A-Z0-9]{2,12}$/.test(key) && !/\d{7}/.test(key) && String(text).trim().split(/\s+/).length <= 3 ? key : null
+}
+
 export function findTape(tapes, brand, text) {
   const key = normalise(text)
   if (!key) return null
