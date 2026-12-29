@@ -227,16 +227,17 @@ export default function App() {
         <div className="ama-container ama-finder-grid">
           <div>
             <p className="ama-eyebrow">Free comparison tool</p>
-            <h2>Find an alternative to your current acrylic foam tape.</h2>
+            <h2>Find an alternative to your acrylic foam or PET double-sided tape.</h2>
             <p>Compare published technical values, see why products are similar, check the differences and open the original data sheets. Start with a product you already use.</p>
             <div className="ama-actions">
               <Button href="/tape-finder/" variant="bright">Open Tape Finder</Button>
               <a className="ama-light-link" href="/tape-finder/?brand=3m&tape=4941">Try 3M 4941 →</a>
+              <a className="ama-light-link" href="/tape-finder/?type=pet-film&amp;brand=tesa&amp;tape=4965">Try tesa 4965 →</a>
             </div>
           </div>
           <div className="ama-finder-snapshot">
             <div className="ama-snapshot-top"><span>Product comparison</span><span className="ama-status-dot">Free access</span></div>
-            <div className="ama-snapshot-stats"><div><strong>10</strong><span>Manufacturers</span></div><div><strong>15</strong><span>Maximum matches per search</span></div></div>
+            <div className="ama-snapshot-stats"><div><strong>18</strong><span>Manufacturer groups</span></div><div><strong>15</strong><span>Maximum matches per search</span></div></div>
             <div className="ama-snapshot-rows">
               <p><span>01</span> Enter brand &amp; tape number</p>
               <p><span>02</span> Compare candidate products</p>

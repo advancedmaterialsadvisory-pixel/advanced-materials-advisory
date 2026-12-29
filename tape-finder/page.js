@@ -1,9 +1,17 @@
 // Browser code for /tape-finder/. The data and the rules live in tapes.js and matching.js.
-import { BRANDS, METHODS, SOURCES, TAPES } from './tapes.js'
+import { BRANDS as FOAM_BRANDS, METHODS, SOURCES, TAPES as FOAM_TAPES } from './tapes.js'
+import { PET_BRANDS, PET_TAPES } from './pet-data.js'
+import { findPet, suggestPet, petCandidates, chemistry } from './pet-matching.js'
 import { findTape, linerVersions, matchAll, siblings, suggest } from './matching.js'
 
 const $ = (id) => document.getElementById(id)
 const brandSelect = $('tf-brand')
+const typeSelect = $('tf-type')
+let BRANDS = FOAM_BRANDS
+let TAPES = FOAM_TAPES
+let isPet = false
+const lookup = (tapes, brand, text) => isPet ? findPet(brand, text) : findTape(tapes, brand, text)
+const suggestions = (tapes, brand, text) => isPet ? suggestPet(brand, text) : suggest(tapes, brand, text)
 const input = $('tf-number')
 const list = $('tf-list')
 const output = $('tf-result')
@@ -98,7 +106,45 @@ function askDarek(text, subject) {
   return el('div', { class: 'tf-ask' }, el('p', {}, el('strong', {}, 'Not sure? Ask Darek. '), text), el('a', { class: 'tf-button', href: mail }, 'Email Darek'))
 }
 
+function petSource(t) {
+  return el('p', {class:'tf-source'}, el('a', {href:t.url,target:'_blank',rel:'noopener'}, 'Source document'), ' · Catalogue or product page checked 29 December 2026.')
+}
+const petThickness = (t) => t.thickness === null ? 'Not stated' : `${Math.round(t.thickness * 1000)} µm (${t.thickness} mm)`
+function petTable(own, other) {
+  const tapes = [own, other].filter(Boolean)
+  const rows = [
+    ['Carrier', () => 'PET film'],
+    ['Thickness', petThickness],
+    ['Adhesive', (t)=>t.adhesive],
+    ['Colour', (t)=>t.colour],
+    ['Peel / shear / temperature', ()=>'Not checked in this inventory'],
+  ]
+  return el('table', {}, el('thead',{},el('tr',{},el('td',{}),...tapes.map(t=>el('th',{scope:'col'},t.number)))),
+    el('tbody',{},...rows.map(([name,get])=>el('tr',{},el('th',{scope:'row'},name),...tapes.map(t=>el('td',{},get(t)))))))
+}
+function showPet(own) {
+  const candidates = petCandidates(own)
+  const parts = [
+    el('section',{class:'tf-own'},el('p',{class:'tf-label'},'Your PET tape'),el('h2',{},fullName(own)),
+      el('p',{class:'tf-family'},`PET film · ${petThickness(own)} · ${own.adhesive}`),petSource(own)),
+    el('div',{class:'tf-card'},petTable(own),el('p',{class:'tf-source'},'Published catalogue information. Check the current individual data sheet before specifying or buying.')),
+    el('p',{class:'tf-warning'},el('strong',{},'Preliminary comparison. '),'The PET catalogue is still being checked. Candidates are sorted by thickness and broad adhesive chemistry, not by measured bond performance. No result is a confirmed replacement.'),
+    el('h2',{},'Similar PET tapes'),
+  ]
+  if (!candidates.length) parts.push(el('p',{class:'tf-none'},own.thickness === null ? 'The source does not establish a thickness for this tape. No candidates can be ranked yet.' : 'No other recorded grade meets the thickness and adhesive screening criteria.'))
+  else {
+    parts.push(el('p',{class:'tf-family'},`${candidates.length} candidates from other manufacturers. ${chemistry(own) ? 'Similar broad adhesive class required.' : 'Adhesive class unknown; screening by thickness only.'}`))
+    for (const {tape:t,delta,sameAdhesive} of candidates) parts.push(el('article',{class:'tf-card'},
+      el('div',{class:'tf-head'},el('h3',{},fullName(t)),el('span',{class:'tf-tag tf-limited'},'Limited data')),
+      el('p',{class:'tf-family'},`${petThickness(t)} · ${t.adhesive}`),
+      el('p',{},`Thickness difference: ${Math.round(delta*1000)} µm.${sameAdhesive ? ' Same broad adhesive class.' : ''}`),
+      el('details',{},el('summary',{},'Compare the values'),petTable(own,t),petSource(own),petSource(t))))
+  }
+  parts.push(askDarek('Send your PET tape application, substrates and performance requirements.',`PET tape alternative to ${fullName(own)}`))
+  output.replaceChildren(...parts)
+}
 function show(own) {
+  if (isPet) return showPet(own)
   const parts = [
     el('section', { class: 'tf-own' },
       el('p', { class: 'tf-label' }, 'Your tape'), el('h2', {}, fullName(own)),
@@ -126,13 +172,13 @@ function show(own) {
 function choose(tape) {
   input.value = tape.number
   close()
-  history.replaceState(null, '', `?brand=${tape.brand}&tape=${encodeURIComponent(tape.number)}`)
+  history.replaceState(null, '', `?${isPet ? 'type=pet-film&' : ''}brand=${tape.brand}&tape=${encodeURIComponent(tape.number)}`)
   show(tape)
 }
 
 function notFound(text) {
-  const near = suggest(TAPES, brandSelect.value, text)
-  const elsewhere = BRANDS.filter((b) => b.id !== brandSelect.value).map((b) => findTape(TAPES, b.id, text)).find(Boolean)
+  const near = suggestions(TAPES, brandSelect.value, text)
+  const elsewhere = BRANDS.filter((b) => b.id !== brandSelect.value).map((b) => lookup(TAPES, b.id, text)).find(Boolean)
   const options = elsewhere ? [elsewhere, ...near] : near
   // Norbond numbers name a series. The thickness is part of our number.
   const versions = near.length > 0 && near.some((t) => t.number.startsWith(`${text.toUpperCase()} `))
@@ -162,10 +208,10 @@ function mark(index) {
 }
 function open() {
   // A complete number needs no suggestions, and the list would cover the button.
-  shown = findTape(TAPES, brandSelect.value, input.value) ? [] : suggest(TAPES, brandSelect.value, input.value)
+  shown = lookup(TAPES, brandSelect.value, input.value) ? [] : suggestions(TAPES, brandSelect.value, input.value)
   if (!shown.length) return close()
   list.replaceChildren(...shown.map((t, i) => el('li', { id: `tf-option-${i}`, role: 'option', 'aria-selected': 'false', onmousedown: (e) => { e.preventDefault(); choose(t) } },
-    el('strong', {}, t.number), ` ${t.thickness} mm, ${colourText(t)}${t.region ? `, ${t.region}` : ''}`)))
+    el('strong', {}, t.number), ` ${isPet ? petThickness(t) : t.thickness + ' mm'}, ${colourText(t)}${t.region ? `, ${t.region}` : ''}`)))
   list.hidden = false
   active = -1
   input.removeAttribute('aria-activedescendant')
@@ -186,7 +232,8 @@ input.addEventListener('keydown', (e) => {
 })
 const EXAMPLES = { '3m': '4941', tesa: '7055', nitto: 'H8008', saintgobain: 'A7300 1.1', avery: '6111G', scapa: 'AS1670', aftc: '5341', sekisui: '5104A', lohmann: '53511.4', hannam: 'HN-1080TP' }
 function setExample() {
-  input.placeholder = `For example ${EXAMPLES[brandSelect.value]}`
+  const example = isPet ? (brandSelect.value === 'tesa' ? '4965' : TAPES.find(t=>t.brand===brandSelect.value)?.number) : EXAMPLES[brandSelect.value]
+  input.placeholder = example ? `For example ${example}` : 'Enter a tape number'
 }
 brandSelect.addEventListener('change', () => {
   input.value = ''
@@ -198,14 +245,33 @@ $('tf-form').addEventListener('submit', (e) => {
   e.preventDefault()
   const text = input.value.trim()
   if (!text) return input.focus()
-  const tape = findTape(TAPES, brandSelect.value, text)
+  const tape = lookup(TAPES, brandSelect.value, text)
   close()
   if (tape) choose(tape)
   else notFound(text)
 })
 
+function setType(type, keepBrand) {
+  isPet = type === 'pet-film'
+  typeSelect.value = isPet ? 'pet-film' : 'acrylic-foam'
+  const previous = keepBrand || brandSelect.value
+  BRANDS = isPet ? PET_BRANDS : FOAM_BRANDS
+  TAPES = isPet ? PET_TAPES : FOAM_TAPES
+  brandSelect.replaceChildren(...BRANDS.map(b=>el('option',{value:b.id},b.name)))
+  if (BRANDS.some(b=>b.id===previous)) brandSelect.value=previous
+  else if (isPet) brandSelect.value='tesa'
+  input.value=''
+  output.replaceChildren()
+  close()
+  setExample()
+}
+typeSelect.addEventListener('change',()=>{
+  setType(typeSelect.value)
+  history.replaceState(null,'',isPet?'?type=pet-film':location.pathname)
+})
 const params = new URLSearchParams(location.search)
+setType(params.get('type') || 'acrylic-foam', params.get('brand'))
 if (BRANDS.some((b) => b.id === params.get('brand'))) brandSelect.value = params.get('brand')
 setExample()
-const start = findTape(TAPES, brandSelect.value, params.get('tape') || '')
+const start = lookup(TAPES, brandSelect.value, params.get('tape') || '')
 if (start) choose(start)

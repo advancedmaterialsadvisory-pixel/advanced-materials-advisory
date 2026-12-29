@@ -73,3 +73,27 @@ test('every close result meets the rules, and none is dropped for a weaker one o
 test('every source has a known method', () => {
   for (const s of Object.values(SOURCES)) assert.ok(METHODS[s.method], s.title)
 })
+
+import { PET_BRANDS, PET_TAPES } from './pet-data.js'
+import { findPet, petCandidates, chemistry } from './pet-matching.js'
+test('PET inventory has distinct searchable grades and sources', () => {
+  assert.equal(PET_TAPES.length, 454)
+  assert.equal(PET_BRANDS.length, 15)
+  for (const p of PET_TAPES) {
+    assert.equal(findPet(p.brand,p.number),p)
+    assert.ok(p.url.startsWith('https://'))
+  }
+})
+test('PET comparisons never mix foam or suggest unmeasured thickness', () => {
+  for (const p of PET_TAPES) {
+    const results=petCandidates(p)
+    assert.ok(results.length<=15)
+    if(p.thickness===null) assert.equal(results.length,0)
+    for(const {tape:t} of results){
+      assert.notEqual(t.brand,p.brand)
+      assert.ok(t.thickness!==null)
+      if(chemistry(p)) assert.equal(chemistry(t),chemistry(p))
+    }
+  }
+  assert.equal(petCandidates(findPet('tesa','4965')).length,15)
+})
