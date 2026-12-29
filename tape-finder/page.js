@@ -36,10 +36,11 @@ const FOAM = { firm: 'firm', medium: 'medium', soft: 'soft', solid: 'solid acryl
 const ROWS = [
   ['Thickness', (t) => value(t.thickness, 'mm')],
   ['Colour', (t) => t.colour.toLowerCase()],
-  ['Foam', (t) => FOAM[t.foam] || 'not stated'],
+  ['Foam', (t) => (t.notFoam ? 'not a foam tape' : FOAM[t.foam] || 'not stated')],
   ['Suits', (t) => [...t.surfaces].map((s) => SURFACES[s]).join('; ')],
-  ['Peel 90°, steel', (t) => value(t.peel, 'N/cm')],
+  ['Peel, steel', (t) => value(t.peel, 'N/cm')],
   ['Shear', (t) => value(t.shear, 'kPa')],
+  ['Tensile', (t) => value(t.tensile, 'kPa')],
   ['Temperature, long-term', (t) => value(t.tLong, '°C')],
   ['Temperature, short-term', (t) => value(t.tShort, '°C')],
 ]
@@ -86,7 +87,7 @@ function card(own, match) {
   return el('article', { class: 'tf-card' },
     el('div', { class: 'tf-head' }, el('h3', {}, fullName(t)), el('span', { class: `tf-tag tf-${match.level}` }, LEVELS[match.level])),
     el('p', { class: 'tf-family' }, t.family),
-    bullets('Why it is close', match.good, 'tf-good'),
+    bullets('Why it is similar', match.good, 'tf-good'),
     bullets('What to check', match.watch, 'tf-watch'),
     otherNumbers(t, match.siblings),
     el('details', {}, el('summary', {}, 'Compare the values'), table(own, t), t.note ? el('p', { class: 'tf-source' }, t.note) : null, source(own), source(t)))

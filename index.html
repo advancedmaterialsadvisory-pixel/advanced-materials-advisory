@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <!-- Google Analytics 4 (Google tag GTM-NCSPSTWH) with Consent Mode v2.
-       Default = denied: no analytics cookies are set until the visitor accepts in the cookie banner. -->
+       Default = denied. The Google tag is only requested from Google after the visitor accepts in the cookie banner. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -13,14 +13,38 @@
       analytics_storage: 'denied',
       wait_for_update: 500
     });
-    try {
-      if (localStorage.getItem('ama-consent') === 'granted') {
-        gtag('consent', 'update', { analytics_storage: 'granted' });
-      }
-    } catch (e) {}
     gtag('js', new Date());
+    window.amaAllowAnalytics = function () {
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+      if (window.amaTagLoaded) return;
+      window.amaTagLoaded = true;
+      dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-NCSPSTWH';
+      document.head.appendChild(s);
+    };
+    // Withdrawing consent: stop analytics and delete the Google Analytics cookies.
+    window.amaStopAnalytics = function () {
+      gtag('consent', 'update', { analytics_storage: 'denied' });
+      document.cookie.split(';').forEach(function (c) {
+        var name = c.split('=')[0].trim();
+        if (!/^_ga/.test(name)) return;
+        var end = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+        document.cookie = end;
+        document.cookie = end + '; domain=' + location.hostname.replace(/^www\./, '');
+      });
+    };
+    try {
+      if (localStorage.getItem('ama-consent') === 'granted') window.amaAllowAnalytics();
+    } catch (e) {}
+    // The choice can also be changed in another tab, for example on the privacy page.
+    window.addEventListener('storage', function (e) {
+      if (e.key !== 'ama-consent' && e.key !== null) return;
+      if (e.newValue === 'granted') window.amaAllowAnalytics();
+      else window.amaStopAnalytics();
+    });
   </script>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NCSPSTWH"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -141,12 +165,12 @@
         function choice() { try { return localStorage.getItem('ama-consent'); } catch (e) { return null; } }
         document.getElementById('ama-consent-accept').onclick = function () {
           save('granted');
-          gtag('consent', 'update', { analytics_storage: 'granted' });
+          window.amaAllowAnalytics();
           box.hidden = true;
         };
         document.getElementById('ama-consent-decline').onclick = function () {
           save('denied');
-          gtag('consent', 'update', { analytics_storage: 'denied' });
+          window.amaStopAnalytics();
           box.hidden = true;
         };
         window.amaShowConsent = function () { box.hidden = false; };

@@ -23,20 +23,23 @@ export const BRANDS = [
   { id: 'hannam', name: 'Hannam Hi-Tech', range: 'HN series' },
 ]
 
-// Values may only be compared directly when both tapes are in the same method group.
+// `group`: values of the same group are on a similar scale, so their size can be compared roughly.
+// `hours` (waiting time before the test) and `angle` (of the peel test) are only given when the
+// source states them. A result is only called "close" when both tapes have the same group, hours and angle.
 export const METHODS = {
-  astm: { group: 'astm', text: 'Based on ASTM D3330 (peel) and D1002 (shear), after 72 hours' },
-  astm24: { group: 'astm', text: 'Based on ASTM D3330 (peel) and D1002 (shear), after 24 hours' },
+  astm: { group: 'astm', hours: 72, angle: 90, text: 'Based on ASTM D3330 (peel) and D1002 (shear), after 72 hours' },
+  astm24: { group: 'astm', hours: 24, angle: 90, text: 'Based on ASTM D3330 (peel) and D1002 (shear), after 24 hours' },
   astmNoTime: { group: 'astm', text: 'Based on ASTM D3330 (peel) and D1002 (shear). The waiting time before the test is not stated' },
   // Some Avery Dennison sheets state 180° peel, while other sheets of the same range state 90°
-  // for the same or neighbouring tapes. The values are in line, so they stay in one group.
-  avery180: { group: 'astm', text: 'Based on ASTM D3330 (peel) and D1002 or D897 (shear), after 72 hours. This sheet states 180° peel, other sheets of the range state 90°' },
-  avery180day: { group: 'astm', text: 'Based on ASTM D3330 (peel, after 24 hours) and D1002 (shear). This sheet states 180° peel, other sheets of the range state 90°' },
+  // for the same or neighbouring tapes. The values are in line, so they stay in one group,
+  // but the different angle keeps a result from being called "close".
+  avery180: { group: 'astm', hours: 72, angle: 180, text: 'Based on ASTM D3330 (peel) and D1002 or D897 (shear), after 72 hours. This sheet states 180° peel, other sheets of the range state 90°' },
+  avery180day: { group: 'astm', hours: 24, angle: 180, text: 'Based on ASTM D3330 (peel, after 24 hours) and D1002 (shear). This sheet states 180° peel, other sheets of the range state 90°' },
   // This table states no method, but its peel values equal those in tesa's ASTM based
   // technical sheet for every tape that is in both.
   tesaTable: { group: 'astm', text: 'Method not stated, but the values agree with the tesa sheet that is based on ASTM D3330' },
-  nitto: { group: 'nitto', text: 'Nitto method: peel after 30 minutes, shear after 24 hours at 50 mm/min' },
-  jp: { group: 'jp', text: '3M Japan method: after 72 hours, 10 kg roller, 300 mm/min' },
+  nitto: { group: 'nitto', hours: 0.5, angle: 90, text: 'Nitto method: peel after 30 minutes, shear after 24 hours at 50 mm/min' },
+  jp: { group: 'jp', hours: 72, angle: 90, text: '3M Japan method: after 72 hours, 10 kg roller, 300 mm/min' },
   none: { group: null, text: 'Test method not stated in the source' },
 }
 
@@ -159,7 +162,7 @@ export const SOURCES = {
 
 // Family fields: brand, family, foam (firm | medium | soft | solid | null when not stated),
 // surfaces (h = metal, glass; m = ABS, PC, PMMA; l = PP, TPO), and flags:
-// clear, flameRetardant, plasticizer (suits soft PVC), pet (film reinforced), automotive,
+// notFoam (the maker says it is not a foam tape), clear, flameRetardant, plasticizer (suits soft PVC), pet (film reinforced), automotive,
 // region (where it is mainly offered), note.
 // Row: [number, thickness, colour, peel, tensile, shear, short °C, long °C, density, other numbers, source]
 const family = (props, rows) =>
@@ -818,7 +821,7 @@ const aftc = [
 
 // Special acrylic tapes, not foam. The sheet gives T-peel, which cannot be compared with 90° peel.
 const sekisui = [
-  ...family({ brand: 'sekisui', family: '#5100 special acrylic series', foam: _, surfaces: 'h', source: 'sekisui', note: 'The maker calls this a special acrylic tape, not a foam tape. The sheet is old and gives only T-peel, so check with the maker.' }, [
+  ...family({ brand: 'sekisui', family: '#5100 special acrylic series', foam: _, surfaces: 'h', notFoam: true, source: 'sekisui', note: 'The maker calls this a special acrylic tape, not a foam tape. The sheet is old and gives only T-peel, so check with the maker.' }, [
     ['5102A', 0.29, 'White', _, 1200, 1400, _, _, _],
     ['5104A', 0.49, 'White', _, 1000, 1200, _, _, _],
     ['5106A', 0.69, 'White', _, 1000, 1100, _, _, _],

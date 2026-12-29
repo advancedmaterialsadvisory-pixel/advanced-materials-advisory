@@ -19,6 +19,13 @@ export const RULES = {
   weakest: { peel: 0.5, shear: 0.4, peelOtherMethod: 0.4 },
   // Long-term temperature: never show a tape more than `maxBelow` °C under the original.
   temperature: { maxBelow: 45, pointsPerDegree: 0.6, unknown: 6, warnFrom: 10 },
+  // Short-term temperature (for example a paint oven).
+  shortTemperature: { pointsPerDegree: 0.2, unknown: 3, warnFrom: 10 },
+  tensile: { points: 10 },
+  // A result is only called "close" when the short-term limit is less than `shortBelow` °C lower
+  // and no strength value is below `strength` (share of the original).
+  closeLimits: { shortBelow: 30, strength: 0.6 },
+  notFoam: 10,
   foamStep: 5,
   plasticizer: 10,
   mediumSurfaces: 10,
@@ -40,10 +47,22 @@ const round = (n) => Math.round(n * 100) / 100
 
 export const sameMethod = (a, b) => group(a) !== null && group(a) === group(b)
 
+// null = same stated test conditions. Otherwise the reason why they are not the same.
+export function conditionGap(a, b) {
+  if (!sameMethod(a, b)) return 'Peel and shear were not measured in the same way, or the method is not stated, so do not compare the numbers directly'
+  const [x, y] = [a, b].map((t) => METHODS[SOURCES[t.source].method])
+  if (!x.hours || !y.hours || !x.angle || !y.angle) return 'The test conditions are not fully stated for both tapes, so the strength comparison is only a rough guide'
+  const gaps = []
+  if (x.hours !== y.hours) gaps.push(`${x.hours} and ${y.hours} hours of waiting time`)
+  if (x.angle !== y.angle) gaps.push(`${x.angle}° and ${y.angle}° peel`)
+  return gaps.length ? `The strength tests differ (${gaps.join(', ')}), so the comparison is only a rough guide` : null
+}
+
 const BRAND_WORDS = /3M|VHB|TESA|ACXPLUS|NITTO|HYPERJOINT|SAINT[ -]?GOBAIN|NORBOND|AVERY|DENNISON|AFB|SCAPA|AFTC|SILVERTAPE|SEKISUI|LOHMANN|DUPLOCOLL|HANNAM|HI-?TECH/g
-// "tesa® 7055", "vhb 4941 f" and "RP+110" all have to work.
+// "tesa® 7055", "vhb 4941 f" and "RP+110" all have to work. A decimal point (or comma) is kept
+// as P, because "A7200 1.0" (1 mm) is not "A7200 10".
 export const normalise = (text) =>
-  String(text).toUpperCase().replace(BRAND_WORDS, '').replace(/[^A-Z0-9]/g, '')
+  String(text).toUpperCase().replace(BRAND_WORDS, '').replace(/(\d)[.,](?=\d)/g, '$1P').replace(/[^A-Z0-9]/g, '')
 
 export function findTape(tapes, brand, text) {
   const key = normalise(text)
@@ -80,11 +99,14 @@ function blocked(own, other) {
   return null
 }
 
+const missing = (own, other, key) => (own[key] === null && other[key] === null ? 'both are' : own[key] === null ? 'the value of your tape is' : 'the value of this tape is')
+
 function compare(own, other) {
   let points = 100
   const good = []
   const watch = []
   const same = sameMethod(own, other)
+  let complete = true
 
   const gap = Math.abs(own.thickness - other.thickness)
   points -= RULES.thickness.points * (gap / thicknessWindow(own.thickness))
@@ -99,6 +121,8 @@ function compare(own, other) {
     const rule = RULES[key]
     if (own[key] === null || other[key] === null) {
       points -= rule.unknown
+      complete = false
+      watch.push(`${name} strength cannot be compared, because ${missing(own, other, key)} not stated`)
       continue
     }
     const ratio = Math.min(own[key], other[key]) / Math.max(own[key], other[key])
@@ -109,7 +133,14 @@ function compare(own, other) {
     else good.push(`${name} strength is higher on paper`)
   }
   const bothMeasured = ['peel', 'shear'].some((k) => own[k] !== null && other[k] !== null)
-  if (bothMeasured && !same) watch.push('Peel and shear were not measured in the same way, or the method is not stated, so do not compare the numbers directly')
+  const conditions = conditionGap(own, other)
+  if (bothMeasured && conditions) watch.push(conditions)
+
+  if (same && own.tensile !== null && other.tensile !== null && other.tensile < own.tensile) {
+    const ratio = other.tensile / own.tensile
+    points -= RULES.tensile.points * (1 - ratio)
+    if (ratio < 0.8) watch.push(`Tensile strength is ${Math.round((1 - ratio) * 100)}% lower on paper`)
+  }
 
   if (own.tLong !== null && other.tLong !== null) {
     const below = own.tLong - other.tLong
@@ -118,7 +149,22 @@ function compare(own, other) {
     else good.push(below < -RULES.temperature.warnFrom ? 'Higher long-term temperature limit' : 'Similar long-term temperature limit')
   } else {
     points -= RULES.temperature.unknown
-    watch.push('Long-term temperature limits cannot be compared, because one is not stated')
+    complete = false
+    watch.push(`Long-term temperature limits cannot be compared, because ${missing(own, other, 'tLong')} not stated`)
+  }
+  if (own.tShort !== null && other.tShort !== null) {
+    const below = own.tShort - other.tShort
+    if (below > 0) points -= below * RULES.shortTemperature.pointsPerDegree
+    if (below >= RULES.shortTemperature.warnFrom) watch.push(`Short-term temperature limit is ${below} °C lower. Check it if the part goes through an oven`)
+  } else {
+    points -= RULES.shortTemperature.unknown
+    complete = false
+    watch.push(`Short-term temperature limits cannot be compared, because ${missing(own, other, 'tShort')} not stated`)
+  }
+
+  if (Boolean(own.notFoam) !== Boolean(other.notFoam)) {
+    points -= RULES.notFoam
+    watch.push(other.notFoam ? 'Not a foam tape, according to the maker' : 'A foam tape, while your tape is not')
   }
 
   if (FOAM.includes(own.foam) && FOAM.includes(other.foam)) {
@@ -157,8 +203,12 @@ function compare(own, other) {
   if (other.region) watch.push(`Mainly offered in ${other.region}`)
 
   const limited = own.peel === null || other.peel === null
-  // "close" needs peel values that can really be compared.
-  const level = limited ? 'limited' : same && points >= RULES.close ? 'close' : 'possible'
+  // "close" needs complete values, the same stated test conditions and no large drop in one value.
+  const limit = RULES.closeLimits
+  const weaker = ['peel', 'shear', 'tensile'].some((k) => own[k] !== null && other[k] !== null && other[k] < own[k] * limit.strength)
+  const close = complete && !conditions && !weaker && own.tShort - other.tShort < limit.shortBelow &&
+    Boolean(own.notFoam) === Boolean(other.notFoam) && points >= RULES.close
+  const level = limited ? 'limited' : close ? 'close' : 'possible'
   return { tape: other, points, level, good, watch }
 }
 
@@ -205,6 +255,10 @@ export function siblings(tapes, own) {
     .sort((a, b) => Boolean(b.colour) - Boolean(a.colour) || b.same - a.same || a.tape.number.localeCompare(b.tape.number))
 }
 
+const LEVEL_ORDER = ['close', 'possible', 'limited']
+// The same order for one brand and for all brands, so that a better label is never dropped for a weaker one.
+const byLevel = (a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level) || b.points - a.points
+
 const EMPTY = {
   clear: 'We have no transparent acrylic tape of this brand in our data.',
   flame: 'We have no flame retardant acrylic foam tape of this brand in our data.',
@@ -229,12 +283,12 @@ export function matchBrand(tapes, own, brand) {
   }
   const ranked = results
     .filter((r) => r.points >= RULES.show)
-    .sort((a, b) => b.points - a.points || a.tape.number.localeCompare(b.tape.number))
+    .sort((a, b) => byLevel(a, b) || a.tape.number.localeCompare(b.tape.number))
   const matches = []
   const used = new Set()
   for (const result of ranked) {
     if (used.has(result.tape) || matches.length === RULES.maxResults) continue
-    if (matches.length >= RULES.showExtra.after && result.points < RULES.showExtra.points) break
+    if (matches.length >= RULES.showExtra.after && result.points < RULES.showExtra.points) continue
     const twins = siblings(tapes, result.tape).filter((s) => !used.has(s.tape) && ranked.some((r) => r.tape === s.tape))
     for (const t of [result.tape, ...twins.map((s) => s.tape)]) used.add(t)
     matches.push({ ...result, siblings: twins })
@@ -245,15 +299,12 @@ export function matchBrand(tapes, own, brand) {
   return { matches, reason: EMPTY[results.length ? 'score' : furthest || 'score'] }
 }
 
-const LEVEL_ORDER = ['close', 'possible', 'limited']
-
 // Closest tapes of several brands, at most RULES.maxTotal together. Every brand with a match keeps
 // its best one. The other places go to the best remaining tapes, whatever the brand.
 export function matchAll(tapes, own, brands) {
   const results = brands.map((brand) => ({ brand, ...matchBrand(tapes, own, brand) }))
-  const rank = (a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level) || b.points - a.points
-  const first = results.flatMap((r) => r.matches.slice(0, 1)).sort(rank)
-  const rest = results.flatMap((r) => r.matches.slice(1)).sort(rank)
+  const first = results.flatMap((r) => r.matches.slice(0, 1)).sort(byLevel)
+  const rest = results.flatMap((r) => r.matches.slice(1)).sort(byLevel)
   const kept = new Set([...first, ...rest].slice(0, RULES.maxTotal))
   return results.map((r) => ({ ...r, matches: r.matches.filter((m) => kept.has(m)) }))
 }
