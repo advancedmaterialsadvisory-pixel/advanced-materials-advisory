@@ -3,7 +3,8 @@ import { copyFile, mkdir, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import { SITE, EMAIL, esc, person, layout } from './layout.mjs'
-import { BRANDS, SOURCES, TAPES, TYPES } from '../tape-finder/tapes.js'
+import { BRANDS, METHODS, SOURCES, TAPES, TYPES } from '../tape-finder/tapes.js'
+import { RULES } from '../tape-finder/matching.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const outDir = path.join(root, 'dist', 'tape-finder')
@@ -14,7 +15,7 @@ const ids = new Set()
 for (const t of TAPES) {
   const numbers = [t.thickness, t.peel, t.tensile, t.shear, t.tShort, t.tLong, t.density]
   if (ids.has(t.id)) throw new Error(`tape-finder: ${t.id} is listed twice`)
-  if (!SOURCES[t.source]) throw new Error(`tape-finder: ${t.id} has no known source`)
+  if (!SOURCES[t.source] || !METHODS[SOURCES[t.source].method]) throw new Error(`tape-finder: ${t.id} has no known source or method`)
   if (!(t.thickness > 0) || !numbers.every((n) => n === null || typeof n === 'number')) throw new Error(`tape-finder: ${t.id} has a wrong value`)
   ids.add(t.id)
 }
@@ -60,18 +61,22 @@ const css = `
   .tf-ask p{margin:0}
   .tf-near{display:flex;flex-wrap:wrap;gap:8px}
   .tf-near button{font:inherit;font-size:15px;background:#fff;border:1px solid #94a3b8;border-radius:999px;padding:6px 14px;cursor:pointer;color:#0f172a}
+  .tf-jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+  .tf-jump p{margin:0;width:100%}
+  .tf-jump button{font:inherit;font-size:15px;background:#fff;border:1px solid #94a3b8;border-radius:999px;padding:6px 14px;cursor:pointer;color:#0f172a}
+  #tf-result section{scroll-margin-top:16px}
   .tf-all summary{cursor:pointer;font-weight:600}
   .tf-all p{font-size:15px}
   @media (max-width:560px){.tf-form{grid-template-columns:1fr}nav a{font-size:14px}}
 `
 
 const description =
-  'Enter a 3M VHB, tesa ACXplus or Nitto HYPERJOINT tape number and see the closest acrylic foam tapes of the other two brands, with the reasons and the data sheets.'
+  `Enter a 3M VHB, tesa ACXplus, Nitto, Avery Dennison or other acrylic foam tape number and see the closest tapes from ${BRANDS.length} brands, with the data sheets.`
 const faq = [
   ['Is a tape from the results a direct replacement?', 'No. The results are the closest tapes by published data sheet values. Surface, joint design, temperature, ageing and approvals decide whether a change works, so test on your own parts first.'],
-  ['Why is a result only called a possible match?', 'Suppliers measure peel and shear in different ways. For example, Nitto states peel after 30 minutes, while 3M and tesa state it after 72 hours. If the methods differ or are not stated, the numbers cannot be compared directly. A result is also only possible when other values differ more.'],
+  ['Why is a result only called a possible match?', 'Suppliers measure peel and shear in different ways. For example, Nitto states peel after 30 minutes, Scapa after 24 hours, and 3M and tesa after 72 hours. If the methods differ or are not stated, the numbers cannot be compared directly. A result is also only possible when other values differ more.'],
   ['Why do some tapes of one maker have the same values?', 'Makers sometimes sell a tape under several numbers, for example with a paper or a film liner, in another colour or in another product range. We show these numbers together, because price and availability can differ. Only the liner versions are confirmed by the maker. For the others we compare published values, which does not prove that the tapes are identical.'],
-  ['Where do the values come from?', 'From public supplier data sheets, brochures and, for a few Korean types, a dealer list. Each result names its source and the date it was read. The current data sheet of the supplier always applies.'],
+  ['Where do the values come from?', 'From public supplier data sheets, brochures and, where the maker publishes no values, from dealers or converters. This is the case for AFTC, Hannam Hi-Tech, Sekisui and a few Korean 3M types. Each result names its source and the date it was read. The current data sheet of the supplier always applies.'],
 ]
 const ld = {
   '@context': 'https://schema.org',
@@ -82,9 +87,9 @@ const ld = {
 }
 const option = (o) => `<option value="${o.id}">${esc(o.name)}</option>`
 const content = `    <p class="crumbs"><a href="/">Home</a> › Tape comparison</p>
-    <h1>Find a similar acrylic foam tape from 3M, tesa or Nitto</h1>
-    <p class="meta">Enter the tape you use today. You get up to five of the closest tapes from each of the other two brands, what to check before you change, and other numbers of the same maker with the same or nearly the same values.</p>
-    <p class="meta">This comparison keeps growing: more tape types and brands will follow.</p>
+    <h1>Find a similar acrylic foam tape from ${BRANDS.length} brands</h1>
+    <p class="meta">Enter the tape you use today. You get up to ${RULES.maxTotal} of the closest tapes from the other brands, what to check before you change, and other numbers of the same maker with the same or nearly the same values.</p>
+    <p class="meta">Brands: ${esc(BRANDS.map((b) => b.name).join(', '))}. This comparison keeps growing: more tape types and brands will follow.</p>
     <form class="tf-form" id="tf-form" autocomplete="off">
       <div><label for="tf-brand">Brand</label><select id="tf-brand">${BRANDS.map(option).join('')}</select></div>
       <div><label for="tf-type">Type of tape</label><select id="tf-type">${TYPES.map(option).join('')}</select></div>
@@ -98,10 +103,10 @@ ${faq.map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${esc(a)}</p>`).join('\n')
     <details class="tf-all"><summary>All ${TAPES.length} tapes in the finder</summary>
 ${BRANDS.map((b) => `      <h3>${esc(b.name)}</h3>\n      <p>${TAPES.filter((t) => t.brand === b.id).map((t) => esc(t.number)).join(', ')}</p>`).join('\n')}
     </details>
-    <p class="tf-source">Independent comparison, not connected to or approved by the suppliers. 3M and VHB are trademarks of 3M, tesa and ACXplus of tesa SE, Nitto and HYPERJOINT of Nitto Denko. Values are typical values from the suppliers and not a specification. No guarantee that they are complete or current.</p>
+    <p class="tf-source">Independent comparison, not connected to or approved by the suppliers. 3M and VHB are trademarks of 3M, tesa and ACXplus of tesa SE, Nitto and HYPERJOINT of Nitto Denko, Norbond of Saint-Gobain, AFB of Avery Dennison, Scapa of Scapa Group, SilverTape of AFTC, DuploCOLL of Lohmann. Other names belong to their owners. Values are typical values from the suppliers and not a specification. No guarantee that they are complete or current.</p>
     <script type="module" src="/tape-finder/page.js"></script>`
 
 await mkdir(outDir, { recursive: true })
-await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: 3M VHB, tesa ACXplus and Nitto Alternatives', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
+await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: 3M VHB, tesa ACXplus and More Alternatives', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
 for (const file of ['tapes.js', 'matching.js', 'page.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
 console.log(`build-tape-finder: wrote the page with ${TAPES.length} tapes`)

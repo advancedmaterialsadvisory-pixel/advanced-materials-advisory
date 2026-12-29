@@ -295,8 +295,8 @@ export default function EVBatteryExpertWebsite() {
           <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-5 lg:grid-cols-[1.4fr_1fr] lg:items-center lg:px-8">
             <div>
               <p className="mb-3 text-xs font-bold uppercase tracking-[0.18em] text-sky-300 sm:text-sm">Free tool</p>
-              <h2 className="text-3xl font-black tracking-tight sm:text-4xl">Compare acrylic foam tapes from 3M, tesa and Nitto</h2>
-              <p className="mt-4 text-base leading-8 text-slate-300 sm:text-lg">Enter the tape you use today and see the closest tapes from the other two brands, with the reasons and the data sheets.</p>
+              <h2 className="text-3xl font-black tracking-tight sm:text-4xl">Compare acrylic foam tapes from 10 brands</h2>
+              <p className="mt-4 text-base leading-8 text-slate-300 sm:text-lg">Enter the tape you use today, for example from 3M, tesa, Nitto, Avery Dennison or Saint-Gobain, and see up to 15 of the closest tapes from the other brands, with the reasons and the data sheets.</p>
               <p className="mt-3 text-base leading-8 text-slate-300">The comparison keeps growing: more tape types and brands will follow.</p>
             </div>
             <a href="/tape-finder/" className="flex w-full items-center justify-center gap-3 rounded-2xl bg-sky-400 px-8 py-7 text-center text-2xl font-black text-slate-950 shadow-lg transition hover:bg-sky-300 sm:text-3xl">

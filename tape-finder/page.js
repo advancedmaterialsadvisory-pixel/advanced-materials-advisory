@@ -1,6 +1,6 @@
 // Browser code for /tape-finder/. The data and the rules live in tapes.js and matching.js.
 import { BRANDS, METHODS, SOURCES, TAPES } from './tapes.js'
-import { findTape, linerVersions, matchBrand, siblings, suggest } from './matching.js'
+import { findTape, linerVersions, matchAll, siblings, suggest } from './matching.js'
 
 const $ = (id) => document.getElementById(id)
 const brandSelect = $('tf-brand')
@@ -16,6 +16,7 @@ const LEVELS = {
 }
 
 const brandName = (id) => BRANDS.find((b) => b.id === id).name
+const colourText = (t) => (t.colour === 'Not stated' ? 'colour not stated' : t.colour.toLowerCase())
 const fullName = (t) => `${brandName(t.brand)} ${t.number}`
 
 function el(tag, props = {}, ...children) {
@@ -100,14 +101,20 @@ function show(own) {
   const parts = [
     el('section', { class: 'tf-own' },
       el('p', { class: 'tf-label' }, 'Your tape'), el('h2', {}, fullName(own)),
-      el('p', { class: 'tf-family' }, `${own.family} · ${own.thickness} mm · ${own.colour.toLowerCase()}${own.region ? ` · mainly offered in ${own.region}` : ''}`),
+      el('p', { class: 'tf-family' }, `${own.family} · ${own.thickness} mm · ${colourText(own)}${own.region ? ` · mainly offered in ${own.region}` : ''}`),
       own.note ? el('p', { class: 'tf-family' }, own.note) : null,
       own.peel === null ? el('p', { class: 'tf-family' }, 'We found no peel value for this tape, so the matches rest mainly on thickness and type.') : null,
       otherNumbers(own, siblings(TAPES, own))),
   ]
-  for (const brand of BRANDS.filter((b) => b.id !== own.brand)) {
-    const { matches, reason } = matchBrand(TAPES, own, brand.id)
-    parts.push(el('section', {}, el('h2', {}, `Closest from ${brand.name}`),
+  const results = matchAll(TAPES, own, BRANDS.filter((b) => b.id !== own.brand).map((b) => b.id))
+  const found = results.filter((r) => r.matches.length)
+  if (found.length) {
+    const total = found.reduce((sum, r) => sum + r.matches.length, 0)
+    parts.push(el('nav', { class: 'tf-jump', 'aria-label': 'Results by brand' }, el('p', {}, `${total} similar ${total === 1 ? 'tape' : 'tapes'} found. Go to:`),
+      ...found.map((r) => el('button', { type: 'button', onclick: () => $(`tf-from-${r.brand}`).scrollIntoView({ block: 'start' }) }, `${brandName(r.brand)} (${r.matches.length})`))))
+  }
+  for (const { brand, matches, reason } of results) {
+    parts.push(el('section', { id: `tf-from-${brand}` }, el('h2', {}, `Closest from ${brandName(brand)}`),
       ...(matches.length ? matches.map((m) => card(own, m)) : [el('p', { class: 'tf-none' }, el('strong', {}, 'No close match. '), reason)])))
   }
   parts.push(el('p', { class: 'tf-warning' }, el('strong', {}, 'Closest by data sheet does not mean equivalent. '), 'Always test on your own parts before you change a tape.'))
@@ -126,7 +133,10 @@ function notFound(text) {
   const near = suggest(TAPES, brandSelect.value, text)
   const elsewhere = BRANDS.filter((b) => b.id !== brandSelect.value).map((b) => findTape(TAPES, b.id, text)).find(Boolean)
   const options = elsewhere ? [elsewhere, ...near] : near
+  // Norbond numbers name a series. The thickness is part of our number.
+  const versions = near.length > 0 && near.some((t) => t.number.startsWith(`${text.toUpperCase()} `))
   output.replaceChildren(
+    versions ? el('p', { class: 'tf-none' }, el('strong', {}, `${brandName(brandSelect.value)} ${text.toUpperCase()} comes in several thicknesses. `), 'Which one do you use?') :
     el('p', { class: 'tf-none' }, el('strong', {}, `We do not have ${brandName(brandSelect.value)} ${text} in our data. `), options.length ? 'Did you mean one of these?' : 'Check the number on the roll or the data sheet.'),
     el('div', { class: 'tf-near' }, ...options.map((t) => el('button', { type: 'button', onclick: () => { brandSelect.value = t.brand; choose(t) } }, fullName(t)))),
     askDarek('Send the tape number and what it bonds.', `Alternative to ${brandName(brandSelect.value)} ${text}`))
@@ -154,7 +164,7 @@ function open() {
   shown = findTape(TAPES, brandSelect.value, input.value) ? [] : suggest(TAPES, brandSelect.value, input.value)
   if (!shown.length) return close()
   list.replaceChildren(...shown.map((t, i) => el('li', { id: `tf-option-${i}`, role: 'option', 'aria-selected': 'false', onmousedown: (e) => { e.preventDefault(); choose(t) } },
-    el('strong', {}, t.number), ` ${t.thickness} mm, ${t.colour.toLowerCase()}${t.region ? `, ${t.region}` : ''}`)))
+    el('strong', {}, t.number), ` ${t.thickness} mm, ${colourText(t)}${t.region ? `, ${t.region}` : ''}`)))
   list.hidden = false
   active = -1
   input.removeAttribute('aria-activedescendant')
@@ -173,7 +183,7 @@ input.addEventListener('keydown', (e) => {
     choose(shown[active])
   }
 })
-const EXAMPLES = { '3m': '4941', tesa: '7055', nitto: 'H8008' }
+const EXAMPLES = { '3m': '4941', tesa: '7055', nitto: 'H8008', saintgobain: 'A7300 1.1', avery: '6111G', scapa: 'AS1670', aftc: '5341', sekisui: '5104A', lohmann: '53511.4', hannam: 'HN-1080TP' }
 function setExample() {
   input.placeholder = `For example ${EXAMPLES[brandSelect.value]}`
 }
