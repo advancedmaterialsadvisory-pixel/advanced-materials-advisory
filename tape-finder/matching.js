@@ -3,7 +3,9 @@
 import { LINER_VERSIONS, METHODS, SOURCES } from './tapes.js'
 
 export const RULES = {
+  // Most tapes shown for one brand, and for all other brands together.
   maxResults: 5,
+  maxTotal: 15,
   // Tapes of ONE maker count as "same or nearly the same values" when the thickness and the
   // long-term temperature are equal and the other values differ by no more than this share.
   siblings: { strength: 0.12, density: 0.05, thickness: 0.02 },
@@ -38,9 +40,10 @@ const round = (n) => Math.round(n * 100) / 100
 
 export const sameMethod = (a, b) => group(a) !== null && group(a) === group(b)
 
+const BRAND_WORDS = /3M|VHB|TESA|ACXPLUS|NITTO|HYPERJOINT|SAINT[ -]?GOBAIN|NORBOND|AVERY|DENNISON|AFB|SCAPA|AFTC|SILVERTAPE|SEKISUI|LOHMANN|DUPLOCOLL|HANNAM|HI-?TECH/g
 // "tesa® 7055", "vhb 4941 f" and "RP+110" all have to work.
 export const normalise = (text) =>
-  String(text).toUpperCase().replace(/3M|VHB|TESA|ACXPLUS|NITTO|HYPERJOINT/g, '').replace(/[^A-Z0-9]/g, '')
+  String(text).toUpperCase().replace(BRAND_WORDS, '').replace(/[^A-Z0-9]/g, '')
 
 export function findTape(tapes, brand, text) {
   const key = normalise(text)
@@ -240,4 +243,17 @@ export function matchBrand(tapes, own, brand) {
   // Report the furthest step any tape reached, which is the real reason nothing is left.
   const furthest = ORDER.filter((r) => reasons.includes(r)).pop()
   return { matches, reason: EMPTY[results.length ? 'score' : furthest || 'score'] }
+}
+
+const LEVEL_ORDER = ['close', 'possible', 'limited']
+
+// Closest tapes of several brands, at most RULES.maxTotal together. Every brand with a match keeps
+// its best one. The other places go to the best remaining tapes, whatever the brand.
+export function matchAll(tapes, own, brands) {
+  const results = brands.map((brand) => ({ brand, ...matchBrand(tapes, own, brand) }))
+  const rank = (a, b) => LEVEL_ORDER.indexOf(a.level) - LEVEL_ORDER.indexOf(b.level) || b.points - a.points
+  const first = results.flatMap((r) => r.matches.slice(0, 1)).sort(rank)
+  const rest = results.flatMap((r) => r.matches.slice(1)).sort(rank)
+  const kept = new Set([...first, ...rest].slice(0, RULES.maxTotal))
+  return results.map((r) => ({ ...r, matches: r.matches.filter((m) => kept.has(m)) }))
 }
