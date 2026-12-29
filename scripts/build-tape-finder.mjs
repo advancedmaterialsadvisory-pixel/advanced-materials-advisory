@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import { SITE, EMAIL, esc, person, layout } from './layout.mjs'
 import { BRANDS, METHODS, SOURCES, TAPES, TYPES } from '../tape-finder/tapes.js'
+import { PET_BRANDS, PET_TAPES } from '../tape-finder/pet-data.js'
 import { RULES } from '../tape-finder/matching.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -70,8 +71,14 @@ const css = `
   @media (max-width:560px){.tf-form{grid-template-columns:1fr}nav a{font-size:14px}}
 `
 
+const petIds = new Set()
+for (const t of PET_TAPES) {
+  const id = t.brand + ':' + t.number
+  if (petIds.has(id) || !PET_BRANDS.some(b=>b.id===t.brand) || !t.number || !t.url.startsWith('https://') || !(t.thickness === null || (Number.isFinite(t.thickness) && t.thickness > 0))) throw new Error('Invalid PET row: '+id)
+  petIds.add(id)
+}
 const description =
-  `Enter a 3M VHB, tesa ACXplus, Nitto, Avery Dennison or other acrylic foam tape number and see the closest tapes from ${BRANDS.length} brands, with the data sheets.`
+  `Compare ${TAPES.length} acrylic foam tapes and ${PET_TAPES.length} PET double-sided tape grades, including 3M, tesa and Nitto, with source documents.`
 const faq = [
   ['Is a tape from the results a direct replacement?', 'No. The results are the closest tapes by published data sheet values. Surface, joint design, temperature, ageing and approvals decide whether a change works, so test on your own parts first.'],
   ['What do the labels mean?', '“Close by data sheet” means that peel, shear and temperature limits are stated for both tapes, that both makers state the same test conditions, and that no value is much lower. “Possible match” means that the tapes are similar, but a value is missing, was tested differently or differs more. “Limited data” means that a peel value is missing. No label confirms that a tape works in your application.'],
@@ -82,18 +89,18 @@ const faq = [
 const ld = {
   '@context': 'https://schema.org',
   '@graph': [
-    { '@type': 'WebApplication', '@id': `${url}#app`, name: 'Acrylic foam tape finder', description, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, author: person },
+    { '@type': 'WebApplication', '@id': `${url}#app`, name: 'Industrial tape finder', description, url, applicationCategory: 'BusinessApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, author: person },
     { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ],
 }
 const option = (o) => `<option value="${o.id}">${esc(o.name)}</option>`
 const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
-    <h1>Find a similar acrylic foam tape from ${BRANDS.length} brands</h1>
+    <h1>Find similar industrial tapes</h1>
     <p class="meta">Enter the tape you use today. You get up to ${RULES.maxTotal} of the closest tapes from the other brands, what to check before you change, and other numbers of the same maker with the same or nearly the same values.</p>
-    <p class="meta">Brands: ${esc(BRANDS.map((b) => b.name).join(', '))}. This comparison keeps growing: more tape types and brands will follow.</p>
+    <p class="meta">Acrylic foam: ${TAPES.length} tapes from ${BRANDS.length} brands. PET double-sided: ${PET_TAPES.length} catalogue grades from ${PET_BRANDS.length} manufacturer groups. PET comparisons are preliminary.</p>
     <form class="tf-form" id="tf-form" autocomplete="off">
       <div><label for="tf-brand">Brand</label><select id="tf-brand">${BRANDS.map(option).join('')}</select></div>
-      <div><label for="tf-type">Type of tape</label><select id="tf-type">${TYPES.map(option).join('')}</select></div>
+      <div><label for="tf-type">Type of tape</label><select id="tf-type">${[...TYPES,{id:"pet-film",name:"PET double-sided film tapes"}].map(option).join('')}</select></div>
       <div class="tf-wide"><label for="tf-number">Tape number</label><input id="tf-number" type="text" placeholder="For example 4941" autocapitalize="characters" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tf-list" /><ul id="tf-list" role="listbox" aria-label="Tape numbers" hidden></ul></div>
       <button type="submit">Find similar tapes</button>
     </form>
@@ -101,13 +108,17 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <div id="tf-result" data-email="${EMAIL}" aria-live="polite"></div>
     <h2>Good to know</h2>
 ${faq.map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${esc(a)}</p>`).join('\n')}
-    <details class="tf-all"><summary>All ${TAPES.length} tapes in the finder</summary>
+    <details class="tf-all"><summary>All ${TAPES.length} acrylic foam tapes</summary>
 ${BRANDS.map((b) => `      <h3>${esc(b.name)}</h3>\n      <p>${TAPES.filter((t) => t.brand === b.id).map((t) => esc(t.number)).join(', ')}</p>`).join('\n')}
+    </details>
+    <details class="tf-all"><summary>All ${PET_TAPES.length} PET double-sided tape grades</summary>
+${PET_BRANDS.map(b=>`      <h3>${esc(b.name)}</h3>
+      <p>${PET_TAPES.filter(t=>t.brand===b.id).map(t=>`<a href="?type=pet-film&amp;brand=${encodeURIComponent(t.brand)}&amp;tape=${encodeURIComponent(t.number)}">${esc(t.number)}</a>`).join(', ')}</p>`).join('\n')}
     </details>
     <p class="tf-source">Independent comparison, not connected to or approved by the suppliers. 3M and VHB are trademarks of 3M, tesa and ACXplus of tesa SE, Nitto and HYPERJOINT of Nitto Denko, Norbond of Saint-Gobain, AFB of Avery Dennison, Scapa of Scapa Group, SilverTape of AFTC, DuploCOLL of Lohmann. Other names belong to their owners. Values are typical values from the suppliers and not a specification. No guarantee that they are complete or current.</p>
     <script type="module" src="/tape-finder/page.js"></script>`
 
 await mkdir(outDir, { recursive: true })
-await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: 3M VHB, tesa ACXplus and More Alternatives', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
-for (const file of ['tapes.js', 'matching.js', 'page.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
-console.log(`build-tape-finder: wrote the page with ${TAPES.length} tapes`)
+await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: Acrylic Foam and PET Double-Sided Tapes', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
+for (const file of ['tapes.js', 'matching.js', 'page.js', 'pet-data.js', 'pet-matching.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
+console.log(`build-tape-finder: wrote the page with ${TAPES.length} foam tapes and ${PET_TAPES.length} PET grades`)
