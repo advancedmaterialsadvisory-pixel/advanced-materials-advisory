@@ -7,10 +7,7 @@ const legacy = $('tf-form')
 const legacyResult = $('tf-result')
 const type = $('tf-type')
 const brand = $('fc-brand')
-const sides = $('fc-sides')
 const query = $('fc-query')
-const min = $('fc-min')
-const max = $('fc-max')
 const results = $('fc-results')
 const count = $('fc-count')
 const selection = $('fc-comparison')
@@ -57,15 +54,9 @@ function compare(){
       el('tbody',{},...rows.map(([label,get])=>el('tr',{},el('th',{scope:'row'},label),...selected.map(r=>el('td',{},get(r))))))))))
 }
 function render(){
-  const low=min.value===''?null:Number(min.value)
-  const high=max.value===''?null:Number(max.value)
-  if((low!==null&&low<0)||(high!==null&&high<0)||(low!==null&&high!==null&&low>high)){
-    count.textContent='Enter a valid thickness range.'
-    results.replaceChildren()
-    compare()
-    return
-  }
-  const rows=filterFoam(FOAM_ROWS,{category,brand:brand.value,sides:sides.value,query:query.value,min:low,max:high})
+  const needle=query.value.trim().toLowerCase()
+  const rows=filterFoam(FOAM_ROWS,{category,brand:brand.value})
+    .filter(r=>r.grade.toLowerCase().includes(needle))
     .sort((a,b)=>a.manufacturer.localeCompare(b.manufacturer)||a.grade.localeCompare(b.grade,undefined,{numeric:true}))
   count.textContent=rows.length+' entries · '+rows.filter(r=>r.record_type==='grade').length+' named grades · '+rows.filter(r=>r.record_type==='series').length+' product series'
   results.replaceChildren()
@@ -91,7 +82,7 @@ function render(){
   }
   compare()
 }
-function clearFilters(){brand.value='';sides.value='';query.value='';min.value='';max.value=''}
+function clearFilters(){brand.value='';query.value=''}
 function mark(id){tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.foamCategory===id)))}
 function openCategory(id,updateUrl=true){
   const legacyMode=id==='acrylic-foam'||id==='pet-film'
@@ -122,7 +113,7 @@ function openCategory(id,updateUrl=true){
 }
 tabs.forEach(b=>b.addEventListener('click',()=>openCategory(b.dataset.foamCategory)))
 type.addEventListener('change',()=>mark(type.value))
-for(const field of [brand,sides,query,min,max]) field.addEventListener('input',render)
+for(const field of [brand,query]) field.addEventListener('input',render)
 $('fc-reset').addEventListener('click',()=>{clearFilters();render()})
 const params=new URLSearchParams(location.search)
 const initial=params.get('foam')
