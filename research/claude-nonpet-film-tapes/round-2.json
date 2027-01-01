@@ -1,0 +1,294 @@
+{
+ "date": "2027-01-01",
+ "status": "research draft by Claude, round 2; do not publish",
+ "note": "Adds to claude-nonpet-film-tapes.json. Where both files speak about the same tape, this one wins. null means not found.",
+ "additions": [
+  {
+   "brand": "3M",
+   "grade": "9425",
+   "backing": "PVC",
+   "backingDetail": "uPVC film",
+   "carrierUm": 40,
+   "adhesiveA": "High-tack acrylic (420), permanent",
+   "adhesiveB": "Medium-tack acrylic (1050), removable",
+   "thicknessUm": 130,
+   "peelPublished": null,
+   "shearPublished": null,
+   "tempShort": "232 °C (adhesive)",
+   "tempLong": null,
+   "tempRange": "Carrier dimensionally stable to 52 °C",
+   "application": "Removable and repositionable mounting",
+   "sourceUrl": "https://www.3m.com/3M/en_US/p/dc/v000176289/",
+   "kind": "grade",
+   "confidence": "check",
+   "dataNote": "Differential tape. 3M gives 5 mil (0.13 mm) in the table but 5.8 mil in the title, and the layers published on the EMEA page (60+40+60 µm) add up to 160 µm. 9425HT is a different tape with PET carrier; do not merge.",
+   "sides": 2,
+   "missing": [
+    "peelPublished",
+    "shearPublished"
+   ]
+  },
+  {
+   "brand": "3M",
+   "grade": "4390",
+   "backing": "PI",
+   "backingDetail": "Polyimide film",
+   "carrierUm": null,
+   "adhesiveA": "Silicone",
+   "adhesiveB": "Silicone",
+   "thicknessUm": 130,
+   "peelPublished": "4.5 (unit not clear in the text, probably N/cm), 180°, 20 min, PET backing",
+   "shearPublished": null,
+   "tempShort": null,
+   "tempLong": null,
+   "tempRange": null,
+   "application": null,
+   "sourceUrl": "https://multimedia.3m.com/mws/media/1133658O/3m-thin-bonding-tape-selection-guide.pdf?fn=ISD-260-I.pdf",
+   "kind": "grade",
+   "confidence": "check",
+   "dataNote": "Japan only, from the Japanese 3M selection guide. Not listed in the other Japanese catalogue I read (2062217O), so availability is open.",
+   "sides": 2,
+   "missing": [
+    "carrierUm",
+    "shearPublished",
+    "temperature"
+   ]
+  },
+  {
+   "brand": "3M",
+   "grade": "F-020GPT",
+   "backing": null,
+   "backingDetail": "PP film in the Japanese guide",
+   "carrierUm": null,
+   "adhesiveA": "Acrylic (300 series)",
+   "adhesiveB": "Acrylic (300 series)",
+   "thicknessUm": 200,
+   "peelPublished": "17.1, 180°, 72 h, aluminium backing (unit not clear in the text)",
+   "shearPublished": null,
+   "tempShort": null,
+   "tempLong": null,
+   "tempRange": null,
+   "application": null,
+   "sourceUrl": "https://multimedia.3m.com/mws/media/1133658O/3m-thin-bonding-tape-selection-guide.pdf?fn=ISD-260-I.pdf",
+   "kind": "grade",
+   "confidence": "conflict",
+   "dataNote": "Hold. The Japanese guide prints PP film, while the international page for GPT-020 says PET (https://www.3m.com/3M/en_XW/p/d/b5005400014/). Whether the two numbers are the same tape is not stated.",
+   "sides": 2,
+   "missing": [
+    "carrierUm",
+    "shearPublished",
+    "temperature"
+   ]
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT 7425",
+   "backing": "PP",
+   "backingDetail": "White PP film",
+   "carrierUm": 119,
+   "adhesiveA": "Modified acrylic",
+   "adhesiveB": "Modified acrylic",
+   "thicknessUm": 250,
+   "peelPublished": "30 N/25 mm stainless steel, 180°, 24 h, PSTC-101",
+   "shearPublished": ">10,000 min, 1 in², 2500 g, foil, PSTC-107",
+   "tempShort": "130 °C",
+   "tempLong": "120 °C",
+   "tempRange": null,
+   "application": "Automotive mirror to housing",
+   "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT-7425/FT-7425-TDS-ADPT.pdf",
+   "kind": "grade",
+   "confidence": "published",
+   "dataNote": "The product page gives 246 µm.",
+   "sides": 2,
+   "missing": []
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT 7423",
+   "backing": "PP",
+   "backingDetail": "PP film",
+   "carrierUm": 15,
+   "adhesiveA": "Rubber",
+   "adhesiveB": "Rubber",
+   "thicknessUm": 105,
+   "peelPublished": null,
+   "shearPublished": null,
+   "tempShort": null,
+   "tempLong": null,
+   "tempRange": null,
+   "application": null,
+   "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7423-double-coated-tape.html",
+   "kind": "grade",
+   "confidence": "published",
+   "dataNote": "The layers 45+15+45 µm give 105 µm, so the published total excludes the liner.",
+   "sides": 2,
+   "missing": [
+    "peelPublished",
+    "shearPublished",
+    "temperature"
+   ]
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT Y3241",
+   "backing": "PP",
+   "backingDetail": "PP film, transparent",
+   "carrierUm": 15,
+   "adhesiveA": "Hot melt rubber",
+   "adhesiveB": "Hot melt rubber",
+   "thicknessUm": 135,
+   "peelPublished": "about 1620 to 1670 N/m on stainless steel, ABS and PP, 180°, 72 h (reported as one range)",
+   "shearPublished": "400 min minimum, 1 in², 1000 g, foil",
+   "tempShort": "60 °C",
+   "tempLong": "55 °C",
+   "tempRange": null,
+   "application": "Splicing, temporary fixing of evaporator plates",
+   "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT%20Y3241/FT-Y3241-TDS-ADPT.pdf",
+   "kind": "grade",
+   "confidence": "published",
+   "dataNote": null,
+   "sides": 2,
+   "missing": []
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT 349",
+   "backing": "PP",
+   "backingDetail": "PP film",
+   "carrierUm": 15,
+   "adhesiveA": "Rubber",
+   "adhesiveB": "Rubber",
+   "thicknessUm": 145,
+   "peelPublished": null,
+   "shearPublished": null,
+   "tempShort": null,
+   "tempLong": null,
+   "tempRange": null,
+   "application": "General assembly",
+   "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-349-double-coated-tape.html",
+   "kind": "grade",
+   "confidence": "published",
+   "dataNote": null,
+   "sides": 2,
+   "missing": [
+    "peelPublished",
+    "shearPublished",
+    "temperature"
+   ]
+  }
+ ],
+ "updates": [
+  {
+   "brand": "tesa",
+   "grade": "4968",
+   "status": "resolved",
+   "finding": "Current data sheet (30/11/24): steel 12.5 N/cm initial, 21.2 after 14 days; 70 / 60 °C. The 28.2 N/cm in the folder should not be used.",
+   "sourceUrl": "https://www.tesa.com/en/files/download/11714064,1,medium-11714064.pdf"
+  },
+  {
+   "brand": "tesa",
+   "grade": "51977",
+   "status": "resolved",
+   "finding": "Data sheet (11/10/23) confirms the baseline: 120 °C short, 60 °C long, 240 µm. Steel 12.6 N/cm initial, 13 after 14 days.",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/2042734,13,51977-inpiw-en-tt.pdf"
+  },
+  {
+   "brand": "tesa",
+   "grade": "51970",
+   "status": "resolved",
+   "finding": "Use 130 °C short / 80 °C long: individual data sheet and 2025 assortment agree. Steel 13 N/cm initial, 13.5 after 14 days.",
+   "sourceUrl": "https://tesa.cn/files/download/11231877,4,medium-11231877.pdf"
+  },
+  {
+   "brand": "tesa",
+   "grade": "64624",
+   "status": "resolved",
+   "finding": "Data sheet (11/06/25) confirms the baseline: 175 µm. Steel 12 N/cm initial. The 170 µm in the folder should not be used.",
+   "sourceUrl": "https://www.tesa.com/en-gb/files/download/11228695,4,medium-11228695.pdf"
+  },
+  {
+   "brand": "tesa",
+   "grade": "64620",
+   "status": "resolved",
+   "finding": "Data sheet says synthetic rubber, 185 µm, steel 9.5 N/cm initial and 14.5 after 14 days, 80 / 40 °C.",
+   "sourceUrl": "https://www.tesa.com/en-gb/files/download/11230802,4,medium-11230802.pdf"
+  },
+  {
+   "brand": "tesa",
+   "grade": "4970",
+   "status": "confirm",
+   "finding": "Data sheet: 225 µm, steel 13 N/cm initial, 13.6 after 14 days, 70 / 60 °C.",
+   "sourceUrl": "https://www.tesa.com/en-au/files/download/11231921,4,medium-11231921.pdf"
+  },
+  {
+   "brand": "tesa",
+   "grade": "4963",
+   "status": "accepted",
+   "finding": "Included as an industrial mounting and splicing grade, same rule as 51903.",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/11253870,2,medium-11253870.pdf"
+  },
+  {
+   "brand": "Solventum",
+   "grade": "2477P",
+   "status": "resolved",
+   "finding": "Solid film, not foam: the data sheet says \"conformable TPE film carrier\", 38 µm. Layers add up to about 183 µm. 180° peel on steel: silicone side about 0.43 N/cm, acrylate side about 2.3 N/cm.",
+   "sourceUrl": "https://assets.solventum.com/is/content/mmmspinco/3M-2477P-Gentle-SiAcr-2-in-One-DC-Tape-TIS-Aug13pdf"
+  },
+  {
+   "brand": "Solventum",
+   "grade": "9889",
+   "status": "keep-separate",
+   "finding": "Same construction values as 1509 but another liner. Equivalence not confirmed by the manufacturer; keep both.",
+   "sourceUrl": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
+  },
+  {
+   "brand": "Scapa",
+   "grade": "D100",
+   "status": "keep-separate",
+   "finding": "The North America brochure also lists \"S301 / D100\" on one line (0.22 mm, 37.8 N/25 mm, −40 to +95 °C), but the two data sheets differ. Keep both identifiers with their own values.",
+   "sourceUrl": "https://scapaindustrial.com/wp-content/uploads/2025/06/Scapa-Industrial_NA-_Brochure_DIGITAL_2025.pdf"
+  },
+  {
+   "brand": "Lohmann",
+   "grade": "DuploCOLL 373",
+   "status": "conflict",
+   "finding": "Data sheet: PP film white, modified acrylic, 50 N/25 mm on steel (DIN EN 1939), −40 to +100 °C, total about 0.42 mm. The portfolio says 0.33 mm. The larger figure may include the liner, as with DuploCOLL 377 (0.28 against 0.20 mm); not stated.",
+   "sourceUrl": "https://www.lohmann-tapes.com/files_db/1642582159,0134__6.pdf"
+  },
+  {
+   "brand": "3M",
+   "grade": "9084",
+   "status": "hold",
+   "finding": "The product page repeats the contradiction: PVC carrier and 10.2 mil in one place, tissue carrier and 100 µm in another. No individual data sheet found.",
+   "sourceUrl": "https://www.3m.com/3M/en_XW/p/d/b40070490/"
+  },
+  {
+   "brand": "CS Hyde",
+   "grade": "18-1DS",
+   "status": "hold",
+   "finding": "Source conflict not resolved; thickness stays empty.",
+   "sourceUrl": "https://cshyde.com/viewitems/kapton-polyimide-tape/double-sided-kapton-polyimide-w-silicone-adhesive"
+  },
+  {
+   "brand": "ORAFOL",
+   "grade": "ORABOND 1453",
+   "status": "open",
+   "finding": "Data sheet 54 N/25 mm, brochure 30 N/25 mm after 24 h. No newer document found.",
+   "sourceUrl": "https://www.orafol.com/products/europe/en/technical-data-sheet/orabond-1453-id1211-technical-data-sheet-europe-en.pdf"
+  },
+  {
+   "brand": "ORAFOL",
+   "grade": "ORABOND 1452",
+   "status": "open",
+   "finding": "No separate data sheet found; thickness stays empty.",
+   "sourceUrl": "https://www.orafol.com/en/americas/products/orabond-1452"
+  },
+  {
+   "brand": "Mactac",
+   "grade": "IB4432-72",
+   "status": "open",
+   "finding": "Use 250 °F (121 °C) from the individual data sheet as the cautious value; the selector says 300 °F.",
+   "sourceUrl": "https://www.chemical-concepts.com/wp-content/uploads/2025/02/IB4432-TDS.pdf"
+  }
+ ]
+}
