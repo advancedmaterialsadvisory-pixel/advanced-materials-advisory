@@ -1,0 +1,65 @@
+brand,grade,status,finding,sourceUrl
+tesa,52307,correct,"Adhesive is acrylic, not rubber. Thickness 70 µm.",https://www.tesa.com/en/industry/tesa-52307.html
+tesa,52310,fill,"Thickness 100 µm, natural rubber.","https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+tesa,52315,fill,"Thickness 150 µm, natural rubber.","https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+tesa,52325,fill,"Thickness 250 µm, natural rubber.","https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+tesa,52320,confirm,"200 µm, natural rubber, PVC.","https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+tesa,52332,confirm,"300 µm, acrylic, PVC.","https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+tesa,64624,conflict,"tesa folder gives 170 µm, 15.9 N/cm on steel, 80/40 °C. Baseline has 175 µm.",https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,51977,conflict,tesa folder gives 110 °C short / 50 °C long and 12.5 N/cm on steel. Baseline has 120/60 °C.,https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,51970,fill,"13.5 N/cm on steel. Temperature differs between tesa documents: 120/60 °C in the folder, 130/80 °C in the 2025 converter assortment.",https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,4968,conflict,Steel peel is 28.2 N/cm in the folder but 21.2 N/cm in the 2025 converter assortment.,"https://www.tesa.com/en/files/download/11883775,3,tesa-converter-assortment-2025-final-online.pdf"
+tesa,4970,confirm,"225 µm, 13.6 N/cm on steel, 70/60 °C.",https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,51903,fill,86 µm confirmed. Differential peel on steel 3.0 / 4.6 N/cm; 70/60 °C.,https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,64620,conflict,"185 µm, PP confirmed. The folder says synthetic rubber; the plate-mounting overview says acrylic.",https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,64621,confirm,"90 µm, 15.0 N/cm on steel, 80/40 °C.",https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+3M / Solventum,9874,fill,"LDPE/PE carrier 76 µm, acrylate both sides, 124 µm (4.9 mil) without liner. Use one brand name (Solventum) for all former 3M medical grades.",https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf
+Solventum,1522,fill,"160 µm (6.3 mil) without liner, carrier 76 µm.",https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf
+Solventum,1522H,fill,330 µm (13 mil) without liner.,https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf
+Solventum,2477-A,fill,"PU carrier about 23 µm. Layers add up to about 150 µm (calculated, not published as a total). 180° peel: silicone side 0.52 N/cm on LDPE, acrylate side 1.99 N/cm on steel.",https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2477a-tis-ms-psa-enpdf#page=1
+Solventum,2487,fill,"PU carrier about 23 µm. Layers add up to about 150 µm (calculated, not published as a total). 180° peel: silicone side 1.09 N/cm on LDPE, acrylate side 3.38 N/cm on steel.",https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2487-technical-info-sheet-ms-mt-enpdf#page=1
+Avery Dennison,MED 3044,confirm,50 + 75 + 50 µm layers give 175 µm.,https://medical.averydennison.com/en/home/product-selector/med-3044.html
+Avery Dennison,MED 6000,confirm,50 + 75 + 35 µm layers give 160 µm.,https://medical.averydennison.com/en/home/product-selector/med-6000.html
+Avery Dennison,MED 3046,confirm,50 + 25 + 43 µm layers give 118 µm.,https://medical.averydennison.com/en/home/product-selector/med-3046.html
+Avery Dennison,MED 6001SI,fill,"PU carrier 40 µm, silicone 100 g/m², acrylic 40 µm. The page total of 0.34 mm may include liners; not used as tape thickness.",https://medical.averydennison.com/en/home/product-selector/med-6001SI.html
+Avery Dennison,MED 6500SI,fill,"PU carrier 40 µm, silicone 150 g/m², acrylic 40 g/m²; 8.0 N/25 mm on steel (acrylic side).",https://medical.averydennison.com/en/home/product-selector/med-6500si.html
+Avery Dennison,FT B1200,fill,Adhesive is rubber: 65 µm per side on a 20 µm PP carrier.,https://tapes.averydennison.com/na/en/home/product-selector/ft-b1200-double-coated-tape.html
+ORAFOL,ORABOND 1194,fill,"57 µm PP carrier, 28 N/25 mm after 24 h, −40 to +120 °C.",https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf
+ORAFOL,ORABOND 1194 K3,merge,"Same carrier, adhesive, 215 µm thickness and 24 h peel as 1194; the liner is PP film instead of paper. Record as a liner variant of 1194, not a second grade.",https://www.orafol.com/products/europe/en/technical-data-sheet/orabond-1194k3-6625-technical-data-sheet-europe-en.pdf
+ORAFOL,ORABOND 1453,conflict,"140 µm, 18 µm PP carrier, −40 to +70 °C. 24 h peel is 54 N/25 mm in the data sheet but 30 N/25 mm in the industrial tapes brochure.",https://www.orafol.com/products/europe/en/technical-data-sheet/orabond-1453-id1211-technical-data-sheet-europe-en.pdf
+ORAFOL,ORABOND 1436,fill,"108 µm (4.25 mil) without liner, 4.57 lb/in after 24 h, −20 to +70 °C.",https://www.orafol.com/en/americas/products/orabond-1436
+ORAFOL,ORABOND 1446,fill,"About 76 µm (3 mil), 2.74 lb/in after 24 h, −20 to +70 °C.",https://www.orafol.com/products/americas/en/technical-data-sheet/orabond-1446-id777-technical-data-sheet-americas-en.pdf
+ORAFOL,ORABOND 1452,conflict,"The page gives 1 mil in total for a 1 mil carrier plus adhesive, which cannot be right. Leave the thickness empty.",https://www.orafol.com/en/americas/products/orabond-1452
+Scapa,808,fill,"12 to 12.5 N/25 mm, −10 to +50 °C, 65 °C short term.",https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf
+Scapa,4403,fill,"30 N/25 mm on steel, −30 to +70 °C.",https://scapaindustrial.com/products/product-details/GenerateTDS/4403/EN
+Scapa,4405,confirm,"PVC, rubber, 100 µm, 13 N/25 mm, 70 °C.",https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-printing-and-graphics-product-guide-en.pdf
+Scapa,D100,merge,"Scapa lists ""D100 / S301"" as one line. Treat as European and American numbers for the same tape unless Scapa says otherwise.",https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf
+Scapa,S301,merge,"216 µm, 136 oz/in on steel, −40 to +93 °C in the US data sheet. See D100 (210 µm, 32.5 N/25 mm, −40 to +70 °C).",https://www.scapaindustrial.com/products/product-details/GenerateTDS/S301/EN
+IPG,597,confirm,"PVC, rubber, 5.9 mil (150 µm) without liner, 55 oz/in on steel.",https://www.itape.com/wp-content/uploads/brochures/en/double-coated_brochure.pdf
+Mactac,IB4432-72,fill,"188 µm (7.4 mil) without liner, 66 µm white PP. Maximum temperature is 250 °F in the data sheet but 300 °F in the selector.",https://www.chemical-concepts.com/wp-content/uploads/2025/02/IB4432-TDS.pdf
+Gergonne,1302,fill,"Confirmed 90 µm, 15 N/25 mm. Shear >300 h at 22 °C, 16 min at 50 °C.",https://www.gergonne.com/content/uploads/2025/10/EN_01_1302X8X_22_EN.pdf
+Gergonne,2413,fill,"Confirmed 150 µm, 22 N/25 mm. Temperature −40 to +120 °C.",https://www.gergonne.com/content/uploads/2025/10/EN_01_2413X0X_22_EN.pdf
+3F,23008//,correct,"3F lists 23008 as a product (white PP, hot melt both sides), not only as a family. Thickness is not published.",https://www.3f-gmbh.com/products/transfer-double-sided-adhesive-tapes/film-carrier/
+Eurocel,EUROGRAPHIC 780/10L,fill,"100 µm, natural rubber, 9.5 N/25 mm both sides.",https://www.eurocel.it/site/assets/files/3175/ds_en_07-2024.pdf
+Eurocel,EUROGRAPHIC 781/20,confirm,"200 µm, PVC, natural rubber.",https://www.eurocel.it/site/assets/files/3175/ds_en_07-2024.pdf
+Eurocel,EUROGRAPHIC 781/30,confirm,"300 µm, OPP carrier, natural rubber.",https://www.eurocel.it/site/assets/files/3175/ds_en_07-2024.pdf
+Teraoka,7601,fill,6.90 / 2.10 N/25 mm (first / second face).,https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf
+Teraoka,7602,fill,11.50 N/25 mm.,https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf
+Teraoka,760H,fill,11.03 N/25 mm.,https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf
+CS Hyde,15-A-DS,replace,Family entry. Replace with the grades by carrier thickness in the additions file.,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
+CS Hyde,15-HB-DS,replace,Family entry. Replace with the grades by carrier thickness in the additions file.,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
+CS Hyde,15-S-DS,replace,Family entry. Replace with the grades by carrier thickness in the additions file.,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
+Kapton Tapes,S01-12550,fill,"Same as S01-12550D in the supplier table: 12.5 µm PI, 50 µm total, 5.5 N/25 mm, −73 to +260 °C.",https://kapton-tapes.com/double-sided-kapton-tape/
+Kapton Tapes,S01-7520,fill,"Same values as S01-75200D in the supplier table: 75 µm PI, 200 µm, 9 N/25 mm.",https://kapton-tapes.com/double-sided-kapton-tape/
+Kapton Tapes,S01-5020,fill,"Appears to be S01-50200D in the supplier table: 50 µm PI, 200 µm, 7 N/25 mm. The baseline source page was empty when I read it.",https://kapton-tapes.com/double-sided-kapton-tape/
+ShuYan,S01-2590,merge,"Kapton Tapes lists S01-2590D (25 µm PI, 90 µm, 6 N/25 mm) with the same numbering. Probably one supplier under two sites, but not proven: polyimidetapes.com could not be read. Count once.",https://kapton-tapes.com/double-sided-kapton-tape/
+Lohmann,DuploCOLL 373,confirm,"PP film, white, modified acrylic both sides, 330 µm.",https://www.lohmann-tapes.com/files_db/1538649822_0645__6.pdf
+Nitto,P-223,confirm,"110 µm, silicone, 4.5 N/10 mm on steel; 180 °C is a UL insulation class.",https://form.nitto.com/eu/en/products/e_parts/heat_resistant013/
+3M,9576,confirm,"Clear PP carrier, Adhesive 400 acrylic, 0.1 mm without liner; consistent bond up to 75 °C.",https://www.3m.com/3M/en_US/p/dc/v000090226/
+tesa,51920,fill,"PP, acrylic, 200 µm. Steel 11 N/cm initial, 13 after 14 days; 110 °C short, 60 °C long, minimum −40 °C.",https://www.tesa.com/en-sg/files/download/11247811%2C2%2Cmedium-11247811.pdf
+Mactac,IB1200,fill,"OPP carrier about 23 µm (0.9 mil), rubber both sides. Total thickness not published on the distributor page.",https://www.budnick.com/Datasheets/MACtacInc/IB1200?print=true
+tesa,64604 PV2,merge,"PVC, natural rubber, 200 µm, transparent. PV2 and PV3 share backing, adhesive and thickness; the published difference is colour. Count once per thickness, keep both as variants.",https://www.tesa.com/en-gb/files/download/11232653%2C3%2Cmedium-11232653.pdf
+tesa,64604 PV3,merge,"PVC, natural rubber, 200 µm, yellow-transparent. PV2 and PV3 share backing, adhesive and thickness; the published difference is colour. Count once per thickness, keep both as variants.",https://www.tesa.com/files/download/302324%2C26%2C64604-country-pi-ei.pdf
+tesa,64606 PV2,merge,"PVC, natural rubber, 300 µm, transparent. PV2 and PV3 share backing, adhesive and thickness; the published difference is colour. Count once per thickness, keep both as variants.",https://www.tesa.com/en-gb/files/download/11232940%2C3%2Cmedium-11232940.pdf
+tesa,64606 PV3,merge,"PVC, natural rubber, 300 µm, green-transparent. PV2 and PV3 share backing, adhesive and thickness; the published difference is colour. Count once per thickness, keep both as variants.",https://www.tesa.com/en-sg/files/download/11232951%2C2%2Cmedium-11232951.pdf
+Avery Dennison,MED 6513SI,not-checked,Not independently re-checked in this round.,
