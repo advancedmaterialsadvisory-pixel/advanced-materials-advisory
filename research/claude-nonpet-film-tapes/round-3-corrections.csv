@@ -1,0 +1,83 @@
+brand,grade,field,published,proposed,confidence,sourceUrl
+3M / Solventum,9874,thicknessUm,,124,published,https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf
+3M / Solventum,9874,adhesive,,Acrylate,published,https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf
+3M / Solventum,9874,dataNote,Historical 3M TDS; verify current branding,Former 3M medical grade.,published,https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf
+3M / Solventum,9874,brand,3M / Solventum,Solventum,naming,https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf
+Solventum,1522,thicknessUm,,160,published,https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf
+Solventum,1522H,thicknessUm,,330,published,https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf
+Solventum,2477-A,thicknessUm,,150,calculated,https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2477a-tis-ms-psa-enpdf#page=1
+Solventum,2477-A,dataNote,,"Total calculated from published layers, not a published total.",calculated,https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2477a-tis-ms-psa-enpdf#page=1
+Solventum,2477-A,peelPublished,,180°: silicone side 0.52 N/cm on LDPE; acrylate side 1.99 N/cm on steel,published,https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2477a-tis-ms-psa-enpdf#page=1
+Solventum,2487,thicknessUm,,150,calculated,https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2487-technical-info-sheet-ms-mt-enpdf#page=1
+Solventum,2487,dataNote,,"Total calculated from published layers, not a published total.",calculated,https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2487-technical-info-sheet-ms-mt-enpdf#page=1
+Solventum,2487,peelPublished,,180°: silicone side 1.09 N/cm on LDPE; acrylate side 3.38 N/cm on steel,published,https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2487-technical-info-sheet-ms-mt-enpdf#page=1
+Solventum,9889,dataNote,"Same construction values as 1509, lighter liner. Possibly a liner variant of 1509.",Same construction values as 1509 but a lighter liner. The manufacturer does not state that they are equivalent.,published,https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf
+Avery Dennison,MED 3044,peelPublished,,"Steel: 13.5 N/25 mm liner side, 18.5 N/25 mm unwind side (TDS-03)",published,https://medical.averydennison.com/en/home/product-selector/med-3044.html
+Avery Dennison,MED 6000,peelPublished,,"Steel: 21.0 N/25 mm liner side, 26.5 N/25 mm unwind side (TDS-03)",published,https://medical.averydennison.com/en/home/product-selector/med-6000.html
+Avery Dennison,MED 3046,peelPublished,,">35.6 N/25 mm both sides on steel, 90° (TDS-04)",published,https://medical.averydennison.com/en/home/product-selector/med-3046.html
+Avery Dennison,MED 6001SI,peelPublished,,Silicone side 1.51 N/25 mm on polycarbonate; acrylic side 10.85 N/25 mm (substrate not stated),published,https://medical.averydennison.com/en/home/product-selector/med-6001SI.html
+Avery Dennison,MED 6500SI,peelPublished,,Acrylic side 8.0 N/25 mm on steel,published,https://medical.averydennison.com/en/home/product-selector/med-6500si.html
+Avery Dennison,MED 6513SI,peelPublished,,Silicone side 2.42 N/25 mm on polycarbonate; acrylic side 8 N/25 mm on steel,published,https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-6513SI.pdf
+Avery Dennison,FT Y3241,thicknessUm,,135,check,https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT%20Y3241/FT-Y3241-TDS-ADPT.pdf
+Avery Dennison,FT Y3241,peelPublished,"about 1620 to 1670 N/m on stainless steel, ABS and PP, 180°, 72 h (reported as one range)","180°, 72 h: steel 1670 N/m, ABS 1640 N/m, PP 1620 N/m",check,https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT%20Y3241/FT-Y3241-TDS-ADPT.pdf
+Avery Dennison,FT Y3241,dataNote,Regional sources give different thicknesses (135 and 145 µm). Confirm applicable grade and region.,135 µm without liner per the North American data sheet; another regional source gives 145 µm.,check,https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT%20Y3241/FT-Y3241-TDS-ADPT.pdf
+Avery Dennison,FT 306A,peelPublished,,"180°, 24 h: steel 970 N/m, polycarbonate 900 N/m, painted steel 819 N/m, PP 660 N/m",published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/TDS-FT-306A-AD.pdf
+Avery Dennison,FT 306A,temperaturePublished,,−40 to +105 °C,published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/TDS-FT-306A-AD.pdf
+Avery Dennison,FT 306A,shearPublished,,">600 min, 1 in², 1000 g, steel, room temperature",published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/TDS-FT-306A-AD.pdf
+Avery Dennison,FT 306A,dataNote,Page title and body differ (FM/FT); FT designation confirmed in EPDM guide. Thickness rounded from 86.5 µm.,"Thickness rounded from 86.5 µm, without liner.",published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/TDS-FT-306A-AD.pdf
+Avery Dennison,FT B2391,peelPublished,"1750 N/m stainless steel, 180 degrees, 72 h","180°, 72 h: steel 1750 N/m, polycarbonate 1700 N/m, PP 1550 N/m",published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-B2391-datasheet.pdf
+Avery Dennison,FT B2391,temperaturePublished,Long: 120 °C,Long: 120 °C; Short: 155 °C,published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-B2391-datasheet.pdf
+Avery Dennison,FT B2391,shearPublished,,"2000 min, 1 in², 1000 g, room temperature",published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-B2391-datasheet.pdf
+Avery Dennison,FT 7420,adhesive,Rubber,Synthetic rubber,published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf
+Avery Dennison,FT 7420,peelPublished,,"180°, 24 h: steel 2050 N/m, painted steel 1720 N/m, PP 1400 N/m",published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf
+Avery Dennison,FT 7420,temperaturePublished,,−40 to +80 °C,published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf
+Avery Dennison,FT 7420,shearPublished,,">1000 min, 1 in², 1000 g, steel, room temperature",published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf
+Avery Dennison,FT 7420,application,,Evaporator mounting,published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf
+Avery Dennison,FT 7420,dataNote,Evaporator mounting; thickness corroborated by white goods catalogue.,,published,https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf
+3M,476,dataNote,Verify substrate and current market availability before publication.,Peel substrate is not named in the data sheet.,published,https://multimedia.3m.com/mws/media/2366041O/3M-Double-Coated-Tape-476.pdf?pif=002398
+3M,4390,peelPublished,,4.5 N/cm (reference value),published,https://multimedia.3m.com/mws/media/1133658O/3m-thin-bonding-tape-selection-guide.pdf?fn=ISD-260-I.pdf
+3M,4390,dataNote,"Japan only, from the Japanese 3M selection guide. Not listed in the other Japanese catalogue I read (2062217O), so availability is open.",Listed in the Japanese 3M selection guide; availability to be confirmed.,published,https://multimedia.3m.com/mws/media/1133658O/3m-thin-bonding-tape-selection-guide.pdf?fn=ISD-260-I.pdf
+ORAFOL,ORABOND 1194,peelPublished,,28 N/25 mm after 24 h,published,https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf
+ORAFOL,ORABOND 1194,temperaturePublished,,−40 to +120 °C,published,https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf
+ORAFOL,ORABOND 1436,thicknessUm,,108,published,https://www.orafol.com/en/americas/products/orabond-1436
+ORAFOL,ORABOND 1436,peelPublished,,4.57 lb/in after 24 h,published,https://www.orafol.com/en/americas/products/orabond-1436
+ORAFOL,ORABOND 1436,temperaturePublished,,−20 to +70 °C,published,https://www.orafol.com/en/americas/products/orabond-1436
+ORAFOL,ORABOND 1446,thicknessUm,,76,published,https://www.orafol.com/products/americas/en/technical-data-sheet/orabond-1446-id777-technical-data-sheet-americas-en.pdf
+ORAFOL,ORABOND 1446,peelPublished,,2.74 lb/in after 24 h,published,https://www.orafol.com/products/americas/en/technical-data-sheet/orabond-1446-id777-technical-data-sheet-americas-en.pdf
+ORAFOL,ORABOND 1446,temperaturePublished,,−20 to +70 °C,published,https://www.orafol.com/products/americas/en/technical-data-sheet/orabond-1446-id777-technical-data-sheet-americas-en.pdf
+ORAFOL,ORABOND 1453,temperaturePublished,,−40 to +70 °C,published,https://www.orafol.com/products/europe/en/technical-data-sheet/orabond-1453-id1211-technical-data-sheet-europe-en.pdf
+Scapa,808,peelPublished,,12 to 12.5 N/25 mm,published,https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf
+Scapa,808,temperaturePublished,,−10 to +50 °C; Short: 65 °C,published,https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf
+Scapa,4403,peelPublished,,30 N/25 mm on steel,published,https://scapaindustrial.com/products/product-details/GenerateTDS/4403/EN
+Scapa,4403,temperaturePublished,,−30 to +70 °C,published,https://scapaindustrial.com/products/product-details/GenerateTDS/4403/EN
+Scapa,D100,peelPublished,,32.5 N/25 mm,published,https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf
+Scapa,S301,thicknessUm,,216,published,https://www.scapaindustrial.com/products/product-details/GenerateTDS/S301/EN
+Scapa,S301,peelPublished,,136 oz/in on steel,published,https://www.scapaindustrial.com/products/product-details/GenerateTDS/S301/EN
+Scapa,S301,temperaturePublished,,−40 to +93 °C,published,https://www.scapaindustrial.com/products/product-details/GenerateTDS/S301/EN
+IPG,597,peelPublished,,55 oz/in on steel,published,https://www.itape.com/wp-content/uploads/brochures/en/double-coated_brochure.pdf
+Gergonne,2413,temperaturePublished,,−40 to +120 °C,published,https://www.gergonne.com/content/uploads/2025/10/EN_01_2413X0X_22_EN.pdf
+Teraoka,7601,peelPublished,,6.90 / 2.10 N/25 mm (first / second face),published,https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf
+Teraoka,7602,peelPublished,,11.50 N/25 mm,published,https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf
+Teraoka,760H,peelPublished,,11.03 N/25 mm,published,https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf
+Kapton Tapes,S01-12550,peelPublished,,5.5 N/25 mm,published,https://kapton-tapes.com/double-sided-kapton-tape/
+Kapton Tapes,S01-12550,temperaturePublished,,−73 to +260 °C,published,https://kapton-tapes.com/double-sided-kapton-tape/
+Kapton Tapes,S01-7520,peelPublished,,9 N/25 mm,check,https://kapton-tapes.com/double-sided-kapton-tape/
+Kapton Tapes,S01-5020,peelPublished,,7 N/25 mm,check,https://kapton-tapes.com/double-sided-kapton-tape/
+tesa,51920,peelPublished,,11 N/cm steel initial; 13 N/cm after 14 days,published,https://www.tesa.com/en-sg/files/download/11247811%2C2%2Cmedium-11247811.pdf
+tesa,51920,temperaturePublished,,110°C short / 60°C long,published,https://www.tesa.com/en-sg/files/download/11247811%2C2%2Cmedium-11247811.pdf
+tesa,51903,peelPublished,,Steel: 3.0 / 4.6 N/cm (differential),published,https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,51903,temperaturePublished,,70°C short / 60°C long,published,https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,64624,temperaturePublished,,80°C short / 40°C long,check,https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf
+tesa,4968,source,https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=5,"https://www.tesa.com/en/files/download/11714064,1,medium-11714064.pdf",published,"https://www.tesa.com/en/files/download/11714064,1,medium-11714064.pdf"
+tesa,4963,dataNote,"Held for review in the baseline. Published uses include mounting and splicing, like 51903, so I recommend including both or neither. The tesa double-sided folder says 110 µm and 70/40 °C.",The tesa double-sided folder gives 110 µm and 70/40 °C.,published,"https://www.tesa.com/en-us/files/download/11253870,2,medium-11253870.pdf"
+tesa,52310,dataNote,Family listing confirms backing and adhesive; exact thickness to verify.,,published,"https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+tesa,52315,dataNote,Family listing confirms backing and adhesive; exact thickness to verify.,,published,"https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+tesa,52325,dataNote,Family listing confirms backing and adhesive; exact thickness to verify.,,published,"https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+tesa,52320,adhesive,Rubber,Natural rubber,published,"https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+CS Hyde,18-1DS,dataNote,Page says 1.7 mil adhesive on each side but 2.7 mil in total; these do not add up (1 + 2 x 1.7 = 4.4 mil). Thickness left empty.,"Published layer thicknesses and published total do not add up, so the thickness is left empty.",published,https://cshyde.com/viewitems/kapton-polyimide-tape/double-sided-kapton-polyimide-w-silicone-adhesive
+CS Hyde,15-10A-DS,dataNote,Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.,Total thickness is not published.,published,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
+CS Hyde,15-10HB-DS,dataNote,Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.,Total thickness is not published.,published,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
+CS Hyde,15-10S-DS,dataNote,Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.,Total thickness is not published.,published,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
+CS Hyde,15-20HB-DS,dataNote,Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.,Total thickness is not published.,published,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
+CS Hyde,15-5A-DS,dataNote,Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.,Total thickness is not published.,published,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
+CS Hyde,15-5S-DS,dataNote,Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.,Total thickness is not published.,published,https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape
