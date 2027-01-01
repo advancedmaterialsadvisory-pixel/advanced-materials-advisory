@@ -11,7 +11,7 @@ const legacyForm=$('tf-form'), legacyResult=$('tf-result'), legacyType=$('tf-typ
 const panel=$('foam-catalogue'), results=$('fc-results'), selection=$('fc-comparison'), count=$('fc-count')
 const types={foam:[{id:'acrylic-foam',name:'Acrylic foam (VHB type)'},...FOAM_TYPES],film:['PET','PP','PE','PVC','PI','PO','PTFE','PU','UHMW-PE','PPS','PA','FEP','ETFE','TPE'].map(id=>({id,name:id+' film'}))}
 const legacy = [
-  ...TAPES.filter(r=>!r.notFoam).map(r=>({family:'foam',category:'acrylic-foam',sides:2,manufacturer:BRANDS.find(b=>b.id===r.brand).name,grade:r.number,brandId:r.brand,record_type:'grade',legacyType:'acrylic-foam'})),
+  ...TAPES.filter(r=>!r.notFoam).map(r=>({family:'foam',category:'acrylic-foam',sides:2,manufacturer:BRANDS.find(b=>b.id===r.brand).name,grade:r.number,aliases:r.aliases??[],brandId:r.brand,record_type:'grade',legacyType:'acrylic-foam'})),
   ...PET_TAPES.map(r=>({family:'film',category:'PET',sides:2,manufacturer:PET_BRANDS.find(b=>b.id===r.brand).name,grade:r.number,brandId:r.brand,record_type:'grade',legacyType:'pet-film'}))
 ]
 const rows=[...legacy,
@@ -24,9 +24,9 @@ const key=r=>r.manufacturer+':'+r.grade
 const display=v=>v==null||v===''?'Not stated':String(v)
 const thick=r=>r.thickness_mm?.length?r.thickness_mm.join(', ')+' mm':r.thickness_range_mm?r.thickness_range_mm.join('–')+' mm (range)':'Not stated'
 const sideText=r=>r.sides===1?'Single-sided':'Double-sided'
-const pool=()=>rows.filter(r=>r.family===family.value&&r.sides===side&&r.category===category)
+const pool=()=>rows.filter(r=>r.family===family.value&&r.sides===side&&(!category||r.category===category))
 const named=()=>pool().filter(r=>r.record_type==='grade')
-const gradeNames=r=>[r.grade,...(r.aliases??[]).map(a=>a.grade)]
+const gradeNames=r=>[r.grade,...(r.aliases??[]).map(a=>typeof a==='string'?a:a.grade).filter(Boolean)]
 const gradesFor=maker=>[...new Set(named().filter(r=>r.manufacturer===maker).flatMap(gradeNames))].sort(cmp)
 function el(tag,props={},...children){
   const n=document.createElement(tag)
@@ -41,7 +41,27 @@ function fill(field,values,label){
   field.value=''
 }
 function clearResult(){legacyResult.replaceChildren();legacyResult.hidden=true;panel.hidden=true;selected=[];reference=null}
-function resetBrands(){fill(brand,[],'Select brand');fill(grade,[],'Select tape number');search.disabled=true;clearResult()}
+const status=$('tf-selector-status'), suggestions=$('tf-grade-suggestions')
+const exactKey=s=>String(s??'').trim().toUpperCase()
+const looseKey=s=>exactKey(s).replace(/[\s\-‐‑–—]/g,'')
+function updateGradeInput(){
+  const names=gradesFor(brand.value)
+  suggestions.replaceChildren(...names.map(v=>el('option',{value:v})))
+  grade.disabled=!brand.value||!names.length
+  grade.value=''
+  search.disabled=true
+  status.textContent=grade.disabled?'Select a brand to enter a tape number.':'Type the tape number, or choose a suggestion.'
+}
+function resetBrands(){
+  fill(brand,[],'Select brand');updateGradeInput();clearResult()
+  status.textContent='Choose product type and construction to select a brand.'
+}
+function refreshBrands(keep=''){
+  fill(brand,[...new Set(named().map(r=>r.manufacturer))].sort(cmp),'Select brand')
+  if([...brand.options].some(o=>o.value===keep))brand.value=keep
+  updateGradeInput();clearResult()
+  if(brand.disabled)status.textContent='No brands found for this combination.'
+}
 function setSide(n){side=n;sideButtons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.side)===side)))}
 function renderMaterials(){
   category='';resetBrands();materials.replaceChildren()
@@ -50,26 +70,28 @@ function renderMaterials(){
   const options=types[family.value].map(t=>({...t,count:rows.filter(r=>r.family===family.value&&r.sides===side&&r.category===t.id&&r.record_type==='grade').length})).filter(t=>t.count>0)
   $('tf-new-notice').hidden=options.length>0
   for(const t of options){
-    const b=el('button',{type:'button','data-type':t.id,'aria-pressed':'false',onclick:()=>setCategory(t.id)},el('strong',{},t.name),el('small',{},t.count+' grades'))
+    const b=el('button',{type:'button','data-type':t.id,'aria-pressed':'false',onclick:()=>{if(category===t.id){category='';[...materials.children].forEach(b=>b.setAttribute('aria-pressed','false'));refreshBrands(brand.value)}else setCategory(t.id);history.replaceState(null,'',location.pathname)}},el('strong',{},t.name),el('small',{},t.count+' grades'))
     materials.append(b)
   }
+  refreshBrands()
 }
 function setCategory(id){
   if(![...materials.children].some(b=>b.dataset.type===id))return
-  category=id;resetBrands()
+  const previous=brand.value
+  category=id
   ;[...materials.children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.type===id)))
-  fill(brand,[...new Set(named().map(r=>r.manufacturer))].sort(cmp),'Select brand')
+  refreshBrands(previous)
 }
 function setBrand(value){
   brand.value=value
-  fill(grade,gradesFor(brand.value),'Select tape number')
-  search.disabled=true;clearResult()
+  updateGradeInput();clearResult()
 }
-function setGrade(value){grade.value=value;search.disabled=!grade.value;clearResult()}
+function setGrade(value){grade.value=value??'';search.disabled=grade.disabled||!grade.value.trim();status.textContent=grade.disabled?'Select a brand first.':'Type the tape number, or choose a suggestion.';clearResult()}
 family.addEventListener('change',()=>{renderMaterials();history.replaceState(null,'',location.pathname)})
 sideButtons.forEach(b=>b.addEventListener('click',()=>{setSide(Number(b.dataset.side));renderMaterials();history.replaceState(null,'',location.pathname)}))
 brand.addEventListener('change',()=>setBrand(brand.value))
-grade.addEventListener('change',()=>setGrade(grade.value))
+grade.addEventListener('input',()=>setGrade(grade.value))
+grade.addEventListener('keydown',e=>{if(e.key==='Enter'&&!search.disabled){e.preventDefault();runSearch()}})
 function compare(){
   selection.replaceChildren()
   $('fc-selection-count').textContent=selected.length+' of 3 selected'
@@ -103,16 +125,27 @@ function renderCatalogue(){
         ;[...results.querySelectorAll('input[type=checkbox]')].find(x=>x.getAttribute('aria-label')===box.getAttribute('aria-label'))?.focus()
       }})
       box.checked=checked;box.disabled=!checked&&selected.length>=3
-      return el('tr',{},el('td',{},box),el('th',{scope:'row'},r.manufacturer+' '+r.grade,r.record_type==='series'?el('small',{class:'fc-series'},'Product series'):null,r.aliases?.length?el('small',{class:'fc-series'},'Variants: '+r.aliases.map(a=>a.grade).join(', ')):null),el('td',{},display(r.carrier)),el('td',{},sideText(r)),el('td',{},thick(r)),el('td',{},display(r.adhesive)),el('td',{},source(r)))
+      return el('tr',{},el('td',{},box),el('th',{scope:'row'},r.manufacturer+' '+r.grade,r.record_type==='series'?el('small',{class:'fc-series'},'Product series'):null,r.aliases?.length?el('small',{class:'fc-series'},'Variants: '+r.aliases.map(a=>typeof a==='string'?a:a.grade).join(', ')):null),el('td',{},display(r.carrier)),el('td',{},sideText(r)),el('td',{},thick(r)),el('td',{},display(r.adhesive)),el('td',{},source(r)))
     }))
     results.append(el('div',{class:'fc-scroll'},el('table',{class:'fc-table'},el('thead',{},el('tr',{},...['Compare','Manufacturer / grade','Backing','Sides','Thickness','Adhesive','Source'].map(v=>el('th',{scope:'col'},v)))),body)))
   }
   compare()
 }
 function runSearch(){
-  const own=named().find(r=>r.manufacturer===brand.value&&gradeNames(r).includes(grade.value))
-  if(!own)return
+  const typed=grade.value.trim()
+  const available=named().filter(r=>r.manufacturer===brand.value)
+  let matches=available.filter(r=>exactKey(r.grade)===exactKey(typed))
+  if(!matches.length)matches=available.filter(r=>gradeNames(r).some(n=>exactKey(n)===exactKey(typed)))
+  if(!matches.length)matches=available.filter(r=>gradeNames(r).some(n=>looseKey(n)===looseKey(typed)))
+  if(matches.length!==1){
+    const near=gradesFor(brand.value).filter(n=>looseKey(n).includes(looseKey(typed))).slice(0,6)
+    status.textContent=matches.length>1?'Several grades match. Choose the backing material to narrow your search.':('Tape number not found for this brand and selection.'+(near.length?' Did you mean: '+near.join(', ')+'?':' Check the product number or try another backing.'))
+    return
+  }
+  const own=matches[0]
+  if(!category){setCategory(own.category);setBrand(own.manufacturer);setGrade(typed)}
   clearResult()
+  status.textContent='Showing '+own.manufacturer+' '+own.grade+'.'
   if(own.legacyType){
     legacyResult.hidden=false
     if(legacyType.value!==own.legacyType){legacyType.value=own.legacyType;legacyType.dispatchEvent(new Event('change'))}
@@ -132,9 +165,9 @@ document.addEventListener('tf-reference-selected',e=>{
   if(family.value!==r.family||side!==r.sides||category!==r.category){family.value=r.family;setSide(r.sides);renderMaterials();setCategory(r.category)}
   if(brand.value!==r.manufacturer){
     brand.value=r.manufacturer
-    fill(grade,gradesFor(brand.value),'Select tape number')
+    updateGradeInput()
   }
-  grade.value=r.grade;search.disabled=false;legacyResult.hidden=false
+  grade.value=r.grade;search.disabled=false;status.textContent='Showing '+r.manufacturer+' '+r.grade+'.';legacyResult.hidden=false
 })
 const params=new URLSearchParams(location.search)
 if(params.has('catalogue')){
