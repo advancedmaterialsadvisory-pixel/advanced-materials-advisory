@@ -1,0 +1,3194 @@
+{
+  "schema_version": "research-0.1",
+  "status": "RESEARCH DRAFT — not approved for production",
+  "date": "2026-12-31",
+  "scope": "Additional pressure-sensitive foam tapes, separate from existing acrylic foam finder. Single- and double-sided tapes. Named grades distinct from series and thickness/roll variants. Existing acrylic grades not included.",
+  "stats": {
+    "records": 231,
+    "grades": 214,
+    "series": 17,
+    "manufacturers": 13,
+    "thickness_known": 175,
+    "carrier_unconfirmed": 18
+  },
+  "method": "Manufacturer catalogues, product pages and technical sheets. Null or [] = not yet transcribed or not stated; no default values. Thickness in mm as reported by source, to verify whether total tape or carrier-only for each grade; ranges separate. Temperature definitions differ. No substitute ranking until properties and test methods checked. Grade/series current regional availability not verified. Catalogue entries require independent review.",
+  "pending": [
+    "Check grade-level TDS for all entries, especially VITO, Teraoka, 3F, ORAFOL and unspecified thickness/adhesive; resolve tesa PE/PUR conflicts and electronics reinforcement.",
+    "Catalogue sweep: Lohmann general mounting, Nitto Japanese and regional codes, tesa full electronics and mounting, 3M single-sided products, ORAFOL, Saint-Gobain series variants, Avery regional selectors, Crown, DIC, Rogers/Stockwell, LAMATEK, SEKISUI, Sekisui Voltek, Toyochem, Sekisui Chemical, Sekisui Fuller, Shurtape, Intertape and other actual manufacturers. Confirm which sell coated tapes rather than raw foam.",
+    "Specialized sealing, glazing, thermal insulation, precompressed joint tapes: separate application grouping, explicit adhesive-backed qualification.",
+    "Audit existing acrylic list and remove aliases/duplicates before combined release. Check manufacturer supply and geography.",
+    "Collect grade-level peel test conditions, static/dynamic shear, compression deflection/set, density, hardness, cell type, service temperature, certifications, liner, application, and source per field.",
+    "Claude independent catalogue gap check and field verification; no acknowledgement at time of checkpoint.",
+    "Prepare private comparison preview for Darek; do not merge to main pending approval."
+  ],
+  "rows": [
+    {
+      "manufacturer": "tesa",
+      "grade": "62939",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        3
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62938",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        2
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62516",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62512",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.2
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62510",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62508",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62906",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.6
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62505",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.5
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "4952",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.15
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62936",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62934",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62904",
+      "carrier": "EVA",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.4
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62932",
+      "carrier": "PE/EVA",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.5
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 80,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62612",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 90,
+      "temp_long_c": 80
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62856",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.2
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 100,
+      "temp_long_c": 90
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62854",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 100,
+      "temp_long_c": 90
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62712",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.2
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 100,
+      "temp_long_c": 90
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62708",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 100,
+      "temp_long_c": 90
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62855",
+      "carrier": "PE/EVA",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.9
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 100,
+      "temp_long_c": 90
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62852",
+      "carrier": "PE/EVA",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.51
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 100,
+      "temp_long_c": 90
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "64958",
+      "carrier": "PE",
+      "adhesive": "Synthetic rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.05
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=9",
+      "temp_short_c": 60,
+      "temp_long_c": 40
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "45001",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/11007972%2C4%2Ccore-assortment-for-converter-partners-general.pdf#page=16"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "4957",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/11007972%2C4%2Ccore-assortment-for-converter-partners-general.pdf#page=16"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "55576",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/11007972%2C4%2Ccore-assortment-for-converter-partners-general.pdf#page=16"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62455",
+      "carrier": "PE",
+      "adhesive": "Water-based acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/11007972%2C4%2Ccore-assortment-for-converter-partners-general.pdf#page=16"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "63605",
+      "carrier": "PE",
+      "adhesive": "Tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.5
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/11187823%2C5%2Cmedium-11187823.pdf#page=1"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "64962",
+      "carrier": "PE",
+      "adhesive": "Synthetic rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en-us/industry/tesa-64962.html"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62082",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.15
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62084",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62085",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.25
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62086",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62087",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.35
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62088",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.4
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "66822",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.15
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "66824",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "66825",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.25
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "66826",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "66828",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.4
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "63685",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.25
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "63686",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62624",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62625",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.25
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62645",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.25
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62626",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62646",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62183",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62186",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tesa.com/de-de/files/download/12225032%2C2%2Ctesa-loesungen-fuer-die-elektronikindustrie.pdf#page=14",
+      "application": "Electronics; reinforcement varies by grade; verify individual TDS"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "62166",
+      "carrier": "PE",
+      "adhesive": "Special / tackified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/11936301%2C0%2Cmedium-11936301.pdf#page=1",
+      "application": "Heat removable electronics mounting"
+    },
+    {
+      "manufacturer": "tesa",
+      "grade": "66866",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.tesa.com/en/files/download/11187518%2C5%2Cmedium-11187518.pdf#page=1",
+      "application": "Shock absorption, electronics"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4004",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        6.4
+      ],
+      "color": "Natural",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/1229645O/double-coated-urethane-foam-tapes.pdf#page=1",
+      "temp_short_c": 193,
+      "temp_long_c": 104,
+      "availability": "Legacy TDS; confirm regional supply",
+      "density_kg_m3": 190
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4008",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        3.2
+      ],
+      "color": "Natural",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/1229645O/double-coated-urethane-foam-tapes.pdf#page=1",
+      "temp_short_c": 193,
+      "temp_long_c": 104,
+      "availability": "Legacy TDS; confirm regional supply",
+      "density_kg_m3": 240
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4016",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "Natural",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/1229645O/double-coated-urethane-foam-tapes.pdf#page=1",
+      "temp_short_c": 193,
+      "temp_long_c": 104,
+      "availability": "Legacy TDS; confirm regional supply",
+      "density_kg_m3": 175
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4026",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "Natural",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/1229645O/double-coated-urethane-foam-tapes.pdf#page=1",
+      "temp_short_c": 193,
+      "temp_long_c": 104,
+      "availability": "Legacy TDS; confirm regional supply",
+      "density_kg_m3": 290
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4032",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Natural",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/1229645O/double-coated-urethane-foam-tapes.pdf#page=1",
+      "temp_short_c": 193,
+      "temp_long_c": 104,
+      "availability": "Legacy TDS; confirm regional supply",
+      "density_kg_m3": 320
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4052",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/1229645O/double-coated-urethane-foam-tapes.pdf#page=1",
+      "temp_short_c": 193,
+      "temp_long_c": 104,
+      "availability": "Legacy TDS; confirm regional supply",
+      "density_kg_m3": 225
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4056",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/1229645O/double-coated-urethane-foam-tapes.pdf#page=1",
+      "temp_short_c": 193,
+      "temp_long_c": 104,
+      "availability": "Legacy TDS; confirm regional supply",
+      "density_kg_m3": 175
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4085",
+      "carrier": "PU",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/1229645O/double-coated-urethane-foam-tapes.pdf#page=1",
+      "availability": "Legacy TDS; confirm regional supply",
+      "density_kg_m3": 352
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4462W",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/66465O/3m-double-coated-polyethylene-foam-tapes-technical-data-sheet.pdf#page=1",
+      "availability": "Confirm regional supply"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4462B",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/66465O/3m-double-coated-polyethylene-foam-tapes-technical-data-sheet.pdf#page=1",
+      "availability": "Confirm regional supply"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4466W",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/66465O/3m-double-coated-polyethylene-foam-tapes-technical-data-sheet.pdf#page=1",
+      "availability": "Confirm regional supply"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4466B",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/66465O/3m-double-coated-polyethylene-foam-tapes-technical-data-sheet.pdf#page=1",
+      "availability": "Confirm regional supply"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4492W",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/66465O/3m-double-coated-polyethylene-foam-tapes-technical-data-sheet.pdf#page=1",
+      "availability": "Confirm regional supply"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4492B",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/66465O/3m-double-coated-polyethylene-foam-tapes-technical-data-sheet.pdf#page=1",
+      "availability": "Confirm regional supply"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4496W",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/66465O/3m-double-coated-polyethylene-foam-tapes-technical-data-sheet.pdf#page=1",
+      "availability": "Confirm regional supply"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4496B",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/66465O/3m-double-coated-polyethylene-foam-tapes-technical-data-sheet.pdf#page=1",
+      "availability": "Confirm regional supply"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5164",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8,
+        1.5,
+        3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5169",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8,
+        1.5,
+        2,
+        3,
+        4.5
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5179",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.5,
+        3,
+        4.5,
+        6.5
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5404",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5499",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.5,
+        0.8
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5709",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.4
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5464",
+      "carrier": "XLPE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1,
+        2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5469",
+      "carrier": "XLPE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5589",
+      "carrier": "XLPE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5474",
+      "carrier": "XLPE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1,
+        2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "5479",
+      "carrier": "XLPE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/07/Double-Sided-Foam-Tapes.pdf#page=2"
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3024",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        3.3
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 30,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 80,
+      "application": "Weather seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3099",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        3,
+        4.5,
+        6,
+        9,
+        12
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 30,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Water seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3124",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        4,
+        5
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 50,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Air and dust seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3154",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        3,
+        4.5,
+        6
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 50,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Air and dust seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3204",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        3,
+        4.5
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 30,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Water seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3209",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        3,
+        4.5,
+        6
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 30,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Water seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3239",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        2.5
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": null,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Sealing",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3257",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        1.5,
+        3,
+        4.5,
+        6
+      ],
+      "color": "Grey",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": null,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Sealing",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3259",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        1.5,
+        3,
+        4.5,
+        6,
+        7.5,
+        9,
+        10.5,
+        12,
+        15
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": null,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Sealing",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3507",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        0.8,
+        1.5,
+        2.5,
+        3,
+        4.5,
+        6
+      ],
+      "color": "Grey",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 30,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Water seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3509",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        0.8,
+        1.5,
+        3,
+        4.5,
+        6
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 30,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Water seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3594",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [
+        3,
+        4.5
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 30,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 70,
+      "application": "Fire-rated water seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3824",
+      "carrier": "PE",
+      "adhesive": "Rubber resin",
+      "sides": 1,
+      "thickness_mm": [
+        1,
+        2,
+        3,
+        10
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 20,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 80,
+      "application": "Weather seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Scapa",
+      "grade": "3829",
+      "carrier": "PE",
+      "adhesive": "Rubber resin",
+      "sides": 1,
+      "thickness_mm": [
+        3,
+        4,
+        5,
+        10
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.scapaindustrial.com/wp-content/uploads/2025/04/scapa-single-sided-foam-products-leaflet-en.pdf#page=2",
+      "compression_to_seal_pct": 20,
+      "service_temp_min_c": -30,
+      "service_temp_max_c": 80,
+      "application": "Weather seal",
+      "notes": "Thickness options transcribed from catalogue matrix; confirm current availability."
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V2830",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-V2800-Tape-TDS-1013.pdf#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V2845",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-V2800-Tape-TDS-1013.pdf#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V2862",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.5
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-V2800-Tape-TDS-1013.pdf#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V2890",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        2.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-V2800-Tape-TDS-1013.pdf#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V28120",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-V2800-Tape-TDS-1013.pdf#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V1330",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-V1300-Tape-TDS-1012.pdf#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V1362",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-V1300-Tape-TDS-1012.pdf#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V13124",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        3.2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-V1300-Tape-TDS-1012.pdf#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V1600",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White/black",
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/Norbond-PE-V1600-Foam-Tape-TDS-1338EU.pdf#page=1",
+      "thickness_range_mm": [
+        0.5,
+        3
+      ]
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V3130",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/13366/download#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal 2520",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/4461/download#page=5"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal 4030",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/4461/download#page=5"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal 5040",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/4461/download#page=5"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V730",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/products/gasketing-foams/pvc/v730-series"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V740",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/products/gasketing-foams/pvc/v740-series"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "V760",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/products/gasketing-foams/pvc/v760-series"
+    },
+    {
+      "manufacturer": "Nitto",
+      "grade": "57-LE",
+      "carrier": "PO",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.4,
+        0.6,
+        0.9,
+        1.1
+      ],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.nitto.com/eu/de/others/products/file/datasheet/NBE_57-LEseries_ENG.pdf#page=1"
+    },
+    {
+      "manufacturer": "Nitto",
+      "grade": "5793",
+      "carrier": "PO",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.6,
+        0.9,
+        1.1
+      ],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.nitto.com/eu/de/others/products/group/file/datasheet/NBE_5793series_ENG.pdf#page=1"
+    },
+    {
+      "manufacturer": "Nitto",
+      "grade": "5790PE",
+      "carrier": "PO",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.9,
+        1.1
+      ],
+      "color": "Anthracite",
+      "record_type": "series",
+      "source": "https://www.nitto.com/eu/fr/others/products/file/datasheet/NBE_5790PEseries_ENG.pdf#page=1",
+      "density_kg_m3": 185
+    },
+    {
+      "manufacturer": "Nitto",
+      "grade": "5791",
+      "carrier": "PO",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": "Anthracite",
+      "record_type": "grade",
+      "source": "https://www.nitto.com/eu/it/others/products/group/file/datasheet/NBE_5791_ENG.pdf#page=1",
+      "density_kg_m3": 95
+    },
+    {
+      "manufacturer": "Nitto",
+      "grade": "5713",
+      "carrier": "PO",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.nitto.com/us/en/products/double/018/"
+    },
+    {
+      "manufacturer": "Nitto",
+      "grade": "FMT-305W10",
+      "carrier": "PO",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.nitto.com/us/en/others/products/file/datasheet/NE_FMT-305W10_ENG.pdf#page=1"
+    },
+    {
+      "manufacturer": "Nitto",
+      "grade": "575",
+      "carrier": "PO",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.2
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://form.nitto.com/jp/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf#page=8",
+      "peel": {
+        "value": 22.7,
+        "unit": "N/20 mm",
+        "angle": 180,
+        "substrate": "Stainless steel",
+        "speed_mm_min": 300,
+        "temperature_c": 23
+      }
+    },
+    {
+      "manufacturer": "LINTEC",
+      "grade": "TL-52BM-05",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.62
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.lintec.co.jp/products/tape/industry/foam/"
+    },
+    {
+      "manufacturer": "LINTEC",
+      "grade": "TL-52BM-08",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.93
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.lintec.co.jp/products/tape/industry/foam/"
+    },
+    {
+      "manufacturer": "LINTEC",
+      "grade": "TL-52BM-12",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        1.33
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.lintec.co.jp/products/tape/industry/foam/"
+    },
+    {
+      "manufacturer": "LINTEC",
+      "grade": "TL-52BU-08",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.92
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.lintec.co.jp/products/tape/industry/foam/"
+    },
+    {
+      "manufacturer": "LINTEC",
+      "grade": "TL-52WU-10",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        1.12
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.lintec.co.jp/products/tape/industry/foam/"
+    },
+    {
+      "manufacturer": "LINTEC",
+      "grade": "TL-54-06",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.71
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.lintec.co.jp/products/tape/industry/foam/"
+    },
+    {
+      "manufacturer": "Coroplast",
+      "grade": "4233",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.coroplast-tape.com/en/double-sided-tape/coroplast-4233/",
+      "application": "Profiles, strips, muntin bars"
+    },
+    {
+      "manufacturer": "Coroplast",
+      "grade": "4218 F",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.coroplast-tape.com/en/double-sided-tape/coroplast-4233/",
+      "application": "Profiles, strips, muntin bars"
+    },
+    {
+      "manufacturer": "Coroplast",
+      "grade": "4231 F",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.coroplast-tape.com/en/double-sided-tape/coroplast-4233/",
+      "application": "Profiles, strips, muntin bars"
+    },
+    {
+      "manufacturer": "Coroplast",
+      "grade": "4235",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        2.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.coroplast-tape.com/en/double-sided-tape/coroplast-4233/",
+      "application": "Profiles, strips, muntin bars"
+    },
+    {
+      "manufacturer": "Coroplast",
+      "grade": "4236",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        4.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.coroplast-tape.com/en/double-sided-tape/coroplast-4233/",
+      "application": "Profiles, strips, muntin bars"
+    },
+    {
+      "manufacturer": "Coroplast",
+      "grade": "4238",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        3.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.coroplast-tape.com/en/double-sided-tape/coroplast-4233/",
+      "application": "Profiles, strips, muntin bars"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1812",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/en/europe/products/orabond-1812"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1852",
+      "carrier": "PE",
+      "adhesive": "Removable / permanent acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/en/europe/products/orabond-1852"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1811",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/en/europe/products/orabond-1811"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1810",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/en/europe/products/orabond-1810"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1826",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/en/europe/products/orabond-1826"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1871",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/en/europe/products/orabond-1871"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1822",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/en/europe/products/orabond-1822"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1824",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/en/europe/products/orabond-1824"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1818",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        3.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.orafol.com/Produkte/Technische%20Datenbl%C3%A4tter/ORABOND/EN/orabond-1818-id6671-technical-data-sheet-europe-en.pdf#page=1"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1831",
+      "carrier": "PE",
+      "adhesive": "Synthetic rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.orafol.com/Produkte/Technische%20Datenbl%C3%A4tter/ORABOND/EN/orabond-1831-eu-en.pdf#page=1"
+    },
+    {
+      "manufacturer": "ORAFOL",
+      "grade": "ORABOND 1816",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.6
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.orafol.com/products/europe/en/technical-data-sheet/orabond-1816-1149-technical-data-sheet-europe-en.pdf#page=1"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M1750",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-m1750-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M1712",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        2.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-m1712-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M1711",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.7
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-m1711-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M1702",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        0.9
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-m1702-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M2705",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.9
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-m2705-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M2757",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.73
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-m2757-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 2132",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        0.925
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-2132-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 9220B",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.2
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-9220-b-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 7600",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.114
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-7600-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 2454",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.895
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-2454-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM Y422A",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.9
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-y422a-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 2316",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-2316-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 7615",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.425
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-7615-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 468",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.625
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-468-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 464",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.925
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-464-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M1770",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        3.3
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/na/en/home/product-selector/fm-m1770-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 7669",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.21
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-7669-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M2713 Clearback",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        2.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-m2713-clearback-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 7680",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.31
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-7680-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 7680W",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.31
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-7680-w-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M1707",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/na/en/home/product-selector/fm-m1707-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 2405",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.5
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-2405-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 2116",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-2116-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 2333",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-2333-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 7666I",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.15
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-7666-i-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM M1705 WH",
+      "carrier": "PE",
+      "adhesive": "Rubber",
+      "sides": 2,
+      "thickness_mm": [
+        0.9
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/na/en/home/product-selector/fm-m1705-wh-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Avery Dennison",
+      "grade": "FM 2411L",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://tapes.averydennison.com/eu/en/home/product-selector/fm-2411-l-double-coated-tape.html"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 92008 G",
+      "carrier": "PE",
+      "adhesive": "Glass adhesive / pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 92708 G",
+      "carrier": "PE",
+      "adhesive": "Glass adhesive / modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 92011 G",
+      "carrier": "PE",
+      "adhesive": "Glass adhesive / pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 92711 G",
+      "carrier": "PE",
+      "adhesive": "Glass adhesive / modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 92715 G",
+      "carrier": "PE",
+      "adhesive": "Glass adhesive / modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.5
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 5016 (F)",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.45
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 96608 AP",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 97711 AP",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 97715 AP",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.5
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 13505 LE",
+      "carrier": "PE",
+      "adhesive": "Acrylic dispersion",
+      "sides": 2,
+      "thickness_mm": [
+        0.5
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 13508 LE",
+      "carrier": "PE",
+      "adhesive": "Acrylic dispersion",
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 91105 NP",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.45
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 91106 NP",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.6
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 91108 NP",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 91111 NP",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        1.1
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 91115 NP",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        1.5
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 38220 BLK",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.2
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 38225 BLK",
+      "carrier": "PE",
+      "adhesive": "Modified acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.25
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 9042",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.3
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 930",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        0.95
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 931",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        1.33
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 935 F",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        2
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=4"
+    },
+    {
+      "manufacturer": "Lohmann",
+      "grade": "DuploCOLL 56003",
+      "carrier": "PE",
+      "adhesive": "Pure acrylic",
+      "sides": 2,
+      "thickness_mm": [
+        2
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://lohmann-tapes.com/hubfs/Markets/Smart%20Building/Doors/Flyer%20for%20Door%20Manufacturers.pdf?hsLang=en#page=3"
+    },
+    {
+      "manufacturer": "Teraoka",
+      "grade": "7862",
+      "carrier": "PO",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.87
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.teraokatape.co.jp/english/products/7862/",
+      "peel": {
+        "value": 55.21,
+        "unit": "N/25 mm",
+        "angle": 90
+      },
+      "application": "Waterproof bonding"
+    },
+    {
+      "manufacturer": "Teraoka",
+      "grade": "7861",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.3,
+        0.5,
+        0.9
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.teraokatape.co.jp/english/products/7861/"
+    },
+    {
+      "manufacturer": "Teraoka",
+      "grade": "7820",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.8
+      ],
+      "color": "White",
+      "record_type": "grade",
+      "source": "https://www.teraokatape.co.jp/english/products/7820/"
+    },
+    {
+      "manufacturer": "Teraoka",
+      "grade": "7811",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        1.2
+      ],
+      "color": "White/black",
+      "record_type": "grade",
+      "source": "https://www.teraokatape.co.jp/english/products/7811/"
+    },
+    {
+      "manufacturer": "Teraoka",
+      "grade": "7816",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.8
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.teraokatape.co.jp/english/products/7816/"
+    },
+    {
+      "manufacturer": "Teraoka",
+      "grade": "7816P",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [
+        0.15,
+        0.2,
+        0.25,
+        0.3
+      ],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://www.teraokatape.co.jp/english/products/7816p/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "Glazingmount 400",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 S-201 RP",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 S-30 FBL2",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 SA-220",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 SD-70 H",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 SO-70",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 SS-100",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 SS-70",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 SS-70 PBR",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125 SSPR-70",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT 125-70",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT DG 75 FBL2",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT SL55 PLG1",
+      "carrier": "Foam polymer unconfirmed",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOMOUNT SOLAR SSPR 70",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 2,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produktgruppe/doppelseitig-klebende-schaumstoffbaender/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOLEN 120",
+      "carrier": "XLPE",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/produkte/bau/vitolen-dichtungsbaender/vitolen-120/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOLEN 111",
+      "carrier": "XLPE",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/produkte/vitolen-111/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOSEAL 100",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/wp-content/uploads/2020/09/VITOSEAL-100-S-005-03-19-engl.pdf#page=1"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOSEAL 100 PW",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produkte/vitoseal-100-pw/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOFLEX CM-L",
+      "carrier": "EPDM",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/produkte/industrie/vitoflex-cm-l/"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOFLEX NF 150",
+      "carrier": "CR (neoprene)",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/wp-content/uploads/2020/05/VITOFLEX-NF-150-engl-1014.pdf#page=1"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITOFLEX NW 152",
+      "carrier": "CR (neoprene)",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/wp-content/uploads/2020/05/VITOFLEX-NW-152-engl-1014.pdf#page=1"
+    },
+    {
+      "manufacturer": "VITO Irmen",
+      "grade": "VITO Medmount",
+      "carrier": "PE",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "grade",
+      "source": "https://www.vito-irmen.de/en/produkte/vito-medmount/?lang=en"
+    },
+    {
+      "manufacturer": "3F",
+      "grade": "31000",
+      "carrier": "PE",
+      "adhesive": "Hot melt",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "White/anthracite",
+      "record_type": "series",
+      "source": "https://www.3f-gmbh.de/produkte/schaumbaender-selbstklebende-schaeume/pe-schaumbaender/"
+    },
+    {
+      "manufacturer": "3F",
+      "grade": "35000",
+      "carrier": "PE",
+      "adhesive": "Hot melt",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "White/anthracite",
+      "record_type": "series",
+      "source": "https://www.3f-gmbh.de/produkte/schaumbaender-selbstklebende-schaeume/pe-schaumbaender/"
+    },
+    {
+      "manufacturer": "3F",
+      "grade": "37000",
+      "carrier": "PE",
+      "adhesive": "Acrylic",
+      "sides": 2,
+      "thickness_mm": [],
+      "color": "White/anthracite",
+      "record_type": "series",
+      "source": "https://www.3f-gmbh.de/produkte/schaumbaender-selbstklebende-schaeume/pe-schaumbaender/"
+    },
+    {
+      "manufacturer": "3F",
+      "grade": "80000",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "White/black",
+      "record_type": "series",
+      "source": "https://www.3f-gmbh.de/produkte/schaumbaender-selbstklebende-schaeume/pvc-schaumbaender/"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4314",
+      "carrier": "PU",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Grey",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/2366455O/3m-single-coated-urethane-foam-tape-4314.pdf#page=1"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4504",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/2366520O/3m-single-coated-vinyl-foam-tape-4504.pdf#page=1"
+    },
+    {
+      "manufacturer": "3M",
+      "grade": "4508",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Black",
+      "record_type": "grade",
+      "source": "https://multimedia.3m.com/mws/media/2366494O/3M-Single-Coated-Vinyl-Foam-Tape-4508.pdf?pif=002017#page=1"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal SNS 100S",
+      "carrier": "Silicone sponge",
+      "adhesive": "Silicone",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Orange/tan",
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/2971/download#page=13"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal SNS 200A",
+      "carrier": "Silicone sponge",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Orange/tan",
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/2971/download#page=13"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal SNS 300AR",
+      "carrier": "Silicone sponge (glass reinforced)",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Blue-grey",
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/2971/download#page=13"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal SNS 512AF",
+      "carrier": "Silicone foam",
+      "adhesive": "PET-reinforced acrylic",
+      "sides": 1,
+      "thickness_mm": [
+        1.59,
+        3.18,
+        4.76,
+        6.35
+      ],
+      "color": "Grey",
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/2971/download#page=13"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal SNS 520AF",
+      "carrier": "Silicone foam",
+      "adhesive": "PET-reinforced acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Grey",
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/2971/download#page=13"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal SNS 512GF",
+      "carrier": "Silicone foam",
+      "adhesive": "PET-reinforced acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Grey",
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/2971/download#page=13"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal SNS 515GF",
+      "carrier": "Silicone foam",
+      "adhesive": "PET-reinforced acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Grey",
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/2971/download#page=13"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal SNS 520GF",
+      "carrier": "Silicone foam",
+      "adhesive": "PET-reinforced acrylic",
+      "sides": 1,
+      "thickness_mm": [],
+      "color": "Grey",
+      "record_type": "grade",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/files/2971/download#page=13"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal A Foam",
+      "carrier": "PVC",
+      "adhesive": "Acrylic",
+      "sides": 1,
+      "thickness_mm": [
+        2.4,
+        3.2,
+        4.8,
+        6.4,
+        7.9,
+        9.5,
+        12.7,
+        15,
+        15.9
+      ],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/en-gb/products/gasketing-foams/pvc/foam"
+    },
+    {
+      "manufacturer": "Saint-Gobain",
+      "grade": "Norseal B Foam",
+      "carrier": "PVC",
+      "adhesive": null,
+      "sides": 1,
+      "thickness_mm": [],
+      "color": null,
+      "record_type": "series",
+      "source": "https://www.tapesolutions.saint-gobain.com/de/files/3266/download#page=1"
+    }
+  ]
+}

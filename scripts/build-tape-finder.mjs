@@ -1,15 +1,22 @@
 // Writes /tape-finder/ into dist/. The page works from the modules in tape-finder/.
-import { copyFile, mkdir, writeFile } from 'node:fs/promises'
+import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import { SITE, EMAIL, esc, person, layout } from './layout.mjs'
-import { BRANDS, METHODS, SOURCES, TAPES, TYPES } from '../tape-finder/tapes.js'
+import { BRANDS, METHODS, SOURCES, TAPES } from '../tape-finder/tapes.js'
 import { PET_BRANDS, PET_TAPES } from '../tape-finder/pet-data.js'
 import { RULES } from '../tape-finder/matching.js'
+import { FOAM_TYPES, foamType, validateFoamRows } from '../tape-finder/foam-types.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const outDir = path.join(root, 'dist', 'tape-finder')
 const url = `${SITE}/tape-finder/`
+const foamRows = validateFoamRows(JSON.parse(await readFile(path.join(root, 'research', 'foam-tapes-checkpoint-01.json'), 'utf8')).rows)
+const categories = [
+  { id: 'acrylic-foam', name: 'Acrylic foam (VHB type)', count: TAPES.length, unit: 'tapes' },
+  ...FOAM_TYPES.map(t => ({...t,count:foamRows.filter(r=>foamType(r)===t.id).length,unit:'draft entries'})),
+  { id: 'pet-film', name: 'PET double-sided film', count: PET_TAPES.length, unit: 'grades' },
+]
 
 // Stop the build when a row is broken.
 const ids = new Set()
@@ -26,6 +33,8 @@ const css = `
   .tf-form label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
   .tf-form select,.tf-form input{width:100%;font:inherit;padding:10px 12px;border:1px solid #94a3b8;border-radius:12px;background:#fff;color:#0f172a}
   .tf-wide{grid-column:1/-1;position:relative}
+  .tf-number-field{position:relative;min-width:0}
+  .tf-form select,.tf-form input{box-sizing:border-box}
   #tf-list{position:absolute;z-index:5;left:0;right:0;margin:4px 0 0;padding:6px;list-style:none;background:#fff;border:1px solid #cbd5e1;border-radius:12px;box-shadow:0 10px 30px rgba(15,23,42,.15);max-height:300px;overflow:auto}
   #tf-list li{margin:0;padding:8px 10px;border-radius:8px;cursor:pointer;color:#475569;font-size:15px}
   #tf-list li strong{color:#0f172a}
@@ -68,6 +77,24 @@ const css = `
   #tf-result section{scroll-margin-top:16px}
   .tf-all summary{cursor:pointer;font-weight:600}
   .tf-all p{font-size:15px}
+  #tf-form[hidden],#tf-result[hidden],#foam-catalogue[hidden],#fc-side-field[hidden]{display:none!important}
+  .fc-categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px;margin:12px 0 24px}
+  .fc-categories button{padding:10px 12px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;color:#0f172a;text-align:left;cursor:pointer;font:inherit;line-height:1.35}
+  .fc-categories button[aria-pressed=true]{border:2px solid #0369a1;padding:9px 11px;background:#e0f2fe;color:#075985}
+  .fc-categories button strong,.fc-categories button small{display:block}
+  .fc-categories button small,.fc-series{font-size:12px;color:#475569;font-weight:400;display:block;margin-top:3px}
+  .fc-categories button:focus-visible,#foam-catalogue :is(input,select,button,a):focus-visible{outline:3px solid #7dd3fc;outline-offset:2px}
+  .fc-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:16px}
+  .fc-filters label{display:block;font-weight:600;font-size:14px}
+  .fc-filters :is(input,select){display:block;width:100%;box-sizing:border-box;font:inherit;padding:9px 10px;border:1px solid #94a3b8;border-radius:10px;color:#0f172a;background:white;margin-top:4px}
+  .fc-scroll{width:100%;overflow-x:auto}
+  .fc-table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px;background:white}
+  .fc-table :is(th,td){padding:10px 8px;text-align:left;vertical-align:top;border-bottom:1px solid #e2e8f0}
+  .fc-table thead th{background:#f1f5f9;color:#334155}
+  .fc-table input{width:18px;height:18px;accent-color:#0369a1;cursor:pointer}
+  .fc-summary{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  #fc-comparison table{min-width:480px}
+  @media (max-width:560px){.fc-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.fc-filters{grid-template-columns:1fr}}
   @media (max-width:560px){.tf-form{grid-template-columns:1fr}nav a{font-size:14px}}
 `
 
@@ -97,15 +124,34 @@ const option = (o) => `<option value="${o.id}">${esc(o.name)}</option>`
 const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <h1>Find similar industrial tapes</h1>
     <p class="meta">Enter the tape you use today. You get up to ${RULES.maxTotal} of the closest tapes from the other brands, what to check before you change, and other numbers of the same maker with the same or nearly the same values.</p>
-    <p class="meta">Acrylic foam: ${TAPES.length} tapes from ${BRANDS.length} brands. PET double-sided: ${PET_TAPES.length} catalogue grades from ${PET_BRANDS.length} manufacturer groups. PET comparisons are preliminary.</p>
+    <p class="meta">Choose the foam type or PET film first. Acrylic foam: ${TAPES.length} tapes from ${BRANDS.length} brands. PET double-sided: ${PET_TAPES.length} catalogue grades from ${PET_BRANDS.length} manufacturer groups. PET comparisons are preliminary.</p>
+    <h2>Choose a tape type</h2>
+    <div class="fc-categories" role="group" aria-label="Tape carrier types">
+      ${categories.map(c=>`<button type="button" data-foam-category="${esc(c.id)}" aria-pressed="${c.id==='acrylic-foam'}"><strong>${esc(c.name)}</strong><small>${c.count} ${c.unit}</small></button>`).join('')}
+    </div>
     <form class="tf-form" id="tf-form" autocomplete="off">
       <div><label for="tf-brand">Brand</label><select id="tf-brand">${BRANDS.map(option).join('')}</select></div>
-      <div><label for="tf-type">Type of tape</label><select id="tf-type">${[...TYPES,{id:"pet-film",name:"PET double-sided film tapes"}].map(option).join('')}</select></div>
-      <div class="tf-wide"><label for="tf-number">Tape number</label><input id="tf-number" type="text" placeholder="For example 4941" autocapitalize="characters" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tf-list" /><ul id="tf-list" role="listbox" aria-label="Tape numbers" hidden></ul></div>
+      <input type="hidden" id="tf-type" value="acrylic-foam" />
+      <div class="tf-number-field"><label for="tf-number">Tape number</label><input id="tf-number" type="text" placeholder="For example 4941" autocapitalize="characters" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tf-list" /><ul id="tf-list" role="listbox" aria-label="Tape numbers" hidden></ul></div>
       <button type="submit">Find similar tapes</button>
     </form>
     <noscript><p>The tape finder needs JavaScript. You can also <a href="mailto:${EMAIL}">email Darek</a> your tape number.</p></noscript>
     <div id="tf-result" data-email="${EMAIL}" aria-live="polite"></div>
+    <section id="foam-catalogue" hidden aria-labelledby="fc-title">
+      <h2 id="fc-title">Foam tape catalogue</h2>
+      <p class="tf-warning"><strong>Research preview.</strong> Manufacturer catalogue records are still being checked. Thickness is shown as published and may be carrier-only rather than total tape thickness. Product availability and comparable performance are not established.</p>
+      <div class="fc-filters">
+        <label class="tf-wide" id="fc-side-field" hidden>Adhesive sides<select id="fc-sides"><option value="">All tapes</option><option value="2">Double-sided</option><option value="1">Single-sided</option></select></label>
+        <label>Brand<select id="fc-brand"><option value="">All manufacturers</option></select></label>
+        <label>Tape number<input id="fc-query" type="search" placeholder="Enter a tape number" autocapitalize="characters" spellcheck="false"></label>
+        <button type="button" class="tf-link" id="fc-reset">Clear filters</button>
+      </div>
+      <div class="fc-summary"><p id="fc-count" aria-live="polite"></p><p class="tf-source" id="fc-selection-count" aria-live="polite">0 of 3 selected</p></div>
+      <div id="fc-comparison" aria-live="polite"></div>
+      <p class="tf-source">Select up to three products for a side-by-side comparison. Unknown values stay blank or are marked not stated. Thickness variants and series are not counted as separate grades.</p>
+      <div id="fc-results"></div>
+      <div class="tf-ask"><p><strong>Need help selecting a tape?</strong> Send Darek your application, materials and required performance.</p><a class="tf-button" href="mailto:${EMAIL}?subject=Foam%20tape%20selection">Email Darek</a></div>
+    </section>
     <h2>Good to know</h2>
 ${faq.map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${esc(a)}</p>`).join('\n')}
     <details class="tf-all"><summary>All ${TAPES.length} acrylic foam tapes</summary>
@@ -116,9 +162,12 @@ ${PET_BRANDS.map(b=>`      <h3>${esc(b.name)}</h3>
       <p>${PET_TAPES.filter(t=>t.brand===b.id).map(t=>`<a href="?type=pet-film&amp;brand=${encodeURIComponent(t.brand)}&amp;tape=${encodeURIComponent(t.number)}">${esc(t.number)}</a>`).join(', ')}</p>`).join('\n')}
     </details>
     <p class="tf-source">Independent comparison, not connected to or approved by the suppliers. 3M and VHB are trademarks of 3M, tesa and ACXplus of tesa SE, Nitto and HYPERJOINT of Nitto Denko, Norbond of Saint-Gobain, AFB of Avery Dennison, Scapa of Scapa Group, SilverTape of AFTC, DuploCOLL of Lohmann. Other names belong to their owners. Values are typical values from the suppliers and not a specification. No guarantee that they are complete or current.</p>
-    <script type="module" src="/tape-finder/page.js"></script>`
+    <script type="module" src="/tape-finder/page.js"></script>
+    <script type="module" src="/tape-finder/foam-catalogue-page.js"></script>`
 
 await mkdir(outDir, { recursive: true })
 await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: Acrylic Foam and PET Double-Sided Tapes', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
-for (const file of ['tapes.js', 'matching.js', 'page.js', 'pet-data.js', 'pet-matching.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
+for (const file of ['tapes.js', 'matching.js', 'page.js', 'pet-data.js', 'pet-matching.js', 'foam-types.js', 'foam-catalogue-page.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
 console.log(`build-tape-finder: wrote the page with ${TAPES.length} foam tapes and ${PET_TAPES.length} PET grades`)
+
+await writeFile(path.join(outDir, 'foam-catalogue-data.js'), 'export const FOAM_ROWS = '+JSON.stringify(foamRows)+'\n')
