@@ -13,8 +13,19 @@ const outDir = path.join(root, 'dist', 'tape-finder')
 const url = `${SITE}/tape-finder/`
 const foamRows = validateFoamRows(JSON.parse(await readFile(path.join(root, 'research', 'foam-tapes-checkpoint-01.json'), 'utf8')).rows)
 const filmResearch = JSON.parse(await readFile(path.join(root, 'research', 'single-sided-film-tapes-checkpoint-02.json'), 'utf8'))
-const filmRows = filmResearch.rows.map(r => ({ ...r, source: filmResearch.sources[r.sourceId] }))
-if (filmRows.some(r => r.sides!==1 || !r.brand || !r.grade || !r.source?.startsWith('https://'))) throw new Error('Invalid film catalogue record')
+const singleFilmRows = filmResearch.rows.map(r => ({ ...r, source: filmResearch.sources[r.sourceId] }))
+const doubleFilmRows = JSON.parse(await readFile(path.join(root, 'research', 'double-sided-nonpet-film-tapes-public.json'), 'utf8')).rows
+const nonPetBackings = new Set(['PP','PVC','PI','PU','PE','PTFE','TPE'])
+if (singleFilmRows.some(r => r.sides!==1 || !r.brand || !r.grade || !r.source?.startsWith('https://'))) throw new Error('Invalid single-sided film catalogue record')
+const filmKeys = new Set()
+for (const r of doubleFilmRows) {
+  const key = r.brand + ':' + r.grade
+  if (r.sides!==2 || r.kind!=='grade' || !r.brand || !r.grade || !nonPetBackings.has(r.backing) ||
+      !r.source?.startsWith('https://') || filmKeys.has(key) ||
+      !(r.thicknessUm===null || (Number.isFinite(r.thicknessUm) && r.thicknessUm>0))) throw new Error('Invalid double-sided film row: '+key)
+  filmKeys.add(key)
+}
+const filmRows = [...singleFilmRows, ...doubleFilmRows]
 
 // Stop the build when a row is broken.
 const ids = new Set()
@@ -180,7 +191,7 @@ ${PET_BRANDS.map(b=>`      <h3>${esc(b.name)}</h3>
 await mkdir(outDir, { recursive: true })
 await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: Industrial Foam and Film Tapes', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
 for (const file of ['tapes.js', 'matching.js', 'page.js', 'pet-data.js', 'pet-matching.js', 'foam-types.js', 'foam-catalogue-page.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
-console.log(`build-tape-finder: wrote the page with ${TAPES.length} foam tapes and ${PET_TAPES.length} PET grades`)
+console.log(`build-tape-finder: wrote the page with ${TAPES.length} foam tapes and ${PET_TAPES.length} PET grades and ${doubleFilmRows.length} additional double-sided non-PET film grades`)
 
 await writeFile(path.join(outDir, 'foam-catalogue-data.js'), 'export const FOAM_ROWS = '+JSON.stringify(foamRows)+'\n')
 
