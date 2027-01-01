@@ -8,7 +8,7 @@ const $ = (id) => document.getElementById(id)
 const brandSelect = $('tf-brand')
 const typeSelect = $('tf-type')
 let BRANDS = FOAM_BRANDS
-let TAPES = FOAM_TAPES
+let TAPES = FOAM_TAPES.filter(t=>!t.notFoam)
 let isPet = false
 const lookup = (tapes, brand, text) => isPet ? findPet(brand, text) : findTape(tapes, brand, text)
 const suggestions = (tapes, brand, text) => isPet ? suggestPet(brand, text) : suggest(tapes, brand, text)
@@ -174,6 +174,7 @@ function choose(tape) {
   close()
   history.replaceState(null, '', `?${isPet ? 'type=pet-film&' : ''}brand=${tape.brand}&tape=${encodeURIComponent(tape.number)}`)
   show(tape)
+  document.dispatchEvent(new CustomEvent('tf-reference-selected',{detail:{brand:tape.brand,grade:tape.number,type:typeSelect.value}}))
 }
 
 function notFound(text) {
@@ -256,7 +257,7 @@ function setType(type, keepBrand) {
   typeSelect.value = isPet ? 'pet-film' : 'acrylic-foam'
   const previous = keepBrand || brandSelect.value
   BRANDS = isPet ? PET_BRANDS : FOAM_BRANDS
-  TAPES = isPet ? PET_TAPES : FOAM_TAPES
+  TAPES = isPet ? PET_TAPES : FOAM_TAPES.filter(t=>!t.notFoam)
   brandSelect.replaceChildren(...BRANDS.map(b=>el('option',{value:b.id},b.name)))
   if (BRANDS.some(b=>b.id===previous)) brandSelect.value=previous
   else if (isPet) brandSelect.value='tesa'
