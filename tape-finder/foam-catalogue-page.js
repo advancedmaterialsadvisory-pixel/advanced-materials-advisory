@@ -1,129 +1,148 @@
-import { FOAM_TYPES, filterFoam, foamType } from './foam-types.js'
+import { FOAM_TYPES, foamType } from './foam-types.js'
 import { FOAM_ROWS } from './foam-catalogue-data.js'
+import { FILM_ROWS } from './film-catalogue-data.js'
+import { BRANDS, TAPES } from './tapes.js'
+import { PET_BRANDS, PET_TAPES } from './pet-data.js'
+
 const $ = id=> document.getElementById(id)
-const tabs = [...document.querySelectorAll('[data-foam-category]')]
-const panel = $('foam-catalogue')
-const legacy = $('tf-form')
-const legacyResult = $('tf-result')
-const type = $('tf-type')
-const brand = $('fc-brand')
-const sides = $('fc-sides')
-const sideField = $('fc-side-field')
-const query = $('fc-query')
-const results = $('fc-results')
-const count = $('fc-count')
-const selection = $('fc-comparison')
-let category = ''
-let selected = []
-const key = r=>r.manufacturer+':'+r.grade
-const display = v=>v===null||v===undefined||v===''?'Not stated':String(v)
-const thick = r=>r.thickness_mm.length ? r.thickness_mm.join(', ')+' mm' :
-  r.thickness_range_mm ? r.thickness_range_mm.join('–')+' mm (range)' : 'Not stated'
-const sideText = r=>r.sides===1?'Single-sided':'Double-sided'
-function el(tag,props={},...children) {
+const family=$('tf-family'), brand=$('tf-select-brand'), grade=$('tf-select-grade'), search=$('tf-search')
+const sideButtons=[...document.querySelectorAll('[data-side]')], materialSection=$('tf-material-section'), materials=$('tf-materials')
+const legacyForm=$('tf-form'), legacyResult=$('tf-result'), legacyType=$('tf-type'), legacyBrand=$('tf-brand'), legacyNumber=$('tf-number')
+const panel=$('foam-catalogue'), results=$('fc-results'), selection=$('fc-comparison'), count=$('fc-count')
+const types={foam:[{id:'acrylic-foam',name:'Acrylic foam (VHB type)'},...FOAM_TYPES],film:['PET','PP','PE','PVC','PI','PO','PTFE','PU','UHMW-PE','PPS','PA','FEP','ETFE'].map(id=>({id,name:id+' film'}))}
+const legacy = [
+  ...TAPES.filter(r=>!r.notFoam).map(r=>({family:'foam',category:'acrylic-foam',sides:2,manufacturer:BRANDS.find(b=>b.id===r.brand).name,grade:r.number,brandId:r.brand,record_type:'grade',legacyType:'acrylic-foam'})),
+  ...PET_TAPES.map(r=>({family:'film',category:'PET',sides:2,manufacturer:PET_BRANDS.find(b=>b.id===r.brand).name,grade:r.number,brandId:r.brand,record_type:'grade',legacyType:'pet-film'}))
+]
+const rows=[...legacy,
+  ...FOAM_ROWS.map(r=>({...r,family:'foam',category:foamType(r)})),
+  ...FILM_ROWS.map(r=>({...r,family:'film',category:r.backing,carrier:r.backingDetail||r.backing,manufacturer:r.brand,record_type:r.kind,thickness_mm:r.thicknessUm==null?[]:[r.thicknessUm/1000]}))
+]
+let side=null, category='', selected=[], reference=null
+const cmp=(a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'})
+const key=r=>r.manufacturer+':'+r.grade
+const display=v=>v==null||v===''?'Not stated':String(v)
+const thick=r=>r.thickness_mm?.length?r.thickness_mm.join(', ')+' mm':r.thickness_range_mm?r.thickness_range_mm.join('–')+' mm (range)':'Not stated'
+const sideText=r=>r.sides===1?'Single-sided':'Double-sided'
+const pool=()=>rows.filter(r=>r.family===family.value&&r.sides===side&&r.category===category)
+const named=()=>pool().filter(r=>r.record_type==='grade')
+function el(tag,props={},...children){
   const n=document.createElement(tag)
-  for(const [k,v] of Object.entries(props)) {
-    if(k==='class') n.className=v
-    else if(k.startsWith('on')) n.addEventListener(k.slice(2),v)
-    else n.setAttribute(k,v)
-  }
-  n.append(...children.filter(c=>c!==null))
-  return n
+  for(const [k,v] of Object.entries(props)){if(k==='class')n.className=v;else if(k.startsWith('on'))n.addEventListener(k.slice(2),v);else n.setAttribute(k,v)}
+  n.append(...children.filter(c=>c!==null));return n
 }
-const source=r=>el('a',{href:r.source,target:'_blank',rel:'noopener noreferrer'},'Manufacturer source')
+const source=r=>r.source?.startsWith('https://')?el('a',{href:r.source,target:'_blank',rel:'noopener noreferrer'},'Manufacturer source'):'Not stated'
 const val=(v,unit)=>v==null?'Not stated':v+' '+unit
+function fill(field,values,label){
+  field.replaceChildren(el('option',{value:''},label),...values.map(v=>el('option',{value:v},v)))
+  field.disabled=!values.length
+  field.value=''
+}
+function clearResult(){legacyResult.replaceChildren();legacyResult.hidden=true;panel.hidden=true;selected=[];reference=null}
+function resetBrands(){fill(brand,[],'Select brand');fill(grade,[],'Select tape number');search.disabled=true;clearResult()}
+function setSide(n){side=n;sideButtons.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.side)===side)))}
+function renderMaterials(){
+  category='';resetBrands();materials.replaceChildren()
+  materialSection.hidden=!(family.value&&side)
+  if(materialSection.hidden)return
+  const options=types[family.value].map(t=>({...t,count:rows.filter(r=>r.family===family.value&&r.sides===side&&r.category===t.id&&r.record_type==='grade').length})).filter(t=>t.count>0)
+  $('tf-new-notice').hidden=options.length>0
+  for(const t of options){
+    const b=el('button',{type:'button','data-type':t.id,'aria-pressed':'false',onclick:()=>setCategory(t.id)},el('strong',{},t.name),el('small',{},t.count+' grades'))
+    materials.append(b)
+  }
+}
+function setCategory(id){
+  if(![...materials.children].some(b=>b.dataset.type===id))return
+  category=id;resetBrands()
+  ;[...materials.children].forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.type===id)))
+  fill(brand,[...new Set(named().map(r=>r.manufacturer))].sort(cmp),'Select brand')
+}
+function setBrand(value){
+  brand.value=value
+  fill(grade,[...new Set(named().filter(r=>r.manufacturer===brand.value).map(r=>r.grade))].sort(cmp),'Select tape number')
+  search.disabled=true;clearResult()
+}
+function setGrade(value){grade.value=value;search.disabled=!grade.value;clearResult()}
+family.addEventListener('change',()=>{renderMaterials();history.replaceState(null,'',location.pathname)})
+sideButtons.forEach(b=>b.addEventListener('click',()=>{setSide(Number(b.dataset.side));renderMaterials();history.replaceState(null,'',location.pathname)}))
+brand.addEventListener('change',()=>setBrand(brand.value))
+grade.addEventListener('change',()=>setGrade(grade.value))
 function compare(){
   selection.replaceChildren()
   $('fc-selection-count').textContent=selected.length+' of 3 selected'
-  if(!selected.length) return
-  const rows=[
-    ['Foam carrier',r=>r.carrier],['Adhesive sides',sideText],
-    ['Thickness as reported',thick],['Adhesive chemistry',r=>display(r.adhesive)],
-    ['Colour',r=>display(r.color)],['Record type',r=>r.record_type==='series'?'Product series':'Named grade'],
-    ['Density',r=>val(r.density_kg_m3,'kg/m³')],
-    ['Long-term temperature',r=>val(r.temp_long_c,'°C')],
-    ['Short-term temperature',r=>val(r.temp_short_c,'°C')],
-    ['Service temperature',r=>r.service_temp_min_c!=null&&r.service_temp_max_c!=null?r.service_temp_min_c+' to '+r.service_temp_max_c+' °C':'Not stated'],
+  if(!selected.length)return
+  const properties=[
+    ['Backing',r=>display(r.carrier)],['Construction',sideText],
+    ['Thickness as reported',thick],['Adhesive',r=>display(r.adhesive)],['Colour',r=>display(r.color)],
+    ['Density',r=>val(r.density_kg_m3,'kg/m³')],['Long-term temperature',r=>val(r.temp_long_c,'°C')],['Short-term temperature',r=>val(r.temp_short_c,'°C')],
+    ['Other temperature data',r=>r.temperaturePublished??(r.service_temp_min_c!=null&&r.service_temp_max_c!=null?r.service_temp_min_c+' to '+r.service_temp_max_c+' °C':'Not stated')],
     ['Compression to seal',r=>val(r.compression_to_seal_pct,'%')],
-    ['Peel (as published)',r=>r.peel?[r.peel.value,r.peel.unit,r.peel.angle==null?'':r.peel.angle+'°',r.peel.substrate??'',r.peel.speed_mm_min==null?'':r.peel.speed_mm_min+' mm/min',r.peel.temperature_c==null?'':r.peel.temperature_c+' °C'].filter(x=>x!=='').join(' '):'Not stated'],
-    ['Application',r=>display(r.application)],['Source',source],
+    ['Peel as published',r=>r.peelPublished??(r.peel?[r.peel.value,r.peel.unit,r.peel.angle==null?'':r.peel.angle+'°',r.peel.substrate??'',r.peel.speed_mm_min==null?'':r.peel.speed_mm_min+' mm/min',r.peel.temperature_c==null?'':r.peel.temperature_c+' °C'].filter(x=>x!=='').join(' '):'Not stated')],
+    ['Application',r=>display(r.application)],['Source',source]
   ]
   selection.append(el('div',{class:'tf-card'},
-    el('div',{class:'tf-head'},el('h3',{},'Selected products'),el('button',{type:'button',class:'tf-link',onclick:()=>{selected=[];render()}},'Clear selection')),
-    el('p',{class:'tf-source'},'Published values may use different test conditions. This table does not establish equivalence.'),
-    el('div',{class:'fc-scroll'},el('table',{},
-      el('thead',{},el('tr',{},el('th',{scope:'col'},'Property'),...selected.map(r=>el('th',{scope:'col'},r.manufacturer+' '+r.grade)))),
-      el('tbody',{},...rows.map(([label,get])=>el('tr',{},el('th',{scope:'row'},label),...selected.map(r=>el('td',{},get(r))))))))))
+    el('div',{class:'tf-head'},el('h3',{},'Selected products'),el('button',{type:'button',class:'tf-link',onclick:()=>{selected=reference?[reference]:[];renderCatalogue()}},'Clear alternatives')),
+    el('p',{class:'tf-source'},'Published values may have different test conditions. This table does not establish equivalence.'),
+    el('div',{class:'fc-scroll'},el('table',{},el('thead',{},el('tr',{},el('th',{scope:'col'},'Property'),...selected.map(r=>el('th',{scope:'col'},r.manufacturer+' '+r.grade)))),el('tbody',{},...properties.map(([label,get])=>el('tr',{},el('th',{scope:'row'},label),...selected.map(r=>el('td',{},get(r))))))))))
 }
-function render(){
-  const needle=query.value.trim().toLowerCase()
-  const rows=filterFoam(FOAM_ROWS,{category,brand:brand.value,sides:sides.value})
-    .filter(r=>r.grade.toLowerCase().includes(needle))
-    .sort((a,b)=>a.manufacturer.localeCompare(b.manufacturer)||a.grade.localeCompare(b.grade,undefined,{numeric:true}))
-  count.textContent=rows.length+' entries · '+rows.filter(r=>r.record_type==='grade').length+' named grades · '+rows.filter(r=>r.record_type==='series').length+' product series'
+function renderCatalogue(){
+  const candidates=pool().filter(r=>!reference||key(r)!==key(reference)).sort((a,b)=>cmp(a.manufacturer,b.manufacturer)||cmp(a.grade,b.grade))
+  count.textContent=candidates.length+' other catalogue entries · '+candidates.filter(r=>r.record_type==='grade').length+' named grades · '+candidates.filter(r=>r.record_type==='series').length+' product series'
   results.replaceChildren()
-  if(!rows.length) results.append(el('p',{class:'tf-none'},'No entries match the selected filters.'))
+  if(!candidates.length)results.append(el('p',{class:'tf-none'},'No other catalogue entries for this backing and construction.'))
   else{
-    const body=el('tbody',{},...rows.map(r=>{
+    const body=el('tbody',{},...candidates.map(r=>{
       const checked=selected.some(x=>key(x)===key(r))
       const box=el('input',{type:'checkbox','aria-label':'Compare '+r.manufacturer+' '+r.grade,onchange:()=>{
-        if(box.checked&&selected.length<3) selected.push(r)
+        if(box.checked&&selected.length<3)selected.push(r)
         else selected=selected.filter(x=>key(x)!==key(r))
-        render()
+        renderCatalogue()
         ;[...results.querySelectorAll('input[type=checkbox]')].find(x=>x.getAttribute('aria-label')===box.getAttribute('aria-label'))?.focus()
       }})
-      box.checked=checked
-      box.disabled=!checked&&selected.length>=3
-      return el('tr',{},el('td',{},box),el('th',{scope:'row'},r.manufacturer+' '+r.grade,
-        r.record_type==='series'?el('small',{class:'fc-series'},'Product series'):null),
-        el('td',{},r.carrier),el('td',{},sideText(r)),el('td',{},thick(r)),el('td',{},display(r.adhesive)),
-        el('td',{},source(r)))
+      box.checked=checked;box.disabled=!checked&&selected.length>=3
+      return el('tr',{},el('td',{},box),el('th',{scope:'row'},r.manufacturer+' '+r.grade,r.record_type==='series'?el('small',{class:'fc-series'},'Product series'):null),el('td',{},display(r.carrier)),el('td',{},sideText(r)),el('td',{},thick(r)),el('td',{},display(r.adhesive)),el('td',{},source(r)))
     }))
-    results.append(el('div',{class:'fc-scroll'},el('table',{class:'fc-table'},
-      el('thead',{},el('tr',{},...['Compare','Manufacturer / grade','Foam','Sides','Thickness','Adhesive','Source'].map(v=>el('th',{scope:'col'},v)))),body)))
+    results.append(el('div',{class:'fc-scroll'},el('table',{class:'fc-table'},el('thead',{},el('tr',{},...['Compare','Manufacturer / grade','Backing','Sides','Thickness','Adhesive','Source'].map(v=>el('th',{scope:'col'},v)))),body)))
   }
   compare()
 }
-function updateBrands(){
-  const previous=brand.value
-  const names=[...new Set(filterFoam(FOAM_ROWS,{category,sides:sides.value}).map(r=>r.manufacturer))].sort()
-  brand.replaceChildren(el('option',{value:''},'All manufacturers'),...names.map(n=>el('option',{value:n},n)))
-  brand.value=names.includes(previous)?previous:''
-}
-function clearFilters(){sides.value='';brand.value='';query.value='';updateBrands()}
-function mark(id){tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.foamCategory===id)))}
-function openCategory(id,updateUrl=true){
-  const legacyMode=id==='acrylic-foam'||id==='pet-film'
-  if(legacyMode){
-    category=''
-    panel.hidden=true
-    legacy.hidden=false
+function runSearch(){
+  const own=named().find(r=>r.manufacturer===brand.value&&r.grade===grade.value)
+  if(!own)return
+  clearResult()
+  if(own.legacyType){
     legacyResult.hidden=false
-    mark(id)
-    if(updateUrl&&type.value!==id){type.value=id;type.dispatchEvent(new Event('change'))}
-    else if(updateUrl&&new URLSearchParams(location.search).has('foam')) history.replaceState(null,'',id==='pet-film'?'?type=pet-film':location.pathname)
-    return
+    if(legacyType.value!==own.legacyType){legacyType.value=own.legacyType;legacyType.dispatchEvent(new Event('change'))}
+    legacyBrand.value=own.brandId;legacyNumber.value=own.grade
+    legacyForm.dispatchEvent(new Event('submit',{cancelable:true}))
+  }else{
+    reference=own;selected=[own];panel.hidden=false
+    $('fc-title').textContent=own.manufacturer+' '+own.grade+' – catalogue comparison'
+    history.replaceState(null,'','?'+new URLSearchParams({catalogue:family.value,side:String(side),backing:category,maker:brand.value,grade:own.grade}))
+    renderCatalogue()
   }
-  const info=FOAM_TYPES.find(t=>t.id===id)
-  if(!info)return
-  category=id
-  mark(id)
-  panel.hidden=false
-  legacy.hidden=true
-  legacyResult.hidden=true
-  $('fc-title').textContent=info.name
-  selected=[]
-  const sideOptions=new Set(FOAM_ROWS.filter(r=>foamType(r)===id).map(r=>r.sides))
-  sideField.hidden=sideOptions.size<2
-  clearFilters()
-  if(updateUrl) history.replaceState(null,'','?foam='+encodeURIComponent(id))
-  render()
 }
-tabs.forEach(b=>b.addEventListener('click',()=>openCategory(b.dataset.foamCategory)))
-type.addEventListener('change',()=>mark(type.value))
-for(const field of [brand,query]) field.addEventListener('input',render)
-sides.addEventListener('change',()=>{selected=[];updateBrands();render()})
-$('fc-reset').addEventListener('click',()=>{clearFilters();render()})
+search.addEventListener('click',runSearch)
+document.addEventListener('tf-reference-selected',e=>{
+  const r=legacy.find(x=>x.legacyType===e.detail.type&&x.brandId===e.detail.brand&&x.grade===e.detail.grade)
+  if(!r)return
+  if(family.value!==r.family||side!==r.sides||category!==r.category){family.value=r.family;setSide(r.sides);renderMaterials();setCategory(r.category)}
+  if(brand.value!==r.manufacturer){
+    brand.value=r.manufacturer
+    fill(grade,[...new Set(named().filter(x=>x.manufacturer===brand.value).map(x=>x.grade))].sort(cmp),'Select tape number')
+  }
+  grade.value=r.grade;search.disabled=false;legacyResult.hidden=false
+})
 const params=new URLSearchParams(location.search)
-const initial=params.get('foam')
-openCategory(FOAM_TYPES.some(t=>t.id===initial)?initial:type.value,false)
+if(params.has('catalogue')){
+  family.value=params.get('catalogue');setSide(Number(params.get('side')));renderMaterials();setCategory(params.get('backing'));setBrand(params.get('maker'));setGrade(params.get('grade'));if(!search.disabled)runSearch()
+}else if(params.has('foam')){
+  const id=params.get('foam');family.value='foam';setSide(rows.some(r=>r.family==='foam'&&r.category===id&&r.sides===2)?2:1);renderMaterials();setCategory(id)
+}else if(params.has('type')||params.has('brand')||params.has('tape')){
+  const isPet=params.get('type')==='pet-film'
+  family.value=isPet?'film':'foam';setSide(2);renderMaterials();setCategory(isPet?'PET':'acrylic-foam')
+  const own=legacy.find(r=>r.legacyType===(isPet?'pet-film':'acrylic-foam')&&r.brandId===params.get('brand')&&r.grade===params.get('tape'))
+  if(own){setBrand(own.manufacturer);setGrade(own.grade);runSearch()}
+  else{const b=legacy.find(r=>r.legacyType===(isPet?'pet-film':'acrylic-foam')&&r.brandId===params.get('brand'));if(b)setBrand(b.manufacturer)}
+}else{renderMaterials()}
