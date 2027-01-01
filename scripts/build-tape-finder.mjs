@@ -77,7 +77,7 @@ const css = `
   #tf-result section{scroll-margin-top:16px}
   .tf-all summary{cursor:pointer;font-weight:600}
   .tf-all p{font-size:15px}
-  #tf-form[hidden],#tf-result[hidden],#foam-catalogue[hidden]{display:none!important}
+  #tf-form[hidden],#tf-result[hidden],#foam-catalogue[hidden],#fc-side-field[hidden]{display:none!important}
   .fc-categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:9px;margin:12px 0 24px}
   .fc-categories button{padding:10px 12px;border:1px solid #cbd5e1;border-radius:12px;background:#fff;color:#0f172a;text-align:left;cursor:pointer;font:inherit;line-height:1.35}
   .fc-categories button[aria-pressed=true]{border:2px solid #0369a1;padding:9px 11px;background:#e0f2fe;color:#075985}
@@ -141,6 +141,7 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
       <h2 id="fc-title">Foam tape catalogue</h2>
       <p class="tf-warning"><strong>Research preview.</strong> Manufacturer catalogue records are still being checked. Thickness is shown as published and may be carrier-only rather than total tape thickness. Product availability and comparable performance are not established.</p>
       <div class="fc-filters">
+        <label class="tf-wide" id="fc-side-field" hidden>Adhesive sides<select id="fc-sides"><option value="">All tapes</option><option value="2">Double-sided</option><option value="1">Single-sided</option></select></label>
         <label>Brand<select id="fc-brand"><option value="">All manufacturers</option></select></label>
         <label>Tape number<input id="fc-query" type="search" placeholder="Enter a tape number" autocapitalize="characters" spellcheck="false"></label>
         <button type="button" class="tf-link" id="fc-reset">Clear filters</button>
