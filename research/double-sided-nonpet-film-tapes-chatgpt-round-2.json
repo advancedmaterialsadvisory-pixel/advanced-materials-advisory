@@ -1,0 +1,100 @@
+{
+  "date": "2027-01-01",
+  "status": "Independent follow-up to 114-grade reconciled draft; research only, no production changes; pending Claude review",
+  "base": "research/double-sided-nonpet-film-tapes-reconciled.json",
+  "newRows": [
+    {
+      "brand": "Avery Dennison",
+      "grade": "FT 306A",
+      "backing": "PP",
+      "sides": 2,
+      "thicknessUm": 87,
+      "carrierUm": 15,
+      "adhesive": "Rubber",
+      "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-306a-double-coated-tape.html",
+      "note": "Page title and body differ (FM/FT); FT designation confirmed in EPDM guide. Thickness rounded from 86.5 µm."
+    },
+    {
+      "brand": "Avery Dennison",
+      "grade": "FT B2391",
+      "backing": "PP",
+      "sides": 2,
+      "thicknessUm": 200,
+      "carrierUm": 100,
+      "adhesive": "Modified solvent acrylic",
+      "tempLong": 120,
+      "peelPublished": "1750 N/m stainless steel, 180 degrees, 72 h",
+      "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-B2391-datasheet.pdf",
+      "additionalSource": "https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/TDS/FT-B2391-TDS-ADPT.pdf",
+      "note": "Adhesive plus carrier thickness, excludes liner."
+    },
+    {
+      "brand": "Avery Dennison",
+      "grade": "FT 7420",
+      "backing": "PP",
+      "sides": 2,
+      "thicknessUm": 145,
+      "adhesive": "Rubber",
+      "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf",
+      "note": "Evaporator mounting; thickness corroborated by white goods catalogue."
+    },
+    {
+      "brand": "3M",
+      "grade": "476",
+      "backing": "PP",
+      "sides": 2,
+      "thicknessUm": 160,
+      "adhesive": "Synthetic rubber 760",
+      "peelPublished": "14.1 N/cm, ASTM D3330, 180 degrees, 23°C, 304 mm/min",
+      "tempShort": 65,
+      "tempLong": 49,
+      "sourceUrl": "https://multimedia.3m.com/mws/media/2366041O/3M-Double-Coated-Tape-476.pdf?pif=002398",
+      "note": "Verify substrate and current market availability before publication."
+    }
+  ],
+  "hold": [
+    {
+      "brand": "Avery Dennison",
+      "grade": "FT 7512L",
+      "reason": "Page calls it 120 µm tissue in description and 155 µm PP in construction. Wait for individual TDS.",
+      "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7512-l-double-coated-tape.html"
+    }
+  ],
+  "exclusions": [
+    {
+      "brand": "Avery Dennison",
+      "grade": "FT B2183",
+      "reason": "TDS specifies PET, not non-PET."
+    }
+  ],
+  "updates": [
+    {
+      "brand": "Avery Dennison",
+      "grade": "MED 6513SI",
+      "note": "TDS confirms solid 40 µm PU carrier. Total thickness not reported; do not infer thickness from adhesive coating weights.",
+      "sourceUrl": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-6513SI.pdf"
+    },
+    {
+      "brand": "Avery Dennison",
+      "grade": "FT Y3241",
+      "note": "EU page gives 145 µm, prior regional document 135 µm; retain regional differences until verified.",
+      "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-y3241-double-coated-tape.html"
+    }
+  ],
+  "optionalOutsideSelectedBrands": [
+    {
+      "brand": "ATP",
+      "grade": "GM-425",
+      "backing": "PVC",
+      "sourceUrl": "https://www.norleas.no/files/atp_graphics_brochure_english_2.pdf",
+      "note": "Manufacturer catalogue hosted by distributor; 250 µm. Not counted, pending brand scope and current status."
+    },
+    {
+      "brand": "PROTAPE",
+      "grade": "WPI-62100D",
+      "backing": "PI",
+      "sourceUrl": "https://www.protape1.com/eng/product/read?no=18",
+      "note": "Not counted; optional additional brand."
+    }
+  ]
+}
