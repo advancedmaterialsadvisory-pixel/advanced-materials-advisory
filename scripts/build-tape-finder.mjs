@@ -3,7 +3,7 @@ import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import path from 'node:path'
 import { SITE, EMAIL, esc, person, layout } from './layout.mjs'
-import { BRANDS, METHODS, SOURCES, TAPES, TYPES } from '../tape-finder/tapes.js'
+import { BRANDS, METHODS, SOURCES, TAPES } from '../tape-finder/tapes.js'
 import { PET_BRANDS, PET_TAPES } from '../tape-finder/pet-data.js'
 import { RULES } from '../tape-finder/matching.js'
 import { FOAM_TYPES, foamType, validateFoamRows } from '../tape-finder/foam-types.js'
@@ -33,6 +33,8 @@ const css = `
   .tf-form label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
   .tf-form select,.tf-form input{width:100%;font:inherit;padding:10px 12px;border:1px solid #94a3b8;border-radius:12px;background:#fff;color:#0f172a}
   .tf-wide{grid-column:1/-1;position:relative}
+  .tf-number-field{position:relative;min-width:0}
+  .tf-form select,.tf-form input{box-sizing:border-box}
   #tf-list{position:absolute;z-index:5;left:0;right:0;margin:4px 0 0;padding:6px;list-style:none;background:#fff;border:1px solid #cbd5e1;border-radius:12px;box-shadow:0 10px 30px rgba(15,23,42,.15);max-height:300px;overflow:auto}
   #tf-list li{margin:0;padding:8px 10px;border-radius:8px;cursor:pointer;color:#475569;font-size:15px}
   #tf-list li strong{color:#0f172a}
@@ -129,8 +131,8 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     </div>
     <form class="tf-form" id="tf-form" autocomplete="off">
       <div><label for="tf-brand">Brand</label><select id="tf-brand">${BRANDS.map(option).join('')}</select></div>
-      <div><label for="tf-type">Type of tape</label><select id="tf-type">${[...TYPES,{id:"pet-film",name:"PET double-sided film tapes"}].map(option).join('')}</select></div>
-      <div class="tf-wide"><label for="tf-number">Tape number</label><input id="tf-number" type="text" placeholder="For example 4941" autocapitalize="characters" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tf-list" /><ul id="tf-list" role="listbox" aria-label="Tape numbers" hidden></ul></div>
+      <input type="hidden" id="tf-type" value="acrylic-foam" />
+      <div class="tf-number-field"><label for="tf-number">Tape number</label><input id="tf-number" type="text" placeholder="For example 4941" autocapitalize="characters" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tf-list" /><ul id="tf-list" role="listbox" aria-label="Tape numbers" hidden></ul></div>
       <button type="submit">Find similar tapes</button>
     </form>
     <noscript><p>The tape finder needs JavaScript. You can also <a href="mailto:${EMAIL}">email Darek</a> your tape number.</p></noscript>
@@ -139,11 +141,8 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
       <h2 id="fc-title">Foam tape catalogue</h2>
       <p class="tf-warning"><strong>Research preview.</strong> Manufacturer catalogue records are still being checked. Thickness is shown as published and may be carrier-only rather than total tape thickness. Product availability and comparable performance are not established.</p>
       <div class="fc-filters">
-        <label>Manufacturer<select id="fc-brand"><option value="">All manufacturers</option></select></label>
-        <label>Adhesive sides<select id="fc-sides"><option value="">Single and double-sided</option><option value="1">Single-sided</option><option value="2">Double-sided</option></select></label>
-        <label class="tf-wide">Search grade, adhesive or application<input id="fc-query" type="search" placeholder="For example: 62510"></label>
-        <label>Minimum thickness (mm)<input type="number" id="fc-min" min="0" step="any" placeholder="Any"></label>
-        <label>Maximum thickness (mm)<input type="number" id="fc-max" min="0" step="any" placeholder="Any"></label>
+        <label>Brand<select id="fc-brand"><option value="">All manufacturers</option></select></label>
+        <label>Tape number<input id="fc-query" type="search" placeholder="Enter a tape number" autocapitalize="characters" spellcheck="false"></label>
         <button type="button" class="tf-link" id="fc-reset">Clear filters</button>
       </div>
       <div class="fc-summary"><p id="fc-count" aria-live="polite"></p><p class="tf-source" id="fc-selection-count" aria-live="polite">0 of 3 selected</p></div>
