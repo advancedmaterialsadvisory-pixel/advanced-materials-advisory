@@ -7,6 +7,8 @@ const legacy = $('tf-form')
 const legacyResult = $('tf-result')
 const type = $('tf-type')
 const brand = $('fc-brand')
+const sides = $('fc-sides')
+const sideField = $('fc-side-field')
 const query = $('fc-query')
 const results = $('fc-results')
 const count = $('fc-count')
@@ -55,7 +57,7 @@ function compare(){
 }
 function render(){
   const needle=query.value.trim().toLowerCase()
-  const rows=filterFoam(FOAM_ROWS,{category,brand:brand.value})
+  const rows=filterFoam(FOAM_ROWS,{category,brand:brand.value,sides:sides.value})
     .filter(r=>r.grade.toLowerCase().includes(needle))
     .sort((a,b)=>a.manufacturer.localeCompare(b.manufacturer)||a.grade.localeCompare(b.grade,undefined,{numeric:true}))
   count.textContent=rows.length+' entries · '+rows.filter(r=>r.record_type==='grade').length+' named grades · '+rows.filter(r=>r.record_type==='series').length+' product series'
@@ -82,7 +84,13 @@ function render(){
   }
   compare()
 }
-function clearFilters(){brand.value='';query.value=''}
+function updateBrands(){
+  const previous=brand.value
+  const names=[...new Set(filterFoam(FOAM_ROWS,{category,sides:sides.value}).map(r=>r.manufacturer))].sort()
+  brand.replaceChildren(el('option',{value:''},'All manufacturers'),...names.map(n=>el('option',{value:n},n)))
+  brand.value=names.includes(previous)?previous:''
+}
+function clearFilters(){sides.value='';brand.value='';query.value='';updateBrands()}
 function mark(id){tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.foamCategory===id)))}
 function openCategory(id,updateUrl=true){
   const legacyMode=id==='acrylic-foam'||id==='pet-film'
@@ -105,8 +113,8 @@ function openCategory(id,updateUrl=true){
   legacyResult.hidden=true
   $('fc-title').textContent=info.name
   selected=[]
-  const names=[...new Set(FOAM_ROWS.filter(r=>foamType(r)===id).map(r=>r.manufacturer))].sort()
-  brand.replaceChildren(el('option',{value:''},'All manufacturers'),...names.map(n=>el('option',{value:n},n)))
+  const sideOptions=new Set(FOAM_ROWS.filter(r=>foamType(r)===id).map(r=>r.sides))
+  sideField.hidden=sideOptions.size<2
   clearFilters()
   if(updateUrl) history.replaceState(null,'','?foam='+encodeURIComponent(id))
   render()
@@ -114,6 +122,7 @@ function openCategory(id,updateUrl=true){
 tabs.forEach(b=>b.addEventListener('click',()=>openCategory(b.dataset.foamCategory)))
 type.addEventListener('change',()=>mark(type.value))
 for(const field of [brand,query]) field.addEventListener('input',render)
+sides.addEventListener('change',()=>{selected=[];updateBrands();render()})
 $('fc-reset').addEventListener('click',()=>{clearFilters();render()})
 const params=new URLSearchParams(location.search)
 const initial=params.get('foam')
