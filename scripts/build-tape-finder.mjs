@@ -45,13 +45,13 @@ const css = `
   .tf-routes small{display:block;font-weight:400;font-size:12px}
   .tf-selector{display:grid;gap:18px;margin:20px 0;background:#fff;border:1px solid #dfe7ea;border-radius:20px;padding:20px}
   .tf-selector label,.tf-step{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
-  .tf-selector select{width:100%;font:inherit;min-height:44px;background:white;color:#0f172a;border:1px solid #94a3b8;border-radius:10px;padding:8px 12px}
-  .tf-selector select:disabled{background:#eef2f4;color:#64748b}
+  .tf-selector :is(select,input){box-sizing:border-box;width:100%;font:inherit;min-height:44px;background:white;color:#0f172a;border:1px solid #94a3b8;border-radius:10px;padding:8px 12px}
+  .tf-selector :is(select,input):disabled{background:#eef2f4;color:#64748b}
   .tf-selector .fc-categories{margin:0;gap:9px;grid-template-columns:repeat(4,minmax(0,1fr))}
   .tf-selector .fc-categories button{min-height:65px;font-size:15px;overflow-wrap:anywhere}
   .tf-selector-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .tf-selector .tf-button:disabled{background:#dce5e9;color:#637481;cursor:default}
-  .tf-selector :is(button,select):focus-visible{outline:3px solid #7dd3fc;outline-offset:2px}
+  .tf-selector :is(button,select,input):focus-visible{outline:3px solid #7dd3fc;outline-offset:2px}
   #tf-material-section[hidden],#tf-new-notice[hidden]{display:none}
   @media(max-width:600px){.tf-selector .fc-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.tf-selector-fields{grid-template-columns:1fr}.tf-selector{padding:15px}}
 
@@ -154,9 +154,9 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <section class="tf-selector" aria-label="Product type search">
       <div><label for="tf-family">1. Product type</label><select id="tf-family"><option value="">Select product type</option><option value="foam">Foam tapes</option><option value="film">Film tapes</option></select></div>
       <div><div class="tf-step">2. Tape construction</div><div class="tf-sides" role="group" aria-label="Tape construction"><button type="button" data-side="1" aria-pressed="false">Single-sided</button><button type="button" data-side="2" aria-pressed="false">Double-sided</button></div></div>
-      <div id="tf-material-section" hidden><div class="tf-step">3. Choose backing material</div><div class="fc-categories" id="tf-materials" role="group" aria-label="Backing material"></div><p class="tf-source" id="tf-new-notice" hidden>No catalogue entries for this combination yet.</p></div>
-      <div class="tf-selector-fields"><div><label for="tf-select-brand">4. Brand</label><select id="tf-select-brand" disabled><option value="">Select brand</option></select></div><div><label for="tf-select-grade">5. Tape number</label><select id="tf-select-grade" disabled><option value="">Select tape number</option></select></div></div>
-      <button type="button" class="tf-button" id="tf-search" disabled>Find similar tapes</button>
+      <div id="tf-material-section" hidden><div class="tf-step">3. Choose backing material (optional)</div><div class="fc-categories" id="tf-materials" role="group" aria-label="Backing material"></div><p class="tf-source" id="tf-new-notice" hidden>No catalogue entries for this combination yet.</p></div>
+      <div class="tf-selector-fields"><div><label for="tf-select-brand">4. Brand</label><select id="tf-select-brand" disabled><option value="">Select brand</option></select></div><div><label for="tf-select-grade">5. Tape number</label><input type="text" id="tf-select-grade" list="tf-grade-suggestions" placeholder="Type tape number" autocomplete="off" autocapitalize="characters" spellcheck="false" disabled /><datalist id="tf-grade-suggestions"></datalist></div></div>
+      <p class="tf-source" id="tf-selector-status" role="status">Choose product type and construction to select a brand.</p><button type="button" class="tf-button" id="tf-search" disabled>Find similar tapes</button>
     </section>
     <form class="tf-form" id="tf-form" autocomplete="off" hidden>
       <div><label for="tf-brand">Brand</label><select id="tf-brand">${BRANDS.map(option).join('')}</select></div>
