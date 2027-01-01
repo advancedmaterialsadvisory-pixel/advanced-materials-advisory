@@ -12,11 +12,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const outDir = path.join(root, 'dist', 'tape-finder')
 const url = `${SITE}/tape-finder/`
 const foamRows = validateFoamRows(JSON.parse(await readFile(path.join(root, 'research', 'foam-tapes-checkpoint-01.json'), 'utf8')).rows)
-const categories = [
-  { id: 'acrylic-foam', name: 'Acrylic foam (VHB type)', count: TAPES.length, unit: 'tapes' },
-  ...FOAM_TYPES.map(t => ({...t,count:foamRows.filter(r=>foamType(r)===t.id).length,unit:'draft entries'})),
-  { id: 'pet-film', name: 'PET double-sided film', count: PET_TAPES.length, unit: 'grades' },
-]
+const filmResearch = JSON.parse(await readFile(path.join(root, 'research', 'single-sided-film-tapes-checkpoint-02.json'), 'utf8'))
+const filmRows = filmResearch.rows.map(r => ({ ...r, source: filmResearch.sources[r.sourceId] }))
+if (filmRows.some(r => r.sides!==1 || !r.brand || !r.grade || !r.source?.startsWith('https://'))) throw new Error('Invalid film catalogue record')
 
 // Stop the build when a row is broken.
 const ids = new Set()
@@ -29,6 +27,23 @@ for (const t of TAPES) {
 }
 
 const css = `
+  .tf-routes,.tf-sides{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .tf-routes button,.tf-sides button{font:inherit;font-weight:700;background:white;border:1px solid #cbd5e1;border-radius:12px;padding:12px;color:#122a3a;cursor:pointer}
+  .tf-routes button[aria-pressed=true],.tf-sides button[aria-pressed=true]{background:#0369a1;border-color:#0369a1;color:#fff}
+  .tf-routes button:disabled{background:#e8eef1;color:#64748b;cursor:default}
+  .tf-routes small{display:block;font-weight:400;font-size:12px}
+  .tf-selector{display:grid;gap:18px;margin:20px 0;background:#fff;border:1px solid #dfe7ea;border-radius:20px;padding:20px}
+  .tf-selector label,.tf-step{display:block;font-weight:700;font-size:15px;margin-bottom:6px}
+  .tf-selector select{width:100%;font:inherit;min-height:44px;background:white;color:#0f172a;border:1px solid #94a3b8;border-radius:10px;padding:8px 12px}
+  .tf-selector select:disabled{background:#eef2f4;color:#64748b}
+  .tf-selector .fc-categories{margin:0;gap:9px;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .tf-selector .fc-categories button{min-height:65px;font-size:15px;overflow-wrap:anywhere}
+  .tf-selector-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .tf-selector .tf-button:disabled{background:#dce5e9;color:#637481;cursor:default}
+  .tf-selector :is(button,select):focus-visible{outline:3px solid #7dd3fc;outline-offset:2px}
+  #tf-material-section[hidden],#tf-new-notice[hidden]{display:none}
+  @media(max-width:600px){.tf-selector .fc-categories{grid-template-columns:repeat(2,minmax(0,1fr))}.tf-selector-fields{grid-template-columns:1fr}.tf-selector{padding:15px}}
+
   .tf-form{background:#fff;border:1px solid #e2e8f0;border-radius:20px;padding:20px;display:grid;gap:14px;grid-template-columns:1fr 1fr}
   .tf-form label{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
   .tf-form select,.tf-form input{width:100%;font:inherit;padding:10px 12px;border:1px solid #94a3b8;border-radius:12px;background:#fff;color:#0f172a}
@@ -105,7 +120,7 @@ for (const t of PET_TAPES) {
   petIds.add(id)
 }
 const description =
-  `Compare ${TAPES.length} acrylic foam tapes and ${PET_TAPES.length} PET double-sided tape grades, including 3M, tesa and Nitto, with source documents.`
+  `Compare industrial single- and double-sided foam and film tapes by backing, brand and tape number, with manufacturer sources.`
 const faq = [
   ['Is a tape from the results a direct replacement?', 'No. The results are the closest tapes by published data sheet values. Surface, joint design, temperature, ageing and approvals decide whether a change works, so test on your own parts first.'],
   ['What do the labels mean?', '“Close by data sheet” means that peel, shear and temperature limits are stated for both tapes, that both makers state the same test conditions, and that no value is much lower. “Possible match” means that the tapes are similar, but a value is missing, was tested differently or differs more. “Limited data” means that a peel value is missing. No label confirms that a tape works in your application.'],
@@ -123,13 +138,16 @@ const ld = {
 const option = (o) => `<option value="${o.id}">${esc(o.name)}</option>`
 const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <h1>Find similar industrial tapes</h1>
-    <p class="meta">Enter the tape you use today. You get up to ${RULES.maxTotal} of the closest tapes from the other brands, what to check before you change, and other numbers of the same maker with the same or nearly the same values.</p>
-    <p class="meta">Choose the foam type or PET film first. Acrylic foam: ${TAPES.length} tapes from ${BRANDS.length} brands. PET double-sided: ${PET_TAPES.length} catalogue grades from ${PET_BRANDS.length} manufacturer groups. PET comparisons are preliminary.</p>
-    <h2>Choose a tape type</h2>
-    <div class="fc-categories" role="group" aria-label="Tape carrier types">
-      ${categories.map(c=>`<button type="button" data-foam-category="${esc(c.id)}" aria-pressed="${c.id==='acrylic-foam'}"><strong>${esc(c.name)}</strong><small>${c.count} ${c.unit}</small></button>`).join('')}
-    </div>
-    <form class="tf-form" id="tf-form" autocomplete="off">
+    <p class="meta">Choose your tape type, construction, brand and tape number. Compare published technical values and check manufacturer sources before changing products.</p>
+    <div class="tf-routes"><button type="button" aria-pressed="true">A · Product type</button><button type="button" disabled>B · Application<small>Coming later</small></button></div>
+    <section class="tf-selector" aria-label="Product type search">
+      <div><label for="tf-family">1. Product type</label><select id="tf-family"><option value="">Select product type</option><option value="foam">Foam tapes</option><option value="film">Film tapes</option></select></div>
+      <div><div class="tf-step">2. Tape construction</div><div class="tf-sides" role="group" aria-label="Tape construction"><button type="button" data-side="1" aria-pressed="false">Single-sided</button><button type="button" data-side="2" aria-pressed="false">Double-sided</button></div></div>
+      <div id="tf-material-section" hidden><div class="tf-step">3. Choose backing material</div><div class="fc-categories" id="tf-materials" role="group" aria-label="Backing material"></div><p class="tf-source" id="tf-new-notice" hidden>No catalogue entries for this combination yet.</p></div>
+      <div class="tf-selector-fields"><div><label for="tf-select-brand">4. Brand</label><select id="tf-select-brand" disabled><option value="">Select brand</option></select></div><div><label for="tf-select-grade">5. Tape number</label><select id="tf-select-grade" disabled><option value="">Select tape number</option></select></div></div>
+      <button type="button" class="tf-button" id="tf-search" disabled>Find similar tapes</button>
+    </section>
+    <form class="tf-form" id="tf-form" autocomplete="off" hidden>
       <div><label for="tf-brand">Brand</label><select id="tf-brand">${BRANDS.map(option).join('')}</select></div>
       <input type="hidden" id="tf-type" value="acrylic-foam" />
       <div class="tf-number-field"><label for="tf-number">Tape number</label><input id="tf-number" type="text" placeholder="For example 4941" autocapitalize="characters" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tf-list" /><ul id="tf-list" role="listbox" aria-label="Tape numbers" hidden></ul></div>
@@ -138,14 +156,8 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <noscript><p>The tape finder needs JavaScript. You can also <a href="mailto:${EMAIL}">email Darek</a> your tape number.</p></noscript>
     <div id="tf-result" data-email="${EMAIL}" aria-live="polite"></div>
     <section id="foam-catalogue" hidden aria-labelledby="fc-title">
-      <h2 id="fc-title">Foam tape catalogue</h2>
-      <p class="tf-warning"><strong>Research preview.</strong> Manufacturer catalogue records are still being checked. Thickness is shown as published and may be carrier-only rather than total tape thickness. Product availability and comparable performance are not established.</p>
-      <div class="fc-filters">
-        <label class="tf-wide" id="fc-side-field" hidden>Adhesive sides<select id="fc-sides"><option value="">All tapes</option><option value="2">Double-sided</option><option value="1">Single-sided</option></select></label>
-        <label>Brand<select id="fc-brand"><option value="">All manufacturers</option></select></label>
-        <label>Tape number<input id="fc-query" type="search" placeholder="Enter a tape number" autocapitalize="characters" spellcheck="false"></label>
-        <button type="button" class="tf-link" id="fc-reset">Clear filters</button>
-      </div>
+      <h2 id="fc-title">Tape catalogue</h2>
+      <p class="tf-warning"><strong>Preliminary catalogue comparison.</strong> Manufacturer records are still being checked. Thickness is shown as published and may be carrier-only rather than total tape thickness. Candidates are listed by backing and construction, not ranked as replacements. Verify the individual data sheets and test conditions.</p>
       <div class="fc-summary"><p id="fc-count" aria-live="polite"></p><p class="tf-source" id="fc-selection-count" aria-live="polite">0 of 3 selected</p></div>
       <div id="fc-comparison" aria-live="polite"></div>
       <p class="tf-source">Select up to three products for a side-by-side comparison. Unknown values stay blank or are marked not stated. Thickness variants and series are not counted as separate grades.</p>
@@ -166,8 +178,10 @@ ${PET_BRANDS.map(b=>`      <h3>${esc(b.name)}</h3>
     <script type="module" src="/tape-finder/foam-catalogue-page.js"></script>`
 
 await mkdir(outDir, { recursive: true })
-await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: Acrylic Foam and PET Double-Sided Tapes', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
+await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: Industrial Foam and Film Tapes', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
 for (const file of ['tapes.js', 'matching.js', 'page.js', 'pet-data.js', 'pet-matching.js', 'foam-types.js', 'foam-catalogue-page.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
 console.log(`build-tape-finder: wrote the page with ${TAPES.length} foam tapes and ${PET_TAPES.length} PET grades`)
 
 await writeFile(path.join(outDir, 'foam-catalogue-data.js'), 'export const FOAM_ROWS = '+JSON.stringify(foamRows)+'\n')
+
+await writeFile(path.join(outDir, 'film-catalogue-data.js'), 'export const FILM_ROWS = '+JSON.stringify(filmRows)+'\n')
