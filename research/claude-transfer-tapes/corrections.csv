@@ -86,6 +86,7 @@ brand,grade,field,checkpoint,suggested,kind,reason,source
 3M,91022,adhesive,,silicone,filled,,"https://multimedia.3m.com/mws/media/1868856O/3m-thin-bonding-selection-guide-en.pdf (product table, printed page 66)"
 3M,91022,temperaturePublished,,short 260 °C / long not stated,filled,,"https://multimedia.3m.com/mws/media/1868856O/3m-thin-bonding-selection-guide-en.pdf (product table, printed page 66)"
 3M,928,construction,Carrierless,double-coated tape on tissue carrier: remove from transfer tapes,changed,"Data sheet: ""Adhesive Carrier: Tissue"". Different adhesive on each side.",https://multimedia.3m.com/mws/media/2365971O/3m-scotch-atg-tape-928.pdf
+3M,96042,construction,Carrierless,double-coated tape on PET carrier (25 µm): remove from transfer tapes,changed,"Silicone adhesive, 130 µm in total.",https://multimedia.3m.com/mws/media/2366223O/3M-Double-Coated-Tape-96042.pdf
 3M,9485PC,construction,Carrierless,"fibre-reinforced adhesive, no carrier",changed,"Keep as transfer tape, but show the fibres.",https://www.3m.com/3M/en_US/p/d/b40065908/
 3M,9482PC,construction,Carrierless,"fibre-reinforced adhesive, no carrier",changed,"Keep as transfer tape, but show the fibres.",https://multimedia.3m.com/mws/media/2359294O/3m-iatd-cmsd-product-catalogue-double-sided-tapes-en.pdf
 3M,927,construction,Carrierless,"fibred adhesive, no carrier",changed,"Keep as transfer tape, but show the fibres.",https://multimedia.3m.com/mws/media/2522785O/3m-adhesive-transfer-tape-927.pdf
