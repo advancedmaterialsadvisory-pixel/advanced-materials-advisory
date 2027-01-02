@@ -10,7 +10,8 @@ const family=$('tf-family'), brand=$('tf-select-brand'), grade=$('tf-select-grad
 const sideButtons=[...document.querySelectorAll('[data-side]')], materialSection=$('tf-material-section'), materials=$('tf-materials')
 const legacyForm=$('tf-form'), legacyResult=$('tf-result'), legacyType=$('tf-type'), legacyBrand=$('tf-brand'), legacyNumber=$('tf-number')
 const panel=$('foam-catalogue'), results=$('fc-results'), selection=$('fc-comparison'), count=$('fc-count')
-const types={nonwoven:[{id:'Tissue',name:'Cellulose / tissue'},{id:'PET',name:'PET / polyester fleece'},{id:'PE',name:'PE nonwoven'},{id:'PU',name:'PU nonwoven'},{id:'Rayon',name:'Rayon / viscose'},{id:'Conductive',name:'Conductive nonwoven'},{id:'Other',name:'Other / unspecified'}],foam:[{id:'acrylic-foam',name:'Acrylic foam (VHB type)'},...FOAM_TYPES],film:['PET','PP','PE','PVC','PI','PO','PTFE','PU','UHMW-PE','PPS','PA','FEP','ETFE','TPE'].map(id=>({id,name:id+' film'}))}
+const types={nonwoven:[{id:'Tissue',name:'Tissue / nonwoven (fibre not stated)'},{id:'PET',name:'PET / polyester fleece'},{id:'PE',name:'PE nonwoven'},{id:'PU',name:'PU nonwoven'},{id:'Rayon',name:'Rayon / viscose'},{id:'Conductive',name:'Conductive nonwoven'}],foam:[{id:'acrylic-foam',name:'Acrylic foam (VHB type)'},...FOAM_TYPES],film:['PET','PP','PE','PVC','PI','PO','PTFE','PU','UHMW-PE','PPS','PA','FEP','ETFE','TPE'].map(id=>({id,name:id+' film'}))}
+const canonicalMaker=name=>({'Coroplast Tape':'Coroplast','Crown Advanced Material':'Crown','DIC / DAITAC':'DIC','LINTEC':'Lintec','LINTEC Adwill':'Lintec','Scapa (Mativ)':'Scapa','Teraoka Seisakusho':'Teraoka','3M / Solventum':'Solventum'}[name]??name)
 const legacy = [
   ...TAPES.filter(r=>!r.notFoam).map(r=>({family:'foam',category:'acrylic-foam',sides:2,manufacturer:BRANDS.find(b=>b.id===r.brand).name,grade:r.number,aliases:r.aliases??[],brandId:r.brand,record_type:'grade',legacyType:'acrylic-foam'})),
   ...PET_TAPES.map(r=>({family:'film',category:'PET',sides:2,manufacturer:PET_BRANDS.find(b=>b.id===r.brand).name,grade:r.number,brandId:r.brand,record_type:'grade',legacyType:'pet-film'}))
@@ -19,11 +20,13 @@ const rows=[...legacy,
   ...FOAM_ROWS.map(r=>({...r,family:'foam',category:foamType(r)})),
   ...NONWOVEN_ROWS.map(r=>({...r,family:'nonwoven',category:r.backingCategory,carrier:r.backing,manufacturer:r.brand,record_type:'grade',source:r.sourceUrl,thickness_mm:r.thicknessUm==null?[]:[r.thicknessUm/1000]})),
   ...FILM_ROWS.map(r=>({...r,family:'film',category:r.backing,carrier:r.backingDetail||r.backing,manufacturer:r.brand,record_type:r.kind,thickness_mm:r.thicknessUm==null?[]:[r.thicknessUm/1000]}))
-]
+].map(r=>({...r,manufacturer:canonicalMaker(r.manufacturer)}))
+legacy.forEach(r=>{r.manufacturer=canonicalMaker(r.manufacturer)})
 let side=null, category='', materialFamily='', selected=[], reference=null
 let filterOrder=[]
 const cmp=(a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'})
 const key=r=>r.manufacturer+':'+r.grade
+const publicNote=v=>typeof v==='string'?v.replace(/(?:On hold in checkpoint\s+\d+;\s*|verify TDS(?: and regional variants)?\.?|(?:full|technical) review pending\.?|resolve\.?)/gi,'').trim():v
 const display=v=>v==null||v===''?'Not stated':String(v)
 const thick=r=>r.thickness_mm?.length?r.thickness_mm.join(', ')+' mm':r.thickness_range_mm?r.thickness_range_mm.join('–')+' mm (range)':'Not stated'
 const sideText=r=>r.sides===1?'Single-sided':'Double-sided'
@@ -119,15 +122,16 @@ function compare(){
     ['Other temperature data',r=>r.temperaturePublished??(r.service_temp_min_c!=null&&r.service_temp_max_c!=null?r.service_temp_min_c+' to '+r.service_temp_max_c+' °C':'Not stated')],
     ['Compression to seal',r=>val(r.compression_to_seal_pct,'%')],
     ['Peel as published',r=>r.peelPublished??(r.peel?[r.peel.value,r.peel.unit,r.peel.angle==null?'':r.peel.angle+'°',r.peel.substrate??'',r.peel.speed_mm_min==null?'':r.peel.speed_mm_min+' mm/min',r.peel.temperature_c==null?'':r.peel.temperature_c+' °C'].filter(x=>x!=='').join(' '):'Not stated')],
-    ['Shear as published',r=>display(r.shearPublished)],['Product group',r=>display(r.group)],['Application',r=>display(r.application)],['Notes',r=>display(r.dataNote)],['Source',source]
+    ['Shear as published',r=>display(r.shearPublished)],['Product group',r=>display(r.group)],['Application',r=>display(r.application)],['Notes',r=>display(publicNote(r.dataNote))],['Source',source]
   ]
   selection.append(el('div',{class:'tf-card'},
     el('div',{class:'tf-head'},el('h3',{},'Selected products'),el('button',{type:'button',class:'tf-link',onclick:()=>{selected=reference?[reference]:[];renderCatalogue()}},'Clear alternatives')),
     el('p',{class:'tf-source'},'Published values may have different test conditions. This table does not establish equivalence.'),
     el('div',{class:'fc-scroll'},el('table',{},el('thead',{},el('tr',{},el('th',{scope:'col'},'Property'),...selected.map(r=>el('th',{scope:'col'},r.manufacturer+' '+r.grade)))),el('tbody',{},...properties.map(([label,get])=>el('tr',{},el('th',{scope:'row'},label),...selected.map(r=>el('td',{},get(r))))))))))
 }
+const distance=r=>reference?.thickness_mm?.length&&r.thickness_mm?.length?Math.min(...reference.thickness_mm.flatMap(a=>r.thickness_mm.map(b=>Math.abs(a-b)))):Infinity
 function renderCatalogue(){
-  const candidates=pool().filter(r=>!reference||(key(r)!==key(reference)&&(reference.family!=='nonwoven'||r.group===reference.group))).sort((a,b)=>cmp(a.manufacturer,b.manufacturer)||cmp(a.grade,b.grade))
+  const candidates=pool().filter(r=>!reference||(key(r)!==key(reference)&&(reference.family!=='nonwoven'||r.group===reference.group))).sort((a,b)=>(distance(a)-distance(b))||cmp(a.manufacturer,b.manufacturer)||cmp(a.grade,b.grade))
   count.textContent=candidates.length+' other catalogue entries · '+candidates.filter(r=>r.record_type==='grade').length+' named grades · '+candidates.filter(r=>r.record_type==='series').length+' product series'
   results.replaceChildren()
   if(!candidates.length)results.append(el('p',{class:'tf-none'},'No other catalogue entries for this backing and construction.'))
@@ -148,9 +152,13 @@ function renderCatalogue(){
   compare()
 }
 function matchingGrades(list,typed){
+  const entered=exactKey(typed)
+  const prefixed=list.filter(r=>entered.startsWith(exactKey(r.manufacturer)+' ') && gradeNames(r).some(n=>looseKey(n)===looseKey(entered.slice(r.manufacturer.length).trim())))
+  if(prefixed.length)return prefixed
   let found=list.filter(r=>exactKey(r.grade)===exactKey(typed))
   if(!found.length)found=list.filter(r=>gradeNames(r).some(n=>exactKey(n)===exactKey(typed)))
   if(!found.length)found=list.filter(r=>gradeNames(r).some(n=>looseKey(n)===looseKey(typed)))
+  if(!found.length&&/^\d[\w-]*$/.test(typed))found=list.filter(r=>gradeNames(r).some(n=>looseKey(n.replace(/^ORABOND\s+/i,''))===looseKey(typed)))
   return found
 }
 function offerMatches(matches,typed,outside){
@@ -196,7 +204,7 @@ document.addEventListener('tf-reference-selected',e=>{
 const params=new URLSearchParams(location.search)
 if(params.has('catalogue')){
   family.value=params.get('catalogue')??'';side=[1,2].includes(Number(params.get('side')))?Number(params.get('side')):null
-  category=params.get('backing')??'';materialFamily=family.value;brand.value=params.get('maker')==='3M / Solventum'?'Solventum':params.get('maker')??'';grade.value=params.get('grade')??''
+  category=params.get('backing')??'';if(family.value==='nonwoven'&&category==='Other')category='Tissue';materialFamily=family.value;brand.value=canonicalMaker(params.get('maker')??'');grade.value=params.get('grade')??''
   showState();if(!search.disabled)runSearch()
 }else if(params.has('foam')){
   const id=params.get('foam');family.value='foam';side=rows.some(r=>r.family==='foam'&&r.category===id&&r.sides===2)?2:1;category=id;materialFamily='foam';showState()
