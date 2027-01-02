@@ -39,5 +39,19 @@ Compared with ChatGPT checkpoint 01 (164 records). Nothing is published; the web
 - GORE Battery Insulation: about 0.05 W/mK at 500 °C, but the maker calls it a development product. Hold.
 - 3M Thermal Barrier 5000: has an open time and a tack-free time, so it is dispensed. Out of scope.
 - Dexerials EX10000K3: discontinued. Exclude.
-- Aspen PyroThin and LG Nexula: the product pages give no values.
-- Not researched: Wakefield, Momentive, Wacker, Rogers, Promat, Morgan, JIOS, Krempel, Aerolam, DEI, and the silicone pads of 3M.
+- LG Nexula: the product page gives no values.
+- Not researched: Wakefield, Momentive, Wacker, Aerolam, DEI.
+
+## First-release selection (2 January 2027)
+
+Files: `first-release.json`, `first-release.csv`, `first-release-held.csv`. Proposal only, not published. Counts and review notes are in issue #19.
+
+A row is included only if it has a source sheet or page from the manufacturer, a numeric conductivity, a thickness and no open conflict. Tapes also need a stated adhesive construction. Everything else is in the held file with its reason.
+
+- `family` joins order numbers that differ only in thickness. Count products by brand and `family`, not by row.
+- `tier` says whether the source states the conductivity test method. Rows without a method may be shown with that label, but not ranked by conductivity.
+- `conductivityGroup`: rank or compare only inside one group. For insulating products, also compare only at the same temperature (given in `conductivityMethod` or `note`).
+- `attachmentGroup` keeps natural tack apart from PSA. `not stated` means exactly that.
+- `conductivityText` holds the published range. In that case the number is the highest (least favourable) value.
+- `thicknessFromOnly`: the maker prints only the minimum thickness.
+- For heat spreaders `thermalConductivityWmK` is through the thickness and `inPlaneConductivityWmK` is along the sheet.

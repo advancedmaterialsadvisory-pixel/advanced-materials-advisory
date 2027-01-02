@@ -1,0 +1,97 @@
+brand,grade,thermalFunction,reason,origin
+3M,8709,conductive,The selection guide does not say whether the tape is single- or double-sided.,checkpoint-01
+3M,8940,conductive,The selection guide does not say whether the tape is single- or double-sided.,checkpoint-01
+3M,8943,conductive,The selection guide does not say whether the tape is single- or double-sided.,checkpoint-01
+3M,8904,conductive,No conductivity found.,checkpoint-01
+3M,5570,conductive,No data found.,checkpoint-01
+Laird,Tgard K52-1,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard K52-2,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard K52-3,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard 500,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard 5000,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard 208B,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard 210B,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard 220,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard 230,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tgard TNC-4,conductive,No conductivity value published in the source read.,checkpoint-01
+Laird,Tflex 700,conductive,No thickness published in the source read.,checkpoint-01
+Laird,Tflex 300TG,conductive,No thickness published in the source read.,checkpoint-01
+Laird,Tflex HD300TG,conductive,No thickness published in the source read.,checkpoint-01
+Laird,Tflex SF800,conductive,Same values as Tflex 800: probably one product under two names.,checkpoint-01
+Laird,Ttape 1000A,conductive,Values only from a distributor page.,checkpoint-01
+Fujipoly,GR80B-0H,conductive,Hardened-face version and its thickness not confirmed when I re-read the page.,checkpoint-01
+Fujipoly,GR100A-0H,conductive,Hardened-face version and its thickness not confirmed when I re-read the page.,checkpoint-01
+Fujipoly,YR-a,conductive,"The thickness printed (2.2) repeats the conductivity, so it looks wrong.",checkpoint-01
+Parker Chomerics,THERM-A-GAP PAD 80,conductive,The same page gives 8.3 and 8.0 W/mK.,checkpoint-01
+Saint-Gobain,Norseal TRP627,insulating,No conductivity value published in the source read.,checkpoint-01
+Saint-Gobain,Norseal TRP720,insulating,No conductivity value published in the source read.,checkpoint-01
+Saint-Gobain,Norseal TRP5200,insulating,"Number not on the US page, which lists TRP1200 and TRP5300.",checkpoint-01
+Saint-Gobain,Norseal TRP5300,insulating,No conductivity value published in the source read.,checkpoint-01
+Aspen Aerogels,PyroThin,insulating,Replaced by the two grades ATB1000 and ATB2000.,checkpoint-01
+Armacell,AF/ArmaFlex tape,insulating,No thickness published in the source read.,checkpoint-01
+Armacell,AP/ArmaFlex insulation tape,insulating,No thickness published in the source read.,checkpoint-01
+Armacell,HT/ArmaFlex tape,insulating,No conductivity value published in the source read.,checkpoint-01
+Armacell,Tubolit Tape,insulating,No thickness published in the source read.,checkpoint-01
+K-FLEX,INSULTAPE,insulating,No conductivity value published in the source read.,checkpoint-01
+K-FLEX,ECO TAPE,insulating,No conductivity value published in the source read.,checkpoint-01
+K-FLEX,H ANTICONDENSATION TAPE,insulating,No conductivity value published in the source read.,checkpoint-01
+Thermo-Tec,Adhesive-backed aluminized heat barrier,insulating,No conductivity value published in the source read.,checkpoint-01
+3M,SE series,insulating,No conductivity value published in the source read.,checkpoint-01
+tesa,58328,conductive,Brochure only says >1.5 W/mK. No thickness.,claude-additions
+Kerafol,Keratherm 86/30,conductive,"Check which number means glass and which means adhesive. Catalogue value Rth in K/W is for a 4 cm² sample, not an area-normalised impedance. Do not compare it with °C·in²/W.",claude-additions
+Kerafol,Softtherm 86/320,conductive,"Measured at 0.5 mm although the range starts at 1.0 mm. Catalogue value Rth in K/W is for a 4 cm² sample, not an area-normalised impedance. Do not compare it with °C·in²/W.",claude-additions
+Kerafol,Softtherm 86/225,conductive,"Rth conflict: 0.6 in the table, 0.9 on the detail page. Catalogue value Rth in K/W is for a 4 cm² sample, not an area-normalised impedance. Do not compare it with °C·in²/W.",claude-additions
+T-Global,TG-AD75,conductive,No thickness published in the source read.,claude-additions
+T-Global,TG-A3200L,conductive,No thickness published in the source read.,claude-additions
+T-Global,TG-A5000L,conductive,No thickness published in the source read.,claude-additions
+T-Global,TG-A20KF,conductive,No thickness published in the source read.,claude-additions
+T-Global,TG-A38KF,conductive,No thickness published in the source read.,claude-additions
+T-Global,TG-T1000,conductive,Sides not stated. TG-T1000 has the same values as Li98 0.15 mm and is probably its newer number.,claude-additions
+T-Global,TG-T1000T,conductive,Sides not stated. TG-T1000 has the same values as Li98 0.15 mm and is probably its newer number.,claude-additions
+Boyd,BCTIM-210-1001,conductive,Thickness range is not usable in the catalogue; difference to the neighbouring number is not clear.,claude-additions
+Boyd,BCTIM-210-1002,conductive,Thickness range is not usable in the catalogue; difference to the neighbouring number is not clear.,claude-additions
+Boyd,BCTIM-210-1003,conductive,Thickness range is not usable in the catalogue; difference to the neighbouring number is not clear.,claude-additions
+Boyd,BCTIM-210-1004,conductive,Thickness range is not usable in the catalogue; difference to the neighbouring number is not clear.,claude-additions
+Boyd,BCTIM-210-1005,conductive,Thickness range is not usable in the catalogue; difference to the neighbouring number is not clear.,claude-additions
+Boyd,BCTIM-210-1006,conductive,Thickness range is not usable in the catalogue; difference to the neighbouring number is not clear.,claude-additions
+Boyd,BCTIM-210-1007,conductive,Thickness range is not usable in the catalogue; difference to the neighbouring number is not clear.,claude-additions
+Boyd,BCTIM-210-1008,conductive,Thickness range is not usable in the catalogue; difference to the neighbouring number is not clear.,claude-additions
+Boyd,BCTIM-220-1063,conductive,"Conflict: 1.2 W/mK in the summary, 4.5 in the property table.",claude-additions
+Boyd,BCTIM-219-1048,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1049,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1050,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1051,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1059,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1060,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1061,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1062,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1063,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1064,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1070,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Boyd,BCTIM-219-1056,conductive,The catalogue does not say per number whether the tape is single- or double-sided.,claude-additions
+Denka,FSL-F3,conductive,Thickness range not readable in the source text.,claude-additions
+3M,9876-10,heat spreading,"In-plane >250 W/mK, through-plane 0.8 W/mK. Heat spreader: compare separately.",claude-additions
+Henkel Bergquist,BOND PLY TBP 800,conductive,"Brochure gives 0.8 W/mK and 0.127 / 0.203 mm, but I have not confirmed both sides are adhesive.",claude-additions
+Dexerials,ZX11N,conductive,From the 2021 press release; the product page was not readable.,claude-additions
+Dexerials,EX50000,conductive,Named as the conventional product in 2021; check availability.,claude-additions
+Saint-Gobain,Norseal PF20,insulating,Missing from the newer guide; probably replaced by PF27.,claude-additions
+Saint-Gobain,Norseal PF100,insulating,Thickness conflict: 1.0 to 3.5 mm and 1.5 to 3.0 mm in two brochures.,claude-additions
+Alkegen,FyreWrap LiB IN70,insulating,No thickness published in the source read.,claude-additions
+Alkegen,FyreWrap LiB FX70,insulating,The brochure gives 0.0337 W/mK at 25 °C and 0.8 to 10.0 mm for IN70 and FX70 together.,claude-additions
+Alkegen,AlkeGel Prism,insulating,No conductivity value published in the source read.,claude-additions
+3M,Thermal Runaway Barrier 600 / 700,insulating,Two series; exact part numbers open.,claude-additions
+Aspen Aerogels,Spaceloft,insulating,Neither test method nor test temperature stated.,claude-round-2
+3M,Battery Enhancement Material 1807S,insulating,"<0.035 W/mK (ASTM C518) in most places, but one slide of the same document prints 0.35.",claude-round-2
+Von Roll,SHIELD T18,insulating,"Flyer and brochure differ (thickness, conductivity or both), or the table could not be read safely; method not stated.",claude-round-2
+Von Roll,SHIELD T29,insulating,"Flyer and brochure differ (thickness, conductivity or both), or the table could not be read safely; method not stated.",claude-round-2
+Von Roll,SHIELD T29 G2,insulating,"Flyer and brochure differ (thickness, conductivity or both), or the table could not be read safely; method not stated.",claude-round-2
+Von Roll,SHIELD T27,insulating,"Flyer and brochure differ (thickness, conductivity or both), or the table could not be read safely; method not stated.",claude-round-2
+Von Roll,SHIELD T35-M,insulating,"Flyer and brochure differ (thickness, conductivity or both), or the table could not be read safely; method not stated.",claude-round-2
+Von Roll,SHIELD T41-M,insulating,"Flyer and brochure differ (thickness, conductivity or both), or the table could not be read safely; method not stated.",claude-round-2
+SynFlex,FiberCork / FiberCork+ / Calin 412,insulating,"Method not stated; converter data, maker to confirm.",claude-round-2
+K-FLEX,ST and Solar HT anticondensation tapes,insulating,"3 mm, but no conductivity published.",claude-round-2
+Rogers,ProCell 800 / 801 EV Firewall,insulating,"Fire barrier tapes, 1.36 W/mK: not thermal insulation. Belongs in a separate fire barrier group.",claude-round-2
+JIOS,Thermal Blade,insulating,"2 to over 5 mm, but no conductivity for this product.",claude-round-2
+Krempel,KremGuard,insulating,"Prepreg and laminate system, no conductivity on the page.",claude-round-2
+LG Chem,Nexula,insulating,No values on the product page.,claude-round-2
+GORE,Battery Insulation,insulating,Maker calls it a development product.,claude-round-2
