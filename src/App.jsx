@@ -228,17 +228,17 @@ export default function App() {
           <div>
             <p className="ama-eyebrow">Free comparison tool</p>
             <h2>Find an alternative to your tape.</h2>
-            <p className="ama-finder-count"><strong>{Number(import.meta.env.VITE_TAPE_COUNT).toLocaleString("en-US")} tapes</strong> in our database.</p>
-            <p>Search by tape type, manufacturer or product number. Compare published technical values, check the differences and open the manufacturer sources. Start with a product you already use.</p>
+            <p className="ama-finder-count"><strong>{Number(import.meta.env.VITE_TAPE_COUNT).toLocaleString("en-US")} tapes, pads &amp; sheets</strong> in our database.</p>
+            <p>Search by product type, manufacturer or product number. Compare published technical values, check the differences and open the manufacturer sources. Start with a product you already use.</p>
             <div className="ama-actions">
               <Button href="/tape-finder/" variant="bright">Open Tape Finder</Button>
             </div>
           </div>
           <div className="ama-finder-snapshot">
             <div className="ama-snapshot-top"><span>Product comparison</span><span className="ama-status-dot">Free access</span></div>
-            <div className="ama-snapshot-stats"><div><strong>18</strong><span>Manufacturer groups</span></div><div><strong>15</strong><span>Maximum matches per search</span></div></div>
+            <div className="ama-snapshot-stats"><div><strong>{Number(import.meta.env.VITE_TRADITIONAL_TAPE_COUNT).toLocaleString("en-US")}</strong><span>Foam, film &amp; nonwoven tapes</span></div><div><strong>{Number(import.meta.env.VITE_THERMAL_COUNT).toLocaleString("en-US")}</strong><span>Thermal tapes, pads &amp; sheets</span></div></div>
             <div className="ama-snapshot-rows">
-              <p><span>01</span> Enter brand &amp; tape number</p>
+              <p><span>01</span> Enter brand &amp; product number</p>
               <p><span>02</span> Compare candidate products</p>
               <p><span>03</span> Review source documents</p>
             </div>
