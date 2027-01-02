@@ -26,6 +26,13 @@ for (const r of doubleFilmRows) {
   filmKeys.add(key)
 }
 const filmRows = [...singleFilmRows, ...doubleFilmRows]
+const nonwovenRows = JSON.parse(await readFile(path.join(root, 'research', 'nonwoven-tapes-preview.json'), 'utf8')).rows
+const nwKeys = new Set()
+for (const r of nonwovenRows) {
+ const key = r.brand.toLowerCase()+':'+r.grade.toUpperCase().replace(/[\s-]/g,'')
+ if(nwKeys.has(key)||![1,2].includes(r.sides)||!r.sourceUrl?.startsWith('https://')||!r.backingCategory) throw new Error('Invalid nonwoven grade: '+key)
+ nwKeys.add(key)
+}
 
 // Stop the build when a row is broken.
 const ids = new Set()
@@ -131,7 +138,7 @@ for (const t of PET_TAPES) {
   petIds.add(id)
 }
 const description =
-  `Compare industrial single- and double-sided foam and film tapes by backing, brand and tape number, with manufacturer sources.`
+  `Compare industrial single- and double-sided foam, film and nonwoven tapes by backing, brand and tape number, with manufacturer sources.`
 const faq = [
   ['Is a tape from the results a direct replacement?', 'No. The results are the closest tapes by published data sheet values. Surface, joint design, temperature, ageing and approvals decide whether a change works, so test on your own parts first.'],
   ['What do the labels mean?', '“Close by data sheet” means that peel, shear and temperature limits are stated for both tapes, that both makers state the same test conditions, and that no value is much lower. “Possible match” means that the tapes are similar, but a value is missing, was tested differently or differs more. “Limited data” means that a peel value is missing. No label confirms that a tape works in your application.'],
@@ -152,7 +159,7 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <p class="meta">Choose your tape type, construction, brand and tape number. Compare published technical values and check manufacturer sources before changing products.</p>
     <div class="tf-routes"><button type="button" aria-pressed="true">A · Product type</button><button type="button" disabled>B · Application<small>Coming later</small></button></div>
     <section class="tf-selector" aria-label="Product type search">
-      <div><label for="tf-family">1. Product type</label><select id="tf-family"><option value="">Select product type</option><option value="foam">Foam tapes</option><option value="film">Film tapes</option></select></div>
+      <div><label for="tf-family">1. Product type</label><select id="tf-family"><option value="">Select product type</option><option value="foam">Foam tapes</option><option value="film">Film tapes</option><option value="nonwoven">Nonwoven tapes</option></select></div>
       <div><div class="tf-step">2. Tape construction</div><div class="tf-sides" role="group" aria-label="Tape construction"><button type="button" data-side="1" aria-pressed="false">Single-sided</button><button type="button" data-side="2" aria-pressed="false">Double-sided</button></div></div>
       <div id="tf-material-section" hidden><div class="tf-step">3. Choose backing material (optional)</div><div class="fc-categories" id="tf-materials" role="group" aria-label="Backing material"></div><p class="tf-source" id="tf-new-notice" hidden>No catalogue entries for this combination yet.</p></div>
       <div class="tf-selector-fields"><div><label for="tf-select-brand">4. Brand</label><select id="tf-select-brand" disabled><option value="">Select brand</option></select></div><div><label for="tf-select-grade">5. Tape number</label><input type="text" id="tf-select-grade" list="tf-grade-suggestions" placeholder="Type tape number" autocomplete="off" autocapitalize="characters" spellcheck="false" disabled /><datalist id="tf-grade-suggestions"></datalist></div></div>
@@ -173,7 +180,7 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
       <div id="fc-comparison" aria-live="polite"></div>
       <p class="tf-source">Select up to three products for a side-by-side comparison. Unknown values stay blank or are marked not stated. Thickness variants and series are not counted as separate grades.</p>
       <div id="fc-results"></div>
-      <div class="tf-ask"><p><strong>Need help selecting a tape?</strong> Send Darek your application, materials and required performance.</p><a class="tf-button" href="mailto:${EMAIL}?subject=Foam%20tape%20selection">Email Darek</a></div>
+      <div class="tf-ask"><p><strong>Need help selecting a tape?</strong> Send Darek your application, materials and required performance.</p><a class="tf-button" href="mailto:${EMAIL}?subject=Tape%20selection">Email Darek</a></div>
     </section>
     <h2>Good to know</h2>
 ${faq.map(([q, a]) => `    <h3>${esc(q)}</h3>\n    <p>${esc(a)}</p>`).join('\n')}
@@ -189,10 +196,12 @@ ${PET_BRANDS.map(b=>`      <h3>${esc(b.name)}</h3>
     <script type="module" src="/tape-finder/foam-catalogue-page.js"></script>`
 
 await mkdir(outDir, { recursive: true })
-await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: Industrial Foam and Film Tapes', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
+await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: Industrial Foam, Film and Nonwoven Tapes', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
 for (const file of ['tapes.js', 'matching.js', 'page.js', 'pet-data.js', 'pet-matching.js', 'foam-types.js', 'foam-catalogue-page.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
 console.log(`build-tape-finder: wrote the page with ${TAPES.length} foam tapes and ${PET_TAPES.length} PET grades and ${doubleFilmRows.length} additional double-sided non-PET film grades`)
 
 await writeFile(path.join(outDir, 'foam-catalogue-data.js'), 'export const FOAM_ROWS = '+JSON.stringify(foamRows)+'\n')
 
 await writeFile(path.join(outDir, 'film-catalogue-data.js'), 'export const FILM_ROWS = '+JSON.stringify(filmRows)+'\n')
+
+await writeFile(path.join(outDir, 'nonwoven-catalogue-data.js'), 'export const NONWOVEN_ROWS = '+JSON.stringify(nonwovenRows)+'\n')
