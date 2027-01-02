@@ -8,6 +8,7 @@ import { PET_BRANDS, PET_TAPES } from '../tape-finder/pet-data.js'
 import { RULES } from '../tape-finder/matching.js'
 import { FOAM_TYPES, foamType, validateFoamRows } from '../tape-finder/foam-types.js'
 import { thermalRows } from '../tape-finder/thermal-types.js'
+import { transferRows } from '../tape-finder/transfer-types.js'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const outDir = path.join(root, 'dist', 'tape-finder')
@@ -28,6 +29,7 @@ for (const r of doubleFilmRows) {
 }
 const filmRows = [...singleFilmRows, ...doubleFilmRows]
 const thermalCatalogue = thermalRows(JSON.parse(await readFile(path.join(root, 'research', 'thermal-tapes-pads-public.json'), 'utf8')).rows)
+const transferCatalogue = transferRows(JSON.parse(await readFile(path.join(root, 'research', 'transfer-tapes-preview.json'), 'utf8')).rows)
 const nonwovenRows = JSON.parse(await readFile(path.join(root, 'research', 'nonwoven-tapes-preview.json'), 'utf8')).rows
 const nwKeys = new Set()
 for (const r of nonwovenRows) {
@@ -146,12 +148,13 @@ for (const t of PET_TAPES) {
   petIds.add(id)
 }
 const description =
-  `Compare industrial foam, film and nonwoven tapes, thermally conductive and insulating tapes, pads and heat-spreading sheets by type, manufacturer and product number.`
+  `Compare industrial foam, film, nonwoven and transfer tapes, thermally conductive and insulating tapes, pads and heat-spreading sheets by type, manufacturer and product number.`
 const faq = [
   ['Is a tape from the results a direct replacement?', 'No. Acrylic foam and PET comparisons rank candidates by published technical values; other catalogue families list candidates by construction and backing. Thermal products are listed by function and form; conductivity and impedance are reported with their test conditions when available. Surface, joint design, temperature, ageing and approvals decide whether a change works, so test on your own parts first.'],
   ['What do the labels mean?', '“Close by data sheet” means that peel, shear and temperature limits are stated for both tapes, that both makers state the same test conditions, and that no value is much lower. “Possible match” means that the tapes are similar, but a value is missing, was tested differently or differs more. “Limited data” means that a peel value is missing. No label confirms that a tape works in your application.'],
   ['Why is a result only called a possible match?', 'Suppliers measure peel and shear in different ways. For example, Nitto states peel after 30 minutes, Scapa after 24 hours, and 3M and tesa after 72 hours. If the test conditions differ or are not stated, the numbers are only a rough guide. A result is also only possible when a temperature limit or strength value is missing, or when values differ more.'],
   ['Why do some tapes of one maker have the same values?', 'Makers sometimes sell a tape under several numbers, for example with a paper or a film liner, in another colour or in another product range. We show these numbers together, because price and availability can differ. Only the liner versions are confirmed by the maker. For the others we compare published values, which does not prove that the tapes are identical.'],
+  ['How are transfer tapes compared?', 'Transfer tapes have no permanent backing. Adhesive family and published thickness are used for comparison; missing chemistry is kept separate. Liner-only variants are searchable where identified, and reinforced scrim tapes are not included.'],
   ['How are thermal tapes and pads compared?', 'Thermal conductivity, impedance, thickness, attachment and dielectric performance are shown as published. Thermal conductivity depends on test method and direction; insulation values also depend on temperature. No conductivity ranking is applied. Natural tack does not mean pressure-sensitive adhesive. Heat spreaders are kept separate from thermal interfaces and insulation.'],
   ['Where do the values come from?', 'From public supplier data sheets, brochures and, where the maker publishes no values, from dealers or converters. This is the case for AFTC, Hannam Hi-Tech, Sekisui and a few Korean 3M types. Each result names its source and the date it was read. The current data sheet of the supplier always applies.'],
 ]
@@ -169,10 +172,10 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <div class="tf-routes"><button type="button" aria-pressed="true">A · Product type</button><button type="button" disabled>B · Application<small>Coming later</small></button></div>
     <section class="tf-selector" aria-label="Product type search">
       <div class="tf-grade-total"><p id="tf-grade-count" role="status" aria-live="polite"></p><p class="tf-grade-guide">Choose any filter or type a product number.</p></div>
-      <div><label for="tf-family">Product type</label><select id="tf-family"><option value="">All product types</option><option value="foam">Foam tapes</option><option value="film">Film tapes</option><option value="nonwoven">Nonwoven tapes</option><option value="thermal-conductive">Thermally conductive tapes &amp; pads</option><option value="thermal-insulating">Thermally insulating tapes &amp; pads</option><option value="thermal-spreading">Heat-spreading sheets</option></select></div>
+      <div><label for="tf-family">Product type</label><select id="tf-family"><option value="">All product types</option><option value="foam">Foam tapes</option><option value="film">Film tapes</option><option value="nonwoven">Nonwoven tapes</option><option value="transfer">Transfer tapes</option><option value="thermal-conductive">Thermally conductive tapes &amp; pads</option><option value="thermal-insulating">Thermally insulating tapes &amp; pads</option><option value="thermal-spreading">Heat-spreading sheets</option></select></div>
       <div class="tf-selector-fields"><div><label for="tf-select-brand">Brand</label><select id="tf-select-brand"><option value="">All brands</option></select></div><div><label for="tf-select-grade">Tape / product number</label><input type="text" id="tf-select-grade" list="tf-grade-suggestions" placeholder="Type product number" autocomplete="off" autocapitalize="characters" spellcheck="false" /><datalist id="tf-grade-suggestions"></datalist></div></div>
       <div><div class="tf-step">Construction / attachment</div><div class="tf-sides" role="group" aria-label="Construction / attachment"><button type="button" data-side="1" aria-pressed="false">Single-sided</button><button type="button" data-side="2" aria-pressed="false">Double-sided</button><button type="button" data-side="3" aria-pressed="false">Naturally tacky</button><button type="button" data-side="4" aria-pressed="false">Non-adhesive / non-tacky</button><button type="button" data-side="5" aria-pressed="false">Optional PSA</button><button type="button" data-side="6" aria-pressed="false">Attachment not stated</button></div></div>
-      <div id="tf-material-section"><div class="tf-step">Backing / material type (optional)</div><div class="fc-categories" id="tf-materials" role="group" aria-label="Backing / material type"></div><p class="tf-source" id="tf-new-notice" hidden>No catalogue entries for this combination yet.</p></div>
+      <div id="tf-material-section"><div class="tf-step" id="tf-material-label">Backing / material type (optional)</div><div class="fc-categories" id="tf-materials" role="group" aria-label="Backing / material type"></div><p class="tf-source" id="tf-new-notice" hidden>No catalogue entries for this combination yet.</p></div>
       <p class="tf-source" id="tf-selector-status" role="status"></p><div id="tf-grade-matches" class="tf-near" aria-label="Matching tape numbers"></div><div class="tf-search-actions"><button type="button" class="tf-button" id="tf-search" disabled>Find similar products</button><button type="button" class="tf-link" id="tf-clear-filters">Clear all filters</button></div>
     </section>
     <form class="tf-form" id="tf-form" autocomplete="off" hidden>
@@ -185,7 +188,7 @@ const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <div id="tf-result" data-email="${EMAIL}" aria-live="polite"></div>
     <section id="foam-catalogue" hidden aria-labelledby="fc-title">
       <h2 id="fc-title">Tape catalogue</h2>
-      <p class="tf-warning"><strong>Preliminary catalogue comparison.</strong> Manufacturer records are still being checked. Thickness is shown as published and may be carrier-only rather than total tape thickness. Candidates are listed by backing, construction or thermal function, not ranked as replacements. Verify the individual data sheets and test conditions.</p>
+      <p class="tf-warning"><strong>Preliminary catalogue comparison.</strong> Manufacturer records are still being checked. Thickness is shown as published and may be carrier-only rather than total tape thickness. Candidates are listed by backing, construction, adhesive type or thermal function, not ranked as replacements. Verify the individual data sheets and test conditions.</p>
       <div class="fc-summary"><p id="fc-count" aria-live="polite"></p><p class="tf-source" id="fc-selection-count" aria-live="polite">0 of 3 selected</p></div>
       <div id="fc-comparison" aria-live="polite"></div>
       <p class="tf-source">Select up to three products for a side-by-side comparison. Unknown values stay blank or are marked not stated. Thickness variants and unnamed series are not counted separately. Thermal materials are grouped by product family; exact variant figures are shown when searched.</p>
@@ -207,7 +210,7 @@ ${PET_BRANDS.map(b=>`      <h3>${esc(b.name)}</h3>
 
 await mkdir(outDir, { recursive: true })
 await writeFile(path.join(outDir, 'index.html'), layout({ title: 'Tape Finder: Industrial Tapes and Thermal Materials', description, url, ld, content, type: 'website', head: `\n  <style>${css}</style>` }))
-for (const file of ['tapes.js', 'matching.js', 'page.js', 'pet-data.js', 'pet-matching.js', 'foam-types.js', 'thermal-types.js', 'foam-catalogue-page.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
+for (const file of ['tapes.js', 'matching.js', 'page.js', 'pet-data.js', 'pet-matching.js', 'foam-types.js', 'thermal-types.js', 'transfer-types.js', 'foam-catalogue-page.js']) await copyFile(path.join(root, 'tape-finder', file), path.join(outDir, file))
 console.log(`build-tape-finder: wrote the page with ${TAPES.length} foam tapes and ${PET_TAPES.length} PET grades and ${doubleFilmRows.length} additional double-sided non-PET film grades`)
 
 await writeFile(path.join(outDir, 'foam-catalogue-data.js'), 'export const FOAM_ROWS = '+JSON.stringify(foamRows)+'\n')
@@ -217,3 +220,5 @@ await writeFile(path.join(outDir, 'film-catalogue-data.js'), 'export const FILM_
 await writeFile(path.join(outDir, 'nonwoven-catalogue-data.js'), 'export const NONWOVEN_ROWS = '+JSON.stringify(nonwovenRows)+'\n')
 
 await writeFile(path.join(outDir,'thermal-catalogue-data.js'),'export const THERMAL_ROWS = '+JSON.stringify(thermalCatalogue)+'\n')
+
+await writeFile(path.join(outDir,'transfer-catalogue-data.js'),'export const TRANSFER_ROWS = '+JSON.stringify(transferCatalogue)+'\n')

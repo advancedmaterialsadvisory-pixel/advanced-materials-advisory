@@ -236,7 +236,7 @@ export default function App() {
           </div>
           <div className="ama-finder-snapshot">
             <div className="ama-snapshot-top"><span>Product comparison</span><span className="ama-status-dot">Free access</span></div>
-            <div className="ama-snapshot-stats"><div><strong>{Number(import.meta.env.VITE_TRADITIONAL_TAPE_COUNT).toLocaleString("en-US")}</strong><span>Foam, film &amp; nonwoven tapes</span></div><div><strong>{Number(import.meta.env.VITE_THERMAL_COUNT).toLocaleString("en-US")}</strong><span>Thermal tapes, pads &amp; sheets</span></div></div>
+            <div className="ama-snapshot-stats"><div><strong>{Number(import.meta.env.VITE_TRADITIONAL_TAPE_COUNT).toLocaleString("en-US")}</strong><span>Foam, film, nonwoven &amp; transfer tapes</span></div><div><strong>{Number(import.meta.env.VITE_THERMAL_COUNT).toLocaleString("en-US")}</strong><span>Thermal tapes, pads &amp; sheets</span></div></div>
             <div className="ama-snapshot-rows">
               <p><span>01</span> Enter brand &amp; product number</p>
               <p><span>02</span> Compare candidate products</p>
