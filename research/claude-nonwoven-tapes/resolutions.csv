@@ -1,0 +1,41 @@
+brand,grade,decision,finding,sourceUrl
+tesa,60252,exclude,"tesa product page: backing ""conductive woven"". Not a nonwoven tape.",https://www.tesa.com/en/industry/tesa-60252.html
+tesa,60253,exclude,"tesa product page: backing ""conductive woven"". Not a nonwoven tape.",https://www.tesa.com/en/industry/tesa-60253.html
+tesa,60254,exclude,"tesa product page: backing ""conductive woven"". Not a nonwoven tape.",https://www.tesa.com/en/industry/tesa-60254.html
+tesa,60255,exclude,"tesa product page: backing ""conductive woven"". Not a nonwoven tape.",https://www.tesa.com/en-gb/industry/tesa-60255.html
+tesa,60256,exclude,"tesa product page: backing ""conductive woven"". Not a nonwoven tape.",https://www.tesa.com/en-us/industry/tesa-60256.html
+tesa,60257,exclude,"tesa product page: backing ""conductive woven"". Not a nonwoven tape.",https://www.tesa.com/en-gb/industry/tesa-60257.html
+tesa,60381,exclude,"tesa product page: backing ""conductive woven"". Not a nonwoven tape.",https://www.tesa.com/en/industry/tesa-60381.html
+tesa,60384,exclude,"tesa product page: backing ""conductive woven"". Not a nonwoven tape.",https://www.tesa.com/en/industry/tesa-60384.html
+tesa,60261,release,Product page: conductive non-woven. Own peel values replace the series value.,https://www.tesa.com/en/industry/tesa-60261.html
+tesa,60380,release,Product page: conductive non-woven. Own peel values replace the series value.,https://www.tesa.com/en/industry/tesa-60380.html
+3M,56215,release,Own data sheet found. The 9.3 / 8.7 difference is 180° against 90°.,https://multimedia.3m.com/mws/media/2522840O/3m-double-coated-tissue-tape-56215.pdf?fn=3M-Double-Coated-Tissue-Tape-56215.pdf
+3M,99786,hold,No current data sheet for plain 99786. 3M has separate sheets for 99786NP (180° on steel 5.9 N/cm) and 99786+ (9.2 N/cm). Do not combine their values.,https://multimedia.3m.com/mws/media/2366049O/3M-Double-Coated-Tape-99786NP.pdf?pif=000299
+Solventum,2476P,release,"Own information sheet: PET spunlace, silicone adhesive on one side.",https://assets.solventum.com/is/content/mmmspinco/msd-medtech-medical-silicone-tape-2476p-tis-en_gblpdf
+Scapa,3510A,hold,"Product page: single coated, rubber, 0.55 mm, non-woven. Fibre conflict: ""polyester"" in the title, ""Nylon"" in the table. Can go in as ""nonwoven, fibre unspecified"".",https://scapaindustrial.com/products/product-details/details/3510A
+Avery Dennison,FT 0411,exclude,"Product page: single coated, 100 µm PP film. My reading of the selector was wrong.",https://tapes.averydennison.com/na/en/home/product-selector/ft-0411-single-coated.html
+Avery Dennison,FT 0418,hold,"Only source is the same selector row as FT 0411, which proved wrong.",https://tapes.averydennison.com/content/dam/averydennison/pt/doc/pt-electronics-product-line-selector.pdf
+Avery Dennison,FT 7515,release,"Own data sheet says tissue, 153 µm. Only the relation to FT 7515L stays open.",https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7515-datasheet.pdf
+Avery Dennison,FT 7700N,hold,Brochure only; 120 and 150 µm versions; relation to FT 7700 unknown.,https://label.averydennison.com/content/dam/averydennison/lpm-responsive/asia-pacific/en-sa/documents/products/select-solutions/select-solutions-portfolio/po/sthasia/po-select-solutions-tapes-core-sthasia-2019-1.pdf
+Coroplast,8971 ST,release,"Coroplast brochure: rPET non-woven laminate, 0.7 mm, 3.6 N/cm on steel, class 105 (CTM 312).",https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf
+Coroplast,8750 S,hold,Same printed values as 8750 in the brochure. Possible variant; not proven.,https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf
+Coroplast,8550 LT,hold,"0.25 / 0.55 mm is printed as a sleeve thickness, so there is no single tape thickness. Classify with sleeves.",https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf
+certoplast,5996,hold,PET fleece and UV acrylic confirmed; page gives neither thickness nor number of coated sides.,https://certoplast.com/en/products/fleece-tapes/certoplast-5996/
+certoplast,5997,hold,Same gap as 5996.,https://certoplast.com/en/products/fleece-tapes/certoplast-5997/
+HellermannTyton,HelaTape Protect 300,hold,"Page contradicts itself: synthetic rubber in the text, acrylate in the table. Can go in with adhesive empty.",https://www.hellermanntyton.com/products/electrical-tapes/htape-protect300/712-10001
+Nitto,M-5205,hold,Heat-activated. Keep out of pressure-sensitive comparisons.,https://www.nitto.com/kr/ko/products/double/
+Saint-Gobain,7110,hold,"Three thicknesses (60, 92, 152 µm) in one catalogue row; no data sheet found.",https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/H-old-General-Catalog-EU-BRO-1737301.pdf
+tesa,61638,hold,"PCR PET fleece and 260 µm are printed for this number, but only in a sustainability table; no product page found. Can go in with this note.","https://www.tesa.com/en-us/files/download/11113231,0,23-tesa-wire-harnessing-solutions-web-layout-v2-2.pdf"
+Coroplast,875 X,release,"Single-sided, PET fleece, 250 µm, acrylic, 125 °C. Subtitle, carrier bullet and comparison table all say fleece; one bullet says film and looks like text from the film tape 1335 XE. No peel or test method published.",https://www.coroplast-tape.com/en/adhesive-tape-for-cable-fixation/coroplast-875-x/
+Solventum,9917,hold field,"Product page: overall thickness 0.3 mm, liner not mentioned. The selection guide gives 330 µm. Grade can go in; keep thickness empty or show both.",https://www.solventum.com/en-us/home/v/v000176405/
+Cactus,H248B,release,"IPG data sheet: tissue, 130 µm without liner, 2.2 kg/25 mm on steel (PSTC-101, dwell not stated), -30 to +100 °C.",https://de.itape.com/wp-content/uploads/2023/01/DBL_H248B_TDS.pdf
+Cactus,Y247B,release,"Cactus 2016 brochure: tissue, solvent acrylic, 6.3 mil (160 µm).",https://de.itape.com/wp-content/uploads/2022/12/CACTUS-BR-2016.pdf
+Cactus,P248E,add values,"IPG data sheet: black tissue, 110 µm without liner, 1.5 kg/25 mm on steel (PSTC-3, dwell not stated), shear >24 h at 1 kg (PSTC-7), -20 to +80 °C.",https://www.itape.com/wp-content/uploads/2023/01/DBL_P248E_TDS.pdf
+Cactus,F241,hold carrier,"Listed on the page ""Premium Double Sided Tissue Tapes"", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as ""tissue / nonwoven, not stated"". ",https://en.vhimark.com.tw/products_detail/132.htm
+Cactus,F248,hold carrier,"Listed on the page ""Premium Double Sided Tissue Tapes"", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as ""tissue / nonwoven, not stated"". ",https://en.vhimark.com.tw/products_detail/132.htm
+Cactus,F247P,hold carrier,"Listed on the page ""Premium Double Sided Tissue Tapes"", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as ""tissue / nonwoven, not stated"". ",https://en.vhimark.com.tw/products_detail/132.htm
+Cactus,P247B,hold carrier,"Listed on the page ""Premium Double Sided Tissue Tapes"", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as ""tissue / nonwoven, not stated"". ",https://en.vhimark.com.tw/products_detail/132.htm
+Cactus,S247B,hold carrier,"Listed on the page ""Premium Double Sided Tissue Tapes"", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as ""tissue / nonwoven, not stated"". ",https://en.vhimark.com.tw/products_detail/132.htm
+Cactus,P246,hold carrier,"Listed on the page ""Premium Double Sided Tissue Tapes"", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as ""tissue / nonwoven, not stated"". The brochure has P246M (160 µm, tissue); not proven to be the same.",https://en.vhimark.com.tw/products_detail/132.htm
+tesa,60371 and 60372,new,"Product pages: conductive non-woven, 30 and 50 µm, short-term 200 °C.",https://www.tesa.com/en-gb/industry/tesa-60371.html
+tesa,60374,hold,"Conflict: product page says woven, the converter assortment (Feb 2023) says non-woven.",https://www.tesa.com/en/industry/tesa-60374.html

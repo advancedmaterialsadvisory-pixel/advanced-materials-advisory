@@ -21,7 +21,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -43,7 +44,8 @@
    "dataNote": "EW-514DB is the black version. Nitto regional web pages show 0.14 mm; both catalogues give 0.28 mm.",
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -63,7 +65,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -83,7 +86,8 @@
    "dataNote": "Removable. The Japanese catalogue says acrylic only.",
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -103,7 +107,8 @@
    "dataNote": "Black, removable.",
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -123,7 +128,8 @@
    "dataNote": "VR-5300 and VR-5300H are not added: carrier per grade is not clear.",
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -143,7 +149,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -164,7 +171,8 @@
    "missing": [
     "adhesive",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -185,7 +193,8 @@
    "missing": [
     "adhesive",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -206,7 +215,8 @@
    "missing": [
     "adhesive",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -227,7 +237,8 @@
    "missing": [
     "adhesive",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -248,7 +259,8 @@
    "missing": [
     "adhesive",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -269,7 +281,8 @@
    "missing": [
     "adhesive",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -290,7 +303,8 @@
    "missing": [
     "adhesive",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -311,7 +325,8 @@
    "missing": [
     "adhesive",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -333,7 +348,8 @@
     "adhesive",
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -355,7 +371,8 @@
     "adhesive",
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Nitto",
@@ -376,7 +393,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Teraoka",
@@ -396,7 +414,8 @@
    "dataNote": "On hold in checkpoint 03; the August 2025 catalogue lists the full row.",
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Teraoka",
@@ -418,7 +437,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -436,7 +456,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": "The other Japanese guide gives 7.5, measured at 90°.",
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -454,7 +475,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": "Japan. Low VOC.",
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -472,7 +494,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": "Japan.",
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -490,7 +513,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": "Listed as LVC99015 in Japan. Peel from https://multimedia.3m.com/mws/media/2062217O/thin-bonding-tapes-catalog.pdf",
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -510,7 +534,8 @@
    "dataNote": null,
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -528,7 +553,8 @@
    "aliases": [],
    "confidence": "check",
    "dataNote": "Check relation to 99786NP+. Japan lists −40 to +120 °C. Peel from https://multimedia.3m.com/mws/media/2062217O/thin-bonding-tapes-catalog.pdf",
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -548,27 +574,27 @@
    "dataNote": null,
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
    "grade": "56215",
-   "backing": "nonwoven",
+   "backing": "tissue",
    "sides": 2,
    "thicknessUm": 150,
    "adhesive": "solvent-free acrylic",
-   "peelPublished": "9.3 N/cm steel, 9.9 N/cm polycarbonate, 180°",
-   "shearPublished": null,
-   "temperaturePublished": null,
+   "peelPublished": "180°, ASTM D3330, 72 h, 23 °C: steel 9.3 N/cm, PC 9.9, PP 7.2, ABS 5.5 (20 min: steel 6.1)",
+   "shearPublished": "ASTM D3654, 25 x 25 mm: 23 °C/1000 g and 70 °C/500 g >10,000 min",
+   "temperaturePublished": "Long: 70 °C; Short: 121 °C",
    "application": null,
    "group": "industrial",
-   "sourceUrl": "https://multimedia.3m.com/mws/media/2391072O/3m-double-coated-tissue-tapes-56212-and-56215-brochure.pdf",
+   "sourceUrl": "https://multimedia.3m.com/mws/media/2522840O/3m-double-coated-tissue-tape-56215.pdf?fn=3M-Double-Coated-Tissue-Tape-56215.pdf",
    "aliases": [],
-   "confidence": "check",
-   "dataNote": "Table columns are not fully labelled. The Japanese guide gives 8.7.",
-   "missing": [
-    "temperaturePublished"
-   ]
+   "confidence": "published",
+   "dataNote": "The 8.7 N/cm in the Japanese guide is the 90° value on steel after 72 h.",
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -589,7 +615,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "3M",
@@ -609,7 +636,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -627,7 +655,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -645,7 +674,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": "On hold in checkpoint 03; only found in the double-sided folder.",
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -666,7 +696,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -684,7 +715,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -702,7 +734,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -723,7 +756,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -741,7 +775,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -759,7 +794,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -777,7 +813,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -795,7 +832,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -813,7 +851,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -831,7 +870,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": "Page prints \"PET / non-woven\"; sides are not stated but only one adhesive layer is given.",
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -851,7 +891,8 @@
    "dataNote": null,
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -869,7 +910,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -889,7 +931,8 @@
    "dataNote": "Carrier comes from a comparison table, not from the product row.",
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -909,7 +952,8 @@
    "dataNote": null,
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "tesa",
@@ -918,138 +962,17 @@
    "sides": 2,
    "thicknessUm": 25,
    "adhesive": "conductive acrylic",
-   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
+   "peelPublished": "4 N/cm initial / 5.6 N/cm after 14 days, steel (angle not stated)",
    "shearPublished": null,
-   "temperaturePublished": null,
+   "temperaturePublished": "Short: 200 °C",
    "application": null,
    "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60261.html",
    "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "tesa",
-   "grade": "60252",
-   "backing": "conductive nonwoven",
-   "sides": 2,
-   "thicknessUm": 55,
-   "adhesive": "conductive acrylic",
-   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "tesa",
-   "grade": "60253",
-   "backing": "conductive nonwoven",
-   "sides": 2,
-   "thicknessUm": 70,
-   "adhesive": "conductive acrylic",
-   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "tesa",
-   "grade": "60254",
-   "backing": "conductive nonwoven",
-   "sides": 2,
-   "thicknessUm": 100,
-   "adhesive": "conductive acrylic",
-   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "tesa",
-   "grade": "60255",
-   "backing": "conductive nonwoven",
-   "sides": 2,
-   "thicknessUm": 150,
-   "adhesive": "conductive acrylic",
-   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "tesa",
-   "grade": "60256",
-   "backing": "conductive nonwoven",
-   "sides": 2,
-   "thicknessUm": 200,
-   "adhesive": "conductive acrylic",
-   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "tesa",
-   "grade": "60257",
-   "backing": "conductive nonwoven",
-   "sides": 2,
-   "thicknessUm": 250,
-   "adhesive": "conductive acrylic",
-   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
+   "confidence": "published",
+   "dataNote": "Values from the product page. They replace the series peel value.",
+   "missing": [],
+   "electricalPublished": "Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification."
   },
   {
    "brand": "tesa",
@@ -1058,58 +981,19 @@
    "sides": 2,
    "thicknessUm": 30,
    "adhesive": "conductive acrylic",
-   "peelPublished": "8.0 N/cm initial / 10.0 ultimate, steel (series value)",
+   "peelPublished": "6 N/cm initial / 8 N/cm after 14 days, steel (angle not stated)",
    "shearPublished": null,
    "temperaturePublished": null,
    "application": null,
    "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60380.html",
    "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "confidence": "published",
+   "dataNote": "Values from the product page. They replace the series peel value.",
    "missing": [
     "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "tesa",
-   "grade": "60381",
-   "backing": "conductive nonwoven",
-   "sides": 2,
-   "thicknessUm": 50,
-   "adhesive": "conductive acrylic",
-   "peelPublished": "8.0 N/cm initial / 10.0 ultimate, steel (series value)",
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "tesa",
-   "grade": "60384",
-   "backing": "conductive nonwoven",
-   "sides": 2,
-   "thicknessUm": 100,
-   "adhesive": "conductive acrylic",
-   "peelPublished": "8.0 N/cm initial / 10.0 ultimate, steel (series value)",
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "conductive",
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
-   "missing": [
-    "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": "Surface resistance 0.3 ohm/square (x-y); contact resistance 0.06 ohm/square inch (z). Average values, not a specification."
   },
   {
    "brand": "ORAFOL",
@@ -1127,7 +1011,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "ORAFOL",
@@ -1145,7 +1030,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "IPG",
@@ -1165,7 +1051,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "IPG",
@@ -1185,7 +1072,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "IPG",
@@ -1205,7 +1093,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Echotape",
@@ -1223,7 +1112,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": "2013 data sheet; confirm availability.",
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1244,7 +1134,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1265,7 +1156,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1286,7 +1178,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1307,7 +1200,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1328,7 +1222,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1352,7 +1247,8 @@
     "adhesive",
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1376,7 +1272,8 @@
     "adhesive",
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1398,28 +1295,8 @@
     "adhesive",
     "peelPublished",
     "temperaturePublished"
-   ]
-  },
-  {
-   "brand": "Avery Dennison",
-   "grade": "FT 0411",
-   "backing": "nonwoven",
-   "sides": 2,
-   "thicknessUm": 120,
-   "adhesive": "modified acrylic",
-   "peelPublished": null,
-   "shearPublished": null,
-   "temperaturePublished": null,
-   "application": null,
-   "group": "industrial",
-   "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/doc/pt-electronics-product-line-selector.pdf",
-   "aliases": [],
-   "confidence": "check",
-   "dataNote": "Carrier read from the product group heading, not from a data sheet.",
-   "missing": [
-    "peelPublished",
-    "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1440,7 +1317,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Avery Dennison",
@@ -1456,9 +1334,10 @@
    "group": "industrial",
    "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7515-datasheet.pdf",
    "aliases": [],
-   "confidence": "check",
-   "dataNote": "On hold in checkpoint 03. This data sheet says tissue. Check whether FT 7515L is only a liner version.",
-   "missing": []
+   "confidence": "published",
+   "dataNote": "Own data sheet. FT 7515L is not confirmed as a liner version; do not list it as an alias.",
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Saint-Gobain",
@@ -1478,7 +1357,8 @@
    "dataNote": "One 3-thickness family (60, 92, 152 µm); record per thickness only if the data sheet confirms.",
    "missing": [
     "thicknessUm"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Saint-Gobain",
@@ -1496,7 +1376,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Saint-Gobain",
@@ -1514,7 +1395,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Saint-Gobain",
@@ -1532,7 +1414,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Saint-Gobain",
@@ -1550,7 +1433,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Saint-Gobain",
@@ -1568,7 +1452,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Saint-Gobain",
@@ -1588,7 +1473,8 @@
    "dataNote": null,
    "missing": [
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Coroplast",
@@ -1606,7 +1492,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Coroplast",
@@ -1626,7 +1513,8 @@
    "dataNote": "Check relation to 8750.",
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Coroplast",
@@ -1644,7 +1532,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Coroplast",
@@ -1662,7 +1551,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Coroplast",
@@ -1680,7 +1570,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Coroplast",
@@ -1696,9 +1587,10 @@
    "group": "harness",
    "sourceUrl": "https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf",
    "aliases": [],
-   "confidence": "check",
-   "dataNote": "Laminate: confirm that all layers are nonwoven.",
-   "missing": []
+   "confidence": "published",
+   "dataNote": "Manufacturer wording: recycled PET non-woven laminate.",
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Coroplast",
@@ -1718,7 +1610,8 @@
    "dataNote": "Two thicknesses printed: 0.25 and 0.55 mm.",
    "missing": [
     "thicknessUm"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Coroplast",
@@ -1736,7 +1629,8 @@
    "aliases": [],
    "confidence": "published",
    "dataNote": null,
-   "missing": []
+   "missing": [],
+   "electricalPublished": null
   },
   {
    "brand": "Scapa",
@@ -1756,7 +1650,8 @@
    "dataNote": null,
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Scapa",
@@ -1777,7 +1672,8 @@
    "missing": [
     "adhesive",
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Scapa",
@@ -1798,7 +1694,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Scapa",
@@ -1819,7 +1716,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Scapa",
@@ -1839,7 +1737,8 @@
    "dataNote": null,
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Scapa",
@@ -1859,7 +1758,8 @@
    "dataNote": null,
    "missing": [
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Scapa",
@@ -1880,7 +1780,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Lohmann",
@@ -1901,7 +1802,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Lohmann",
@@ -1922,7 +1824,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Lohmann",
@@ -1943,7 +1846,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Lohmann",
@@ -1964,7 +1868,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Solventum",
@@ -1985,7 +1890,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Solventum",
@@ -2006,7 +1912,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Solventum",
@@ -2027,7 +1934,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Solventum",
@@ -2048,28 +1956,29 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Solventum",
    "grade": "2476P",
    "backing": "PET spunlace nonwoven",
    "sides": 1,
-   "thicknessUm": 371,
+   "thicknessUm": 350,
    "adhesive": "silicone Si1",
-   "peelPublished": null,
+   "peelPublished": "180° steel: 0.8 N/25 mm (dwell not stated)",
    "shearPublished": null,
    "temperaturePublished": null,
    "application": null,
    "group": "medical",
-   "sourceUrl": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf",
+   "sourceUrl": "https://assets.solventum.com/is/content/mmmspinco/msd-medtech-medical-silicone-tape-2476p-tis-en_gblpdf",
    "aliases": [],
-   "confidence": "check",
-   "dataNote": "Check relation to 2476-A.",
+   "confidence": "published",
+   "dataNote": "Backing about 0.25 mm plus adhesive about 0.10 mm; the selection guide gives 371 µm. Liner excluded.",
    "missing": [
-    "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Solventum",
@@ -2090,7 +1999,8 @@
    "missing": [
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "certoplast",
@@ -2111,7 +2021,8 @@
    "missing": [
     "thicknessUm",
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "certoplast",
@@ -2132,7 +2043,8 @@
    "missing": [
     "thicknessUm",
     "peelPublished"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "HellermannTyton",
@@ -2152,7 +2064,8 @@
    "dataNote": "Adhesive conflict on the page: acrylate in the table, synthetic rubber in the text.",
    "missing": [
     "adhesive"
-   ]
+   ],
+   "electricalPublished": null
   },
   {
    "brand": "Sekisui",
@@ -2175,7 +2088,46 @@
     "adhesive",
     "peelPublished",
     "temperaturePublished"
-   ]
+   ],
+   "electricalPublished": null
+  },
+  {
+   "brand": "tesa",
+   "grade": "60371",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 30,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "3.5 N/cm initial / 5.1 N/cm after 14 days, steel (angle not stated)",
+   "shearPublished": null,
+   "temperaturePublished": "Short: 200 °C",
+   "application": "Electrical grounding and EMI shielding",
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-gb/industry/tesa-60371.html",
+   "aliases": [],
+   "confidence": "published",
+   "dataNote": null,
+   "missing": [],
+   "electricalPublished": "Surface resistance 0.1 ohm/square (x-y); contact resistance 0.01 ohm/square inch (z). Average values, not a specification."
+  },
+  {
+   "brand": "tesa",
+   "grade": "60372",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 50,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "4.3 N/cm initial / 5.6 N/cm after 14 days, steel (angle not stated)",
+   "shearPublished": null,
+   "temperaturePublished": "Short: 200 °C",
+   "application": "Electrical grounding and EMI shielding",
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60372.html",
+   "aliases": [],
+   "confidence": "published",
+   "dataNote": null,
+   "missing": [],
+   "electricalPublished": "Surface resistance 0.1 ohm/square (x-y); contact resistance 0.01 ohm/square inch (z). Average values, not a specification."
   }
  ],
  "fieldProposals": [
@@ -2849,61 +2801,6 @@
    "confidence": "published",
    "finding": null,
    "sourceUrl": "https://www.tesa.com/en-in/files/download/1151597,0,tesa-wire-harnessing-solutions.pdf"
-  },
-  {
-   "brand": "tesa",
-   "grade": "60260",
-   "field": "peelPublished",
-   "checkpoint03": null,
-   "proposed": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "type": "fill",
-   "confidence": "check",
-   "finding": null,
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
-  },
-  {
-   "brand": "tesa",
-   "grade": "60262",
-   "field": "peelPublished",
-   "checkpoint03": null,
-   "proposed": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "type": "fill",
-   "confidence": "check",
-   "finding": null,
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
-  },
-  {
-   "brand": "tesa",
-   "grade": "60267",
-   "field": "peelPublished",
-   "checkpoint03": null,
-   "proposed": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
-   "type": "fill",
-   "confidence": "check",
-   "finding": null,
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
-  },
-  {
-   "brand": "tesa",
-   "grade": "60386",
-   "field": "peelPublished",
-   "checkpoint03": null,
-   "proposed": "8.0 N/cm initial / 10.0 ultimate, steel (series value)",
-   "type": "fill",
-   "confidence": "check",
-   "finding": null,
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
-  },
-  {
-   "brand": "tesa",
-   "grade": "60388",
-   "field": "peelPublished",
-   "checkpoint03": null,
-   "proposed": "8.0 N/cm initial / 10.0 ultimate, steel (series value)",
-   "type": "fill",
-   "confidence": "check",
-   "finding": null,
-   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
   },
   {
    "brand": "ORAFOL",
@@ -3685,6 +3582,270 @@
    "confidence": "published",
    "finding": null,
    "sourceUrl": "https://scapaindustrial.com/product/3514-non-woven-polyester-adhesive-tape-for-sound-attenuation-0-42mm-thickness/"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60260",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "4 N/cm initial / 4.2 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60260.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60260",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60260.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60260",
+   "field": "temperaturePublished",
+   "checkpoint03": null,
+   "proposed": "Short: 200 °C",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60260.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60262",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "5.4 N/cm initial / 8.3 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60262.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60262",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60262.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60262",
+   "field": "temperaturePublished",
+   "checkpoint03": null,
+   "proposed": "Short: 200 °C",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60262.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60264",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "3.5 N/cm initial / 4.5 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60264.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60264",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60264.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60264",
+   "field": "temperaturePublished",
+   "checkpoint03": null,
+   "proposed": "Short: 200 °C",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60264.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60267",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "3.5 N/cm initial / 5.5 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60267.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60267",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60267.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60272",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "4.7 N/cm initial / 6.1 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60272.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60272",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60272.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60272",
+   "field": "temperaturePublished",
+   "checkpoint03": null,
+   "proposed": "Short: 200 °C",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60272.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60295",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "4 N/cm initial / 7 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60295.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60295",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60295.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60295",
+   "field": "temperaturePublished",
+   "checkpoint03": null,
+   "proposed": "Short: 260 °C",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60295.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60382",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "8 N/cm initial / 10 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60382.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60382",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.3 ohm/square (x-y); contact resistance 0.06 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60382.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60382",
+   "field": "temperaturePublished",
+   "checkpoint03": null,
+   "proposed": "Short: 180 °C",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60382.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60386",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "8 N/cm initial / 10 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60386.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60386",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.3 ohm/square (x-y); contact resistance 0.06 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60386.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60388",
+   "field": "peelPublished",
+   "checkpoint03": null,
+   "proposed": "8 N/cm initial / 10 N/cm after 14 days, steel (angle not stated)",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60388.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60388",
+   "field": "electricalPublished",
+   "checkpoint03": null,
+   "proposed": "Surface resistance 0.3 ohm/square (x-y); contact resistance 0.06 ohm/square inch (z). Average values, not a specification.",
+   "type": "fill",
+   "confidence": "published",
+   "finding": "Product page value for this number.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60388.html"
   }
  ],
  "answers": [
@@ -3767,6 +3928,471 @@
    "topic": "tesa 51609",
    "finding": "Same as 51608 for automatic applicators: alias.",
    "sourceUrl": "https://www.tesa.com/en-in/files/download/1151597,0,tesa-wire-harnessing-solutions.pdf"
+  }
+ ],
+ "excluded": [
+  {
+   "brand": "tesa",
+   "grade": "60252",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 55,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "missing": [
+    "temperaturePublished"
+   ]
+  },
+  {
+   "brand": "tesa",
+   "grade": "60253",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 70,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "missing": [
+    "temperaturePublished"
+   ]
+  },
+  {
+   "brand": "tesa",
+   "grade": "60254",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 100,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "missing": [
+    "temperaturePublished"
+   ]
+  },
+  {
+   "brand": "tesa",
+   "grade": "60255",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 150,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "missing": [
+    "temperaturePublished"
+   ]
+  },
+  {
+   "brand": "tesa",
+   "grade": "60256",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 200,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "missing": [
+    "temperaturePublished"
+   ]
+  },
+  {
+   "brand": "tesa",
+   "grade": "60257",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 250,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "5.5 N/cm initial / 8.5 ultimate, steel (series value)",
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "missing": [
+    "temperaturePublished"
+   ]
+  },
+  {
+   "brand": "tesa",
+   "grade": "60381",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 50,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "8.0 N/cm initial / 10.0 ultimate, steel (series value)",
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "missing": [
+    "temperaturePublished"
+   ]
+  },
+  {
+   "brand": "tesa",
+   "grade": "60384",
+   "backing": "conductive nonwoven",
+   "sides": 2,
+   "thicknessUm": 100,
+   "adhesive": "conductive acrylic",
+   "peelPublished": "8.0 N/cm initial / 10.0 ultimate, steel (series value)",
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "conductive",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "2021 assortment; carrier is stated for the series, not for each number.",
+   "missing": [
+    "temperaturePublished"
+   ]
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT 0411",
+   "backing": "nonwoven",
+   "sides": 2,
+   "thicknessUm": 120,
+   "adhesive": "modified acrylic",
+   "peelPublished": null,
+   "shearPublished": null,
+   "temperaturePublished": null,
+   "application": null,
+   "group": "industrial",
+   "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/doc/pt-electronics-product-line-selector.pdf",
+   "aliases": [],
+   "confidence": "check",
+   "dataNote": "Carrier read from the product group heading, not from a data sheet.",
+   "missing": [
+    "peelPublished",
+    "temperaturePublished"
+   ]
+  }
+ ],
+ "resolutions": [
+  {
+   "brand": "tesa",
+   "grade": "60252",
+   "decision": "exclude",
+   "finding": "tesa product page: backing \"conductive woven\". Not a nonwoven tape.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60252.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60253",
+   "decision": "exclude",
+   "finding": "tesa product page: backing \"conductive woven\". Not a nonwoven tape.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60253.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60254",
+   "decision": "exclude",
+   "finding": "tesa product page: backing \"conductive woven\". Not a nonwoven tape.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60254.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60255",
+   "decision": "exclude",
+   "finding": "tesa product page: backing \"conductive woven\". Not a nonwoven tape.",
+   "sourceUrl": "https://www.tesa.com/en-gb/industry/tesa-60255.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60256",
+   "decision": "exclude",
+   "finding": "tesa product page: backing \"conductive woven\". Not a nonwoven tape.",
+   "sourceUrl": "https://www.tesa.com/en-us/industry/tesa-60256.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60257",
+   "decision": "exclude",
+   "finding": "tesa product page: backing \"conductive woven\". Not a nonwoven tape.",
+   "sourceUrl": "https://www.tesa.com/en-gb/industry/tesa-60257.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60381",
+   "decision": "exclude",
+   "finding": "tesa product page: backing \"conductive woven\". Not a nonwoven tape.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60381.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60384",
+   "decision": "exclude",
+   "finding": "tesa product page: backing \"conductive woven\". Not a nonwoven tape.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60384.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60261",
+   "decision": "release",
+   "finding": "Product page: conductive non-woven. Own peel values replace the series value.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60261.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60380",
+   "decision": "release",
+   "finding": "Product page: conductive non-woven. Own peel values replace the series value.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60380.html"
+  },
+  {
+   "brand": "3M",
+   "grade": "56215",
+   "decision": "release",
+   "finding": "Own data sheet found. The 9.3 / 8.7 difference is 180° against 90°.",
+   "sourceUrl": "https://multimedia.3m.com/mws/media/2522840O/3m-double-coated-tissue-tape-56215.pdf?fn=3M-Double-Coated-Tissue-Tape-56215.pdf"
+  },
+  {
+   "brand": "3M",
+   "grade": "99786",
+   "decision": "hold",
+   "finding": "No current data sheet for plain 99786. 3M has separate sheets for 99786NP (180° on steel 5.9 N/cm) and 99786+ (9.2 N/cm). Do not combine their values.",
+   "sourceUrl": "https://multimedia.3m.com/mws/media/2366049O/3M-Double-Coated-Tape-99786NP.pdf?pif=000299"
+  },
+  {
+   "brand": "Solventum",
+   "grade": "2476P",
+   "decision": "release",
+   "finding": "Own information sheet: PET spunlace, silicone adhesive on one side.",
+   "sourceUrl": "https://assets.solventum.com/is/content/mmmspinco/msd-medtech-medical-silicone-tape-2476p-tis-en_gblpdf"
+  },
+  {
+   "brand": "Scapa",
+   "grade": "3510A",
+   "decision": "hold",
+   "finding": "Product page: single coated, rubber, 0.55 mm, non-woven. Fibre conflict: \"polyester\" in the title, \"Nylon\" in the table. Can go in as \"nonwoven, fibre unspecified\".",
+   "sourceUrl": "https://scapaindustrial.com/products/product-details/details/3510A"
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT 0411",
+   "decision": "exclude",
+   "finding": "Product page: single coated, 100 µm PP film. My reading of the selector was wrong.",
+   "sourceUrl": "https://tapes.averydennison.com/na/en/home/product-selector/ft-0411-single-coated.html"
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT 0418",
+   "decision": "hold",
+   "finding": "Only source is the same selector row as FT 0411, which proved wrong.",
+   "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/doc/pt-electronics-product-line-selector.pdf"
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT 7515",
+   "decision": "release",
+   "finding": "Own data sheet says tissue, 153 µm. Only the relation to FT 7515L stays open.",
+   "sourceUrl": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7515-datasheet.pdf"
+  },
+  {
+   "brand": "Avery Dennison",
+   "grade": "FT 7700N",
+   "decision": "hold",
+   "finding": "Brochure only; 120 and 150 µm versions; relation to FT 7700 unknown.",
+   "sourceUrl": "https://label.averydennison.com/content/dam/averydennison/lpm-responsive/asia-pacific/en-sa/documents/products/select-solutions/select-solutions-portfolio/po/sthasia/po-select-solutions-tapes-core-sthasia-2019-1.pdf"
+  },
+  {
+   "brand": "Coroplast",
+   "grade": "8971 ST",
+   "decision": "release",
+   "finding": "Coroplast brochure: rPET non-woven laminate, 0.7 mm, 3.6 N/cm on steel, class 105 (CTM 312).",
+   "sourceUrl": "https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf"
+  },
+  {
+   "brand": "Coroplast",
+   "grade": "8750 S",
+   "decision": "hold",
+   "finding": "Same printed values as 8750 in the brochure. Possible variant; not proven.",
+   "sourceUrl": "https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf"
+  },
+  {
+   "brand": "Coroplast",
+   "grade": "8550 LT",
+   "decision": "hold",
+   "finding": "0.25 / 0.55 mm is printed as a sleeve thickness, so there is no single tape thickness. Classify with sleeves.",
+   "sourceUrl": "https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf"
+  },
+  {
+   "brand": "certoplast",
+   "grade": "5996",
+   "decision": "hold",
+   "finding": "PET fleece and UV acrylic confirmed; page gives neither thickness nor number of coated sides.",
+   "sourceUrl": "https://certoplast.com/en/products/fleece-tapes/certoplast-5996/"
+  },
+  {
+   "brand": "certoplast",
+   "grade": "5997",
+   "decision": "hold",
+   "finding": "Same gap as 5996.",
+   "sourceUrl": "https://certoplast.com/en/products/fleece-tapes/certoplast-5997/"
+  },
+  {
+   "brand": "HellermannTyton",
+   "grade": "HelaTape Protect 300",
+   "decision": "hold",
+   "finding": "Page contradicts itself: synthetic rubber in the text, acrylate in the table. Can go in with adhesive empty.",
+   "sourceUrl": "https://www.hellermanntyton.com/products/electrical-tapes/htape-protect300/712-10001"
+  },
+  {
+   "brand": "Nitto",
+   "grade": "M-5205",
+   "decision": "hold",
+   "finding": "Heat-activated. Keep out of pressure-sensitive comparisons.",
+   "sourceUrl": "https://www.nitto.com/kr/ko/products/double/"
+  },
+  {
+   "brand": "Saint-Gobain",
+   "grade": "7110",
+   "decision": "hold",
+   "finding": "Three thicknesses (60, 92, 152 µm) in one catalogue row; no data sheet found.",
+   "sourceUrl": "https://www.tapesolutions.saint-gobain.com/sites/hps-mac3-composites-tapesolutions/files/assetbank_media/H-old-General-Catalog-EU-BRO-1737301.pdf"
+  },
+  {
+   "brand": "tesa",
+   "grade": "61638",
+   "decision": "hold",
+   "finding": "PCR PET fleece and 260 µm are printed for this number, but only in a sustainability table; no product page found. Can go in with this note.",
+   "sourceUrl": "https://www.tesa.com/en-us/files/download/11113231,0,23-tesa-wire-harnessing-solutions-web-layout-v2-2.pdf"
+  },
+  {
+   "brand": "Coroplast",
+   "grade": "875 X",
+   "decision": "release",
+   "finding": "Single-sided, PET fleece, 250 µm, acrylic, 125 °C. Subtitle, carrier bullet and comparison table all say fleece; one bullet says film and looks like text from the film tape 1335 XE. No peel or test method published.",
+   "sourceUrl": "https://www.coroplast-tape.com/en/adhesive-tape-for-cable-fixation/coroplast-875-x/"
+  },
+  {
+   "brand": "Solventum",
+   "grade": "9917",
+   "decision": "hold field",
+   "finding": "Product page: overall thickness 0.3 mm, liner not mentioned. The selection guide gives 330 µm. Grade can go in; keep thickness empty or show both.",
+   "sourceUrl": "https://www.solventum.com/en-us/home/v/v000176405/"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "H248B",
+   "decision": "release",
+   "finding": "IPG data sheet: tissue, 130 µm without liner, 2.2 kg/25 mm on steel (PSTC-101, dwell not stated), -30 to +100 °C.",
+   "sourceUrl": "https://de.itape.com/wp-content/uploads/2023/01/DBL_H248B_TDS.pdf"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "Y247B",
+   "decision": "release",
+   "finding": "Cactus 2016 brochure: tissue, solvent acrylic, 6.3 mil (160 µm).",
+   "sourceUrl": "https://de.itape.com/wp-content/uploads/2022/12/CACTUS-BR-2016.pdf"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "P248E",
+   "decision": "add values",
+   "finding": "IPG data sheet: black tissue, 110 µm without liner, 1.5 kg/25 mm on steel (PSTC-3, dwell not stated), shear >24 h at 1 kg (PSTC-7), -20 to +80 °C.",
+   "sourceUrl": "https://www.itape.com/wp-content/uploads/2023/01/DBL_P248E_TDS.pdf"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "F241",
+   "decision": "hold carrier",
+   "finding": "Listed on the page \"Premium Double Sided Tissue Tapes\", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as \"tissue / nonwoven, not stated\". ",
+   "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "F248",
+   "decision": "hold carrier",
+   "finding": "Listed on the page \"Premium Double Sided Tissue Tapes\", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as \"tissue / nonwoven, not stated\". ",
+   "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "F247P",
+   "decision": "hold carrier",
+   "finding": "Listed on the page \"Premium Double Sided Tissue Tapes\", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as \"tissue / nonwoven, not stated\". ",
+   "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "P247B",
+   "decision": "hold carrier",
+   "finding": "Listed on the page \"Premium Double Sided Tissue Tapes\", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as \"tissue / nonwoven, not stated\". ",
+   "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "S247B",
+   "decision": "hold carrier",
+   "finding": "Listed on the page \"Premium Double Sided Tissue Tapes\", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as \"tissue / nonwoven, not stated\". ",
+   "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm"
+  },
+  {
+   "brand": "Cactus",
+   "grade": "P246",
+   "decision": "hold carrier",
+   "finding": "Listed on the page \"Premium Double Sided Tissue Tapes\", but that page also lists nonwoven carriers and leaves this cell empty. Can go in as \"tissue / nonwoven, not stated\". The brochure has P246M (160 µm, tissue); not proven to be the same.",
+   "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60371 and 60372",
+   "decision": "new",
+   "finding": "Product pages: conductive non-woven, 30 and 50 µm, short-term 200 °C.",
+   "sourceUrl": "https://www.tesa.com/en-gb/industry/tesa-60371.html"
+  },
+  {
+   "brand": "tesa",
+   "grade": "60374",
+   "decision": "hold",
+   "finding": "Conflict: product page says woven, the converter assortment (Feb 2023) says non-woven.",
+   "sourceUrl": "https://www.tesa.com/en/industry/tesa-60374.html"
   }
  ]
 }

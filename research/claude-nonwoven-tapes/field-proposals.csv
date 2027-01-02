@@ -60,11 +60,6 @@ tesa,51618,peelPublished,,3 N/cm steel,fill,published,,"https://www.tesa.com/en-
 tesa,51618,temperaturePublished,,"105 °C, 3000 h",fill,published,,"https://www.tesa.com/en-us/files/download/930483,10,wireharness-solutions-binder.pdf"
 tesa,51608,temperaturePublished,,"105 °C, 3000 h",fill,published,,"https://www.tesa.com/en-in/files/download/1151597,0,tesa-wire-harnessing-solutions.pdf"
 tesa,51619,temperaturePublished,,"105 °C, 3000 h",fill,published,,"https://www.tesa.com/en-in/files/download/1151597,0,tesa-wire-harnessing-solutions.pdf"
-tesa,60260,peelPublished,,"5.5 N/cm initial / 8.5 ultimate, steel (series value)",fill,check,,"https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
-tesa,60262,peelPublished,,"5.5 N/cm initial / 8.5 ultimate, steel (series value)",fill,check,,"https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
-tesa,60267,peelPublished,,"5.5 N/cm initial / 8.5 ultimate, steel (series value)",fill,check,,"https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
-tesa,60386,peelPublished,,"8.0 N/cm initial / 10.0 ultimate, steel (series value)",fill,check,,"https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
-tesa,60388,peelPublished,,"8.0 N/cm initial / 10.0 ultimate, steel (series value)",fill,check,,"https://www.tesa.com/en-us/files/download/135279,38,electronics-assortment-2021.pdf"
 ORAFOL,ORABOND 1301,thicknessUm,,90,fill,published,,https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf
 ORAFOL,ORABOND 1301,peelPublished,,"17 N/25 mm steel, 24 h",fill,published,,https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf
 ORAFOL,ORABOND 1301,temperaturePublished,,−40 to +140 °C,fill,published,,https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf
@@ -136,3 +131,27 @@ certoplast,539,adhesive,,synthetic rubber,fill,published,"The product page says 
 certoplast,539,temperaturePublished,,−40 to +105 °C,fill,published,"The product page says polypropylene fleece, not PET. The overview page says polyester fibres for the whole group; the product page is more specific.",https://certoplast.com/en/?p=3936
 certoplast,539,backing,PET fleece,PP fleece,different,published,"The product page says polypropylene fleece, not PET. The overview page says polyester fibres for the whole group; the product page is more specific.",https://certoplast.com/en/?p=3936
 Scapa,3514,temperaturePublished,,100 °C (T2),fill,published,,https://scapaindustrial.com/product/3514-non-woven-polyester-adhesive-tape-for-sound-attenuation-0-42mm-thickness/
+tesa,60260,peelPublished,,"4 N/cm initial / 4.2 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60260.html
+tesa,60260,electricalPublished,,"Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60260.html
+tesa,60260,temperaturePublished,,Short: 200 °C,fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60260.html
+tesa,60262,peelPublished,,"5.4 N/cm initial / 8.3 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60262.html
+tesa,60262,electricalPublished,,"Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60262.html
+tesa,60262,temperaturePublished,,Short: 200 °C,fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60262.html
+tesa,60264,peelPublished,,"3.5 N/cm initial / 4.5 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60264.html
+tesa,60264,electricalPublished,,"Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60264.html
+tesa,60264,temperaturePublished,,Short: 200 °C,fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60264.html
+tesa,60267,peelPublished,,"3.5 N/cm initial / 5.5 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60267.html
+tesa,60267,electricalPublished,,"Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60267.html
+tesa,60272,peelPublished,,"4.7 N/cm initial / 6.1 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60272.html
+tesa,60272,electricalPublished,,"Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60272.html
+tesa,60272,temperaturePublished,,Short: 200 °C,fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60272.html
+tesa,60295,peelPublished,,"4 N/cm initial / 7 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60295.html
+tesa,60295,electricalPublished,,"Surface resistance 0.2 ohm/square (x-y); contact resistance 0.02 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60295.html
+tesa,60295,temperaturePublished,,Short: 260 °C,fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60295.html
+tesa,60382,peelPublished,,"8 N/cm initial / 10 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60382.html
+tesa,60382,electricalPublished,,"Surface resistance 0.3 ohm/square (x-y); contact resistance 0.06 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60382.html
+tesa,60382,temperaturePublished,,Short: 180 °C,fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60382.html
+tesa,60386,peelPublished,,"8 N/cm initial / 10 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60386.html
+tesa,60386,electricalPublished,,"Surface resistance 0.3 ohm/square (x-y); contact resistance 0.06 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60386.html
+tesa,60388,peelPublished,,"8 N/cm initial / 10 N/cm after 14 days, steel (angle not stated)",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60388.html
+tesa,60388,electricalPublished,,"Surface resistance 0.3 ohm/square (x-y); contact resistance 0.06 ohm/square inch (z). Average values, not a specification.",fill,published,Product page value for this number.,https://www.tesa.com/en/industry/tesa-60388.html
