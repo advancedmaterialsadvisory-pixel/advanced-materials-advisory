@@ -1,0 +1,57 @@
+brand,grade,field,checkpoint01,proposed,reason,source
+3M,8805,form,adhesive tape,"adhesive transfer tape, no carrier",The data sheet calls it a transfer tape.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8805,conductivityMethod,,ASTM C177,Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8805,temperaturePublished,,Long: 90 to 100 °C; Short: 125 to 150 °C,Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8805,electricalBreakdownPublished,,26 kV/mm (ASTM D149),Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8810,form,adhesive tape,"adhesive transfer tape, no carrier",The data sheet calls it a transfer tape.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8810,conductivityMethod,,ASTM C177,Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8810,temperaturePublished,,Long: 90 to 100 °C; Short: 125 to 150 °C,Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8810,electricalBreakdownPublished,,26 kV/mm (ASTM D149),Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8815,form,adhesive tape,"adhesive transfer tape, no carrier",The data sheet calls it a transfer tape.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8815,conductivityMethod,,ASTM C177,Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8815,temperaturePublished,,Long: 90 to 100 °C; Short: 125 to 150 °C,Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8815,electricalBreakdownPublished,,26 kV/mm (ASTM D149),Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8820,form,adhesive tape,"adhesive transfer tape, no carrier",The data sheet calls it a transfer tape.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8820,conductivityMethod,,ASTM C177,Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8820,temperaturePublished,,Long: 90 to 100 °C; Short: 125 to 150 °C,Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,8820,electricalBreakdownPublished,,26 kV/mm (ASTM D149),Data sheet.,https://multimedia.3m.com/mws/media/122119O/3m-thermally-conductive-adhesive-transfer-tape-88xx-series-tds.pdf
+3M,9882,thicknessMm,[0.5],[0.05],"The data sheet says 2 mil (0.05 mm). The selection guide prints 0.50, which does not fit its own low impedance.",https://multimedia.3m.com/mws/media/67090O/3m-thermally-conductive-adh-transfer-tapes-9882-9885-9890.pdf
+3M,9882,attachment,PSA; side count to verify,"double-sided acrylic PSA, transfer tape without carrier",Data sheet title and construction.,https://multimedia.3m.com/mws/media/67090O/3m-thermally-conductive-adh-transfer-tapes-9882-9885-9890.pdf
+3M,9882,conductivityMethod,,ASTM C177,Data sheet.,https://multimedia.3m.com/mws/media/67090O/3m-thermally-conductive-adh-transfer-tapes-9882-9885-9890.pdf
+3M,9885,attachment,PSA; side count to verify,"double-sided acrylic PSA, transfer tape without carrier",Data sheet title and construction.,https://multimedia.3m.com/mws/media/67090O/3m-thermally-conductive-adh-transfer-tapes-9882-9885-9890.pdf
+3M,9885,conductivityMethod,,ASTM C177,Data sheet.,https://multimedia.3m.com/mws/media/67090O/3m-thermally-conductive-adh-transfer-tapes-9882-9885-9890.pdf
+3M,9890,attachment,PSA; side count to verify,"double-sided acrylic PSA, transfer tape without carrier",Data sheet title and construction.,https://multimedia.3m.com/mws/media/67090O/3m-thermally-conductive-adh-transfer-tapes-9882-9885-9890.pdf
+3M,9890,conductivityMethod,,ASTM C177,Data sheet.,https://multimedia.3m.com/mws/media/67090O/3m-thermally-conductive-adh-transfer-tapes-9882-9885-9890.pdf
+3M,8708,attachment,PSA; side count to verify,"double-sided acrylic PSA, no carrier listed, different adhesion per side",Data sheet.,https://multimedia.3m.com/mws/media/996064O/3m-thermally-conductive-interface-tape-8708-series-tds.pdf?fn=3m-thermally-conductive-interface-tape-8708-series-tds.pdf
+3M,8708,temperaturePublished,,Long: 80 °C,Data sheet.,https://multimedia.3m.com/mws/media/996064O/3m-thermally-conductive-interface-tape-8708-series-tds.pdf?fn=3m-thermally-conductive-interface-tape-8708-series-tds.pdf
+3M,8708,conductivityMethod,,Z: ASTM D5470; XY: hot wire,Data sheet.,https://multimedia.3m.com/mws/media/996064O/3m-thermally-conductive-interface-tape-8708-series-tds.pdf?fn=3m-thermally-conductive-interface-tape-8708-series-tds.pdf
+3M,8708,electricalBreakdownPublished,,15 kV/mm (ASTM D149),Data sheet.,https://multimedia.3m.com/mws/media/996064O/3m-thermally-conductive-interface-tape-8708-series-tds.pdf?fn=3m-thermally-conductive-interface-tape-8708-series-tds.pdf
+3M,8926,attachment,PSA; side count to verify,double-sided acrylic PSA on PET carrier (15 to 30 µm),Data sheet.,https://multimedia.3m.com/mws/media/1817070O/3m-thermally-conductive-interface-tape-8926-series-tds.pdf?fn=3m-thermally-conductive-interface-tape-8926-series-tds.pdf
+3M,8926,temperaturePublished,,Long: 80 °C; Short: 90 °C,Data sheet.,https://multimedia.3m.com/mws/media/1817070O/3m-thermally-conductive-interface-tape-8926-series-tds.pdf?fn=3m-thermally-conductive-interface-tape-8926-series-tds.pdf
+3M,8926,conductivityMethod,,Z: simplified ASTM D5470; XY: hot wire,Data sheet.,https://multimedia.3m.com/mws/media/1817070O/3m-thermally-conductive-interface-tape-8926-series-tds.pdf?fn=3m-thermally-conductive-interface-tape-8926-series-tds.pdf
+3M,5590H,thermalConductivityWmK,2.8 (3M method),"2.08 (ASTM D5470, 1.0 mm, minimum 1.65)","Current data sheet, August 2026.",https://multimedia.3m.com/mws/media/920112O/3m-thermally-conductive-acrylic-interface-pad-5590h-technical-data-sheet.pdf
+3M,5590H,thicknessMm,,"[0.5, 1.0, 1.2, 1.5, 2.0]",Current data sheet.,https://multimedia.3m.com/mws/media/920112O/3m-thermally-conductive-acrylic-interface-pad-5590h-technical-data-sheet.pdf
+3M,5590H,attachment,inherent acrylic tack,"natural tack: one side low, one side very low",Current data sheet.,https://multimedia.3m.com/mws/media/920112O/3m-thermally-conductive-acrylic-interface-pad-5590h-technical-data-sheet.pdf
+3M,5590H,electricalBreakdownPublished,,19.1 kV at 1.0 mm (ASTM D149),Current data sheet.,https://multimedia.3m.com/mws/media/920112O/3m-thermally-conductive-acrylic-interface-pad-5590h-technical-data-sheet.pdf
+3M,5571,thermalConductivityWmK,,2.1 (3M method),"Data sheet, July 2026.",https://multimedia.3m.com/mws/media/769338O/3m-thermally-conductive-acrylic-interface-pad-5571-technical-data-sheet.pdf
+3M,5571,thicknessMm,,"[1.0, 1.5, 2.0]",Data sheet.,https://multimedia.3m.com/mws/media/769338O/3m-thermally-conductive-acrylic-interface-pad-5571-technical-data-sheet.pdf
+3M,5571,attachment,not specified,natural tack (slight),Data sheet.,https://multimedia.3m.com/mws/media/769338O/3m-thermally-conductive-acrylic-interface-pad-5571-technical-data-sheet.pdf
+3M,5571,electricalBreakdownPublished,,17 kV/mm (ASTM D149),Data sheet.,https://multimedia.3m.com/mws/media/769338O/3m-thermally-conductive-acrylic-interface-pad-5571-technical-data-sheet.pdf
+Nitto,TR-5310EX,thermalConductivityWmK,,"0.4 (laser flash, 23 °C)",Data sheet.,https://www.nitto.com/eu/fr/others/products/file/datasheet/NJ_TR-5310EX_EN.pdf
+Nitto,TR-5310EX,thicknessMm,,[0.10],Data sheet.,https://www.nitto.com/eu/fr/others/products/file/datasheet/NJ_TR-5310EX_EN.pdf
+Nitto,TR-5310EX,attachment,double-sided PSA,double-sided acrylic PSA on 12 µm PET carrier,Data sheet.,https://www.nitto.com/eu/fr/others/products/file/datasheet/NJ_TR-5310EX_EN.pdf
+Nitto,TR-5310EX,thermalImpedancePublished,,3.6 cm²·K/W at 250 kPa,Data sheet.,https://www.nitto.com/eu/fr/others/products/file/datasheet/NJ_TR-5310EX_EN.pdf
+Fujipoly,PG45A,thermalConductivityWmK,,4.5 (Hot Disk),"Release the hold. Table, product name and launch notice say 4.5; the 13 in the body text fits PG130A and looks copied.",https://www.electronics-cooling.com/2021/06/new-4-5-watt-thermal-putty/
+Fujipoly,PG45A,thicknessMm,,"[1.5, 2.0, 2.5]",Launch notice.,https://www.electronics-cooling.com/2021/06/new-4-5-watt-thermal-putty/
+Fujipoly,GR80B-00,conductivityMethod,note on discrepancy,8.0 by Hot Disk; 13.0 by modified ASTM D5470,Not a contradiction: the page gives two methods. Use 8.0 and keep 13.0 as a note.,https://www.fujipoly.com/high-performance
+Laird,Ttape 1000A,thermalConductivityWmK,,0.7,Distributor page; confirm with the Laird data sheet.,https://www.mouser.co.uk/new/laird-technologies/laird-ttape-1000a-tape
+Laird,Ttape 1000A,thicknessMm,,[0.05],Distributor page.,https://www.mouser.co.uk/new/laird-technologies/laird-ttape-1000a-tape
+Laird,Ttape 1000A,temperaturePublished,,-40 to 125 °C,Distributor page.,https://www.mouser.co.uk/new/laird-technologies/laird-ttape-1000a-tape
+Laird,Tflex 50000,thermalConductivityWmK,,2.8 (Hot Disk),Laird data sheet.,https://www.mouser.com/datasheet/2/987/tflex_50000_datasheet-3450070.pdf
+Laird,Tflex 50000,thicknessMm,,"[0.5, 5]",Laird data sheet.,https://www.mouser.com/datasheet/2/987/tflex_50000_datasheet-3450070.pdf
+Laird,Tflex SF800,thermalConductivityWmK,,7.8,"Distributor page. Silicone-free, 0.5 to 4 mm, -25 to 120 °C: same values as your Tflex 800 row. Likely one product; count once.",https://www.mouser.fi/new/laird-performance-materials/laird-tflex-sf800-thermal-gap-fillers/
+Panasonic,NASBIS,attachment,not specified,single-sided adhesive (10 µm) with PET film on pouch type Y,Panasonic catalogue. Type N is combined with a graphite sheet and spreads heat: keep it separate.,https://media.onlinecomponents.com/productfiles/mf-psc/aya0000c56.pdf
+Panasonic,NASBIS,temperaturePublished,heatproof 100°C,-20 to 100 °C,Panasonic catalogue.,https://media.onlinecomponents.com/productfiles/mf-psc/aya0000c56.pdf
+Armacell,AP/ArmaFlex insulation tape,thermalConductivityWmK,,"≤0.036 at 24 °C, ≤0.037 at 38 °C (ASTM C518 / C177)",Armacell submittal sheet.,https://resource.gemaire.com/is/content/Watscocom/Gemaire/armacell_tap18230_article_1369225554074_en_ss.pdf?fmt=pdf
+Armacell,AP/ArmaFlex insulation tape,temperaturePublished,,-34 to 82 °C,Armacell submittal sheet.,https://resource.gemaire.com/is/content/Watscocom/Gemaire/armacell_tap18230_article_1369225554074_en_ss.pdf?fmt=pdf
+Saint-Gobain,Norseal TRP5200,grade,TRP5200,hold,"The US page I read lists TRP1200 and TRP5300, but not TRP5200. Check the number.",https://www.tapesolutions.saint-gobain.com/en-us/products/ev-specialty-products-ev-battery-protection/ev-battery-composites
