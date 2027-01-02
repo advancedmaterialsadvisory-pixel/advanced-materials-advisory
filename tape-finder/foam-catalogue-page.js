@@ -71,7 +71,8 @@ function showState(message=''){
   suggestions.replaceChildren(...gradesFor(brand.value).map(v=>el('option',{value:v})))
   search.disabled=!grade.value.trim()
   const n=named().filter(r=>!brand.value||r.manufacturer===brand.value).length
-  status.textContent=message||n+' matching grades. Choose any filter or type a tape number.'
+  $('tf-grade-count').textContent=n+(n===1?' matching grade.':' matching grades.')
+  status.textContent=message
 }
 function changeFilter(which){
   const cleared=reconcile(which)
