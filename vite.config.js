@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 import { readFileSync } from 'node:fs'
 import { TAPES } from './tape-finder/tapes.js'
 import { PET_TAPES } from './tape-finder/pet-data.js'
+import { transferRows } from './tape-finder/transfer-types.js'
 import { thermalRows } from './tape-finder/thermal-types.js'
 
 const researchRows = filename => JSON.parse(readFileSync(new URL('./research/' + filename, import.meta.url), 'utf8')).rows
@@ -16,7 +17,8 @@ const tapeCount =
   researchRows('foam-tapes-checkpoint-01.json').filter(r => r.record_type === 'grade').length +
   researchRows('single-sided-film-tapes-checkpoint-02.json').filter(r => r.kind === 'grade').length +
   researchRows('double-sided-nonpet-film-tapes-public.json').filter(r => r.kind === 'grade').length +
-  researchRows('nonwoven-tapes-preview.json').length
+  researchRows('nonwoven-tapes-preview.json').length +
+  transferRows(researchRows('transfer-tapes-preview.json')).length
 
 const thermalCount=thermalRows(researchRows('thermal-tapes-pads-public.json')).length
 

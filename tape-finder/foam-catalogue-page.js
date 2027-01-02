@@ -2,6 +2,8 @@ import { FOAM_TYPES, foamType } from './foam-types.js'
 import { FOAM_ROWS } from './foam-catalogue-data.js'
 import { NONWOVEN_ROWS } from './nonwoven-catalogue-data.js'
 import { FILM_ROWS } from './film-catalogue-data.js'
+import { TRANSFER_ROWS } from './transfer-catalogue-data.js'
+import { TRANSFER_TYPES } from './transfer-types.js'
 import { THERMAL_ROWS } from './thermal-catalogue-data.js'
 import { THERMAL_TYPES, isThermal, thermalVariant } from './thermal-types.js'
 import { BRANDS, TAPES } from './tapes.js'
@@ -12,7 +14,7 @@ const family=$('tf-family'), brand=$('tf-select-brand'), grade=$('tf-select-grad
 const sideButtons=[...document.querySelectorAll('[data-side]')], materialSection=$('tf-material-section'), materials=$('tf-materials')
 const legacyForm=$('tf-form'), legacyResult=$('tf-result'), legacyType=$('tf-type'), legacyBrand=$('tf-brand'), legacyNumber=$('tf-number')
 const panel=$('foam-catalogue'), results=$('fc-results'), selection=$('fc-comparison'), count=$('fc-count')
-const types={...THERMAL_TYPES,nonwoven:[{id:'Tissue',name:'Tissue / nonwoven (fibre not stated)'},{id:'PET',name:'PET / polyester fleece'},{id:'PE',name:'PE nonwoven'},{id:'PU',name:'PU nonwoven'},{id:'Rayon',name:'Rayon / viscose'},{id:'Conductive',name:'Conductive nonwoven'}],foam:[{id:'acrylic-foam',name:'Acrylic foam (VHB type)'},...FOAM_TYPES],film:['PET','PP','PE','PVC','PI','PO','PTFE','PU','UHMW-PE','PPS','PA','FEP','ETFE','TPE'].map(id=>({id,name:id+' film'}))}
+const types={...THERMAL_TYPES,transfer:TRANSFER_TYPES,nonwoven:[{id:'Tissue',name:'Tissue / nonwoven (fibre not stated)'},{id:'PET',name:'PET / polyester fleece'},{id:'PE',name:'PE nonwoven'},{id:'PU',name:'PU nonwoven'},{id:'Rayon',name:'Rayon / viscose'},{id:'Conductive',name:'Conductive nonwoven'}],foam:[{id:'acrylic-foam',name:'Acrylic foam (VHB type)'},...FOAM_TYPES],film:['PET','PP','PE','PVC','PI','PO','PTFE','PU','UHMW-PE','PPS','PA','FEP','ETFE','TPE'].map(id=>({id,name:id+' film'}))}
 const canonicalMaker=name=>({'Coroplast Tape':'Coroplast','Crown Advanced Material':'Crown','DIC / DAITAC':'DIC','LINTEC':'Lintec','LINTEC Adwill':'Lintec','Scapa (Mativ)':'Scapa','Teraoka Seisakusho':'Teraoka','3M / Solventum':'Solventum'}[name]??name)
 const legacy = [
   ...TAPES.filter(r=>!r.notFoam).map(r=>({family:'foam',category:'acrylic-foam',sides:2,manufacturer:BRANDS.find(b=>b.id===r.brand).name,grade:r.number,aliases:r.aliases??[],brandId:r.brand,record_type:'grade',legacyType:'acrylic-foam'})),
@@ -22,7 +24,8 @@ const rows=[...legacy,
   ...FOAM_ROWS.map(r=>({...r,family:'foam',category:foamType(r)})),
   ...NONWOVEN_ROWS.map(r=>({...r,family:'nonwoven',category:r.backingCategory,carrier:r.backing,manufacturer:r.brand,record_type:'grade',source:r.sourceUrl,thickness_mm:r.thicknessUm==null?[]:[r.thicknessUm/1000]})),
   ...FILM_ROWS.map(r=>({...r,family:'film',category:r.backing,carrier:r.backingDetail||r.backing,manufacturer:r.brand,record_type:r.kind,thickness_mm:r.thicknessUm==null?[]:[r.thicknessUm/1000]})),
-  ...THERMAL_ROWS
+  ...THERMAL_ROWS,
+  ...TRANSFER_ROWS
 ].map(r=>({...r,manufacturer:canonicalMaker(r.manufacturer)}))
 legacy.forEach(r=>{r.manufacturer=canonicalMaker(r.manufacturer)})
 let side=null, category='', materialFamily='', selected=[], reference=null
@@ -49,14 +52,14 @@ function clearResult(){legacyResult.replaceChildren();legacyResult.hidden=true;p
 const status=$('tf-selector-status'), suggestions=$('tf-grade-suggestions')
 const exactKey=s=>String(s??'').trim().toUpperCase()
 const looseKey=s=>exactKey(s).replace(/[\s\-‐‑–—]/g,'')
-const familyNames={foam:'Foam',film:'Film',nonwoven:'Nonwoven','thermal-conductive':'Thermally conductive','thermal-insulating':'Thermally insulating','thermal-spreading':'Heat spreading'}
+const familyNames={foam:'Foam',film:'Film',nonwoven:'Nonwoven',transfer:'Transfer','thermal-conductive':'Thermally conductive','thermal-insulating':'Thermally insulating','thermal-spreading':'Heat spreading'}
 const allBrands=[...new Set(rows.filter(r=>r.record_type==='grade').map(r=>r.manufacturer))].sort(cmp)
 brand.replaceChildren(el('option',{value:''},'All brands'),...allBrands.map(v=>el('option',{value:v},v)))
 brand.disabled=false;grade.disabled=false;materialSection.hidden=false
 const controls={
   family:{get:()=>family.value,clear:()=>{family.value=''},match:r=>r.family===family.value,label:'product type'},
   side:{get:()=>side,clear:()=>{side=null},match:r=>r.sides===side,label:'construction'},
-  material:{get:()=>category,clear:()=>{category='';materialFamily=''},match:r=>r.family===materialFamily&&r.category===category,label:'backing'},
+  material:{get:()=>category,clear:()=>{category='';materialFamily=''},match:r=>r.family===materialFamily&&r.category===category,label:'material / adhesive type'},
   brand:{get:()=>brand.value,clear:()=>{brand.value=''},match:r=>r.manufacturer===brand.value,label:'brand'}
 }
 const catalogueGrades=rows.filter(r=>r.record_type==='grade')
@@ -90,10 +93,13 @@ function changeFilter(which){
 function renderMaterials(){
   materialSection.hidden=false
   materials.replaceChildren()
+  const transfer=family.value==='transfer'
+  $('tf-material-label').textContent=transfer?'Adhesive type (optional)':'Backing / material type (optional)'
+  materials.setAttribute('aria-label',transfer?'Adhesive type':'Backing / material type')
   const groups=family.value?[family.value]:Object.keys(types)
   const options=groups.flatMap(f=>types[f].map(t=>({...t,f,count:catalogueGrades.filter(r=>r.family===f&&r.category===t.id).length}))).filter(t=>t.count>0)
   $('tf-new-notice').hidden=options.length>0
-  materials.append(el('button',{type:'button','data-type':'','aria-pressed':String(!category),onclick:()=>{category='';materialFamily='';changeFilter('material')}},el('strong',{},'All backings / material types')))
+  materials.append(el('button',{type:'button','data-type':'','aria-pressed':String(!category),onclick:()=>{category='';materialFamily='';changeFilter('material')}},el('strong',{},transfer?'All adhesive types':'All backings / material types')))
   for(const t of options){
     const count=catalogueGrades.filter(r=>r.family===t.f&&r.category===t.id&&(!side||r.sides===side)&&(!brand.value||r.manufacturer===brand.value)).length
     const b=el('button',{type:'button','data-type':t.id,'data-family':t.f,'aria-pressed':String(category===t.id&&materialFamily===t.f),onclick:()=>{
@@ -146,11 +152,11 @@ function compare(){
 const distance=r=>reference?.thickness_mm?.length&&r.thickness_mm?.length?Math.min(...reference.thickness_mm.flatMap(a=>r.thickness_mm.map(b=>Math.abs(a-b)))):Infinity
 function renderCatalogue(){
   const thermal=!!reference&&isThermal(reference)
-  const candidatePool=thermal?rows.filter(r=>r.family===reference.family):pool()
+  const candidatePool=thermal?rows.filter(r=>r.family===reference.family):reference?.family==='transfer'?rows.filter(r=>r.family==='transfer'&&(!['not-stated','acrylic-unspecified'].includes(reference.category)?r.category===reference.category:reference.category==='acrylic-unspecified'?['pure-acrylic','modified-acrylic','acrylic-unspecified'].includes(r.category):true)):pool()
   const candidates=candidatePool.filter(r=>!reference||(key(r)!==key(reference)&&(reference.family!=='nonwoven'||r.group===reference.group))).sort((a,b)=>thermal?(Number(b.category===reference.category)-Number(a.category===reference.category)||cmp(a.manufacturer,b.manufacturer)||cmp(a.grade,b.grade)):((distance(a)-distance(b))||cmp(a.manufacturer,b.manufacturer)||cmp(a.grade,b.grade)))
   count.textContent=thermal?candidates.length+' other products with the same thermal function · not ranked by conductivity':candidates.length+' other catalogue entries · '+candidates.filter(r=>r.record_type==='grade').length+' named products · '+candidates.filter(r=>r.record_type==='series').length+' product series'
   results.replaceChildren()
-  if(!candidates.length)results.append(el('p',{class:'tf-none'},'No other catalogue entries for this backing and construction.'))
+  if(!candidates.length)results.append(el('p',{class:'tf-none'},'No other catalogue entries for this product type and construction.'))
   else{
     const body=el('tbody',{},...candidates.map(r=>{
       const checked=selected.some(x=>key(x)===key(r))
