@@ -3075,22 +3075,6 @@
       "temperatureCheck": "Different application sections state different temperature ranges; verify TDS."
     },
     {
-      "brand": "Scapa",
-      "grade": "V706",
-      "backing": "PI",
-      "backingDetail": "Polyimide",
-      "sides": 1,
-      "application": "High-temperature masking / splicing",
-      "thicknessUm": 100,
-      "adhesive": "silicone",
-      "peelPublished": "5.25 N/25 mm",
-      "temperaturePublished": "-30°C to +200°C",
-      "sourceId": "scapa",
-      "kind": "grade",
-      "reviewStatus": "catalogue-draft",
-      "temperatureCheck": null
-    },
-    {
       "brand": "tesa",
       "grade": "51407",
       "backing": "PI",
