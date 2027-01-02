@@ -56,6 +56,8 @@ const css = `
   .tf-selector :is(select,input):disabled{background:#eef2f4;color:#64748b}
   .tf-selector .fc-categories{margin:0;gap:9px;grid-template-columns:repeat(4,minmax(0,1fr))}
   .tf-selector .fc-categories button{min-height:65px;font-size:15px;overflow-wrap:anywhere}
+  .tf-search-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  #tf-grade-matches:empty{display:none}
   .tf-selector-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   .tf-selector .tf-button:disabled{background:#dce5e9;color:#637481;cursor:default}
   .tf-selector :is(button,select,input):focus-visible{outline:3px solid #7dd3fc;outline-offset:2px}
@@ -156,14 +158,14 @@ const ld = {
 const option = (o) => `<option value="${o.id}">${esc(o.name)}</option>`
 const content = `    <p class="crumbs"><a href="/">Home</a> › Tape Finder</p>
     <h1>Find similar industrial tapes</h1>
-    <p class="meta">Choose your tape type, construction, brand and tape number. Compare published technical values and check manufacturer sources before changing products.</p>
+    <p class="meta">Start with any filter or enter a tape number directly. Compare published technical values and check manufacturer sources before changing products.</p>
     <div class="tf-routes"><button type="button" aria-pressed="true">A · Product type</button><button type="button" disabled>B · Application<small>Coming later</small></button></div>
     <section class="tf-selector" aria-label="Product type search">
-      <div><label for="tf-family">1. Product type</label><select id="tf-family"><option value="">Select product type</option><option value="foam">Foam tapes</option><option value="film">Film tapes</option><option value="nonwoven">Nonwoven tapes</option></select></div>
-      <div><div class="tf-step">2. Tape construction</div><div class="tf-sides" role="group" aria-label="Tape construction"><button type="button" data-side="1" aria-pressed="false">Single-sided</button><button type="button" data-side="2" aria-pressed="false">Double-sided</button></div></div>
-      <div id="tf-material-section" hidden><div class="tf-step">3. Choose backing material (optional)</div><div class="fc-categories" id="tf-materials" role="group" aria-label="Backing material"></div><p class="tf-source" id="tf-new-notice" hidden>No catalogue entries for this combination yet.</p></div>
-      <div class="tf-selector-fields"><div><label for="tf-select-brand">4. Brand</label><select id="tf-select-brand" disabled><option value="">Select brand</option></select></div><div><label for="tf-select-grade">5. Tape number</label><input type="text" id="tf-select-grade" list="tf-grade-suggestions" placeholder="Type tape number" autocomplete="off" autocapitalize="characters" spellcheck="false" disabled /><datalist id="tf-grade-suggestions"></datalist></div></div>
-      <p class="tf-source" id="tf-selector-status" role="status">Choose product type and construction to select a brand.</p><button type="button" class="tf-button" id="tf-search" disabled>Find similar tapes</button>
+      <div><label for="tf-family">Product type</label><select id="tf-family"><option value="">All product types</option><option value="foam">Foam tapes</option><option value="film">Film tapes</option><option value="nonwoven">Nonwoven tapes</option></select></div>
+      <div><div class="tf-step">Tape construction</div><div class="tf-sides" role="group" aria-label="Tape construction"><button type="button" data-side="1" aria-pressed="false">Single-sided</button><button type="button" data-side="2" aria-pressed="false">Double-sided</button></div></div>
+      <div id="tf-material-section"><div class="tf-step">Backing material (optional)</div><div class="fc-categories" id="tf-materials" role="group" aria-label="Backing material"></div><p class="tf-source" id="tf-new-notice" hidden>No catalogue entries for this combination yet.</p></div>
+      <div class="tf-selector-fields"><div><label for="tf-select-brand">Brand</label><select id="tf-select-brand"><option value="">All brands</option></select></div><div><label for="tf-select-grade">Tape number</label><input type="text" id="tf-select-grade" list="tf-grade-suggestions" placeholder="Type tape number" autocomplete="off" autocapitalize="characters" spellcheck="false" /><datalist id="tf-grade-suggestions"></datalist></div></div>
+      <p class="tf-source" id="tf-selector-status" role="status">Choose any filter, or type the tape number directly.</p><div id="tf-grade-matches" class="tf-near" aria-label="Matching tape numbers"></div><div class="tf-search-actions"><button type="button" class="tf-button" id="tf-search" disabled>Find similar tapes</button><button type="button" class="tf-link" id="tf-clear-filters">Clear all filters</button></div>
     </section>
     <form class="tf-form" id="tf-form" autocomplete="off" hidden>
       <div><label for="tf-brand">Brand</label><select id="tf-brand">${BRANDS.map(option).join('')}</select></div>
