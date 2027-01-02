@@ -12,22 +12,28 @@
   },
   "rows": [
     {
-      "brand": "3M / Solventum",
+      "brand": "Solventum",
       "grade": "9874",
       "backing": "PE",
       "backingDetail": "LDPE film",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
-      "adhesive": null,
+      "thicknessUm": 124,
+      "adhesive": "Acrylate",
       "peelPublished": null,
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical devices",
-      "source": "https://multimedia.3m.com/mws/media/792051O/3m-medical-materials-technologies.pdf?fn=9874#page=1",
+      "source": "https://assets.solventum.com/is/content/mmmspinco/9874-DC-Poly-Med-Tape-TISpdf",
       "aliases": [],
-      "dataNote": "Historical 3M TDS; verify current branding",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Former 3M medical grade; currently listed by Solventum.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf",
+        "adhesive": "https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf",
+        "dataNote": "https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf",
+        "brand": "https://www.solventum.com/en-gb/home/f/b00042713/"
+      }
     },
     {
       "brand": "Avery Dennison",
@@ -38,14 +44,17 @@
       "kind": "grade",
       "thicknessUm": 175,
       "adhesive": "Acrylic",
-      "peelPublished": null,
+      "peelPublished": "Steel: 13.5 N/25 mm liner side, 18.5 N/25 mm unwind side (TDS-03)",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical device mounting",
       "source": "https://medical.averydennison.com/en/home/product-selector/med-3044.html",
       "aliases": [],
       "dataNote": "Thickness calculated by adding published carrier and adhesive layers; excludes liner",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://medical.averydennison.com/en/home/product-selector/med-3044.html"
+      }
     },
     {
       "brand": "Avery Dennison",
@@ -56,14 +65,17 @@
       "kind": "grade",
       "thicknessUm": 160,
       "adhesive": "Acrylic",
-      "peelPublished": null,
+      "peelPublished": "Steel: 21.0 N/25 mm liner side, 26.5 N/25 mm unwind side (TDS-03)",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical device mounting",
       "source": "https://medical.averydennison.com/en/home/product-selector/med-6000.html",
       "aliases": [],
       "dataNote": "Thickness calculated by adding published carrier and adhesive layers; excludes liner",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://medical.averydennison.com/en/home/product-selector/med-6000.html"
+      }
     },
     {
       "brand": "Solventum",
@@ -108,7 +120,7 @@
       "backingDetail": "PE film",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
+      "thicknessUm": 160,
       "adhesive": "Acrylic",
       "peelPublished": null,
       "shearPublished": null,
@@ -117,7 +129,10 @@
       "source": "https://www.solventum.com/de-de/home/v/v100735274/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://multimedia.3m.com/mws/media/116393O/medical-dc-tapes-and-transfer-adhesives-selection-guide.pdf"
+      }
     },
     {
       "brand": "Solventum",
@@ -126,7 +141,7 @@
       "backingDetail": "PE film",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
+      "thicknessUm": 330,
       "adhesive": "Acrylic",
       "peelPublished": null,
       "shearPublished": null,
@@ -135,7 +150,10 @@
       "source": "https://www.solventum.com/en-gb/home/v/v100745162/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
+      }
     },
     {
       "brand": "Solventum",
@@ -152,8 +170,11 @@
       "application": "Medical devices",
       "source": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf",
       "aliases": [],
-      "dataNote": "Same construction values as 1509, lighter liner. Possibly a liner variant of 1509.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Same construction values as 1509 but a lighter liner. The manufacturer does not state that they are equivalent.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
+      }
     },
     {
       "brand": "3M",
@@ -164,14 +185,18 @@
       "kind": "grade",
       "thicknessUm": 130,
       "adhesive": "Silicone",
-      "peelPublished": null,
+      "peelPublished": "4.5 N/cm (reference value)",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": null,
       "source": "https://multimedia.3m.com/mws/media/1133658O/3m-thin-bonding-tape-selection-guide.pdf?fn=ISD-260-I.pdf",
       "aliases": [],
-      "dataNote": "Japan only, from the Japanese 3M selection guide. Not listed in the other Japanese catalogue I read (2062217O), so availability is open.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Listed in the Japanese 3M selection guide; availability to be confirmed.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://multimedia.3m.com/mws/media/1133658O/3m-thin-bonding-tape-selection-guide.pdf?fn=ISD-260-I.pdf",
+        "dataNote": "https://multimedia.3m.com/mws/media/1133658O/3m-thin-bonding-tape-selection-guide.pdf?fn=ISD-260-I.pdf"
+      }
     },
     {
       "brand": "CS Hyde",
@@ -188,8 +213,11 @@
       "application": null,
       "source": "https://cshyde.com/viewitems/kapton-polyimide-tape/double-sided-kapton-polyimide-w-silicone-adhesive",
       "aliases": [],
-      "dataNote": "Page says 1.7 mil adhesive on each side but 2.7 mil in total; these do not add up (1 + 2 x 1.7 = 4.4 mil). Thickness left empty.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Published layer thicknesses and published total do not add up, so the thickness is left empty.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://cshyde.com/viewitems/kapton-polyimide-tape/double-sided-kapton-polyimide-w-silicone-adhesive"
+      }
     },
     {
       "brand": "Kapton Tapes",
@@ -200,14 +228,18 @@
       "kind": "grade",
       "thicknessUm": 50,
       "adhesive": "Silicone",
-      "peelPublished": null,
+      "peelPublished": "5.5 N/25 mm",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−73 to +260 °C",
       "application": "Electronics",
       "source": "https://kapton-tapes.com/double-sided-kapton/",
       "aliases": [],
       "dataNote": "Specialist supplier; verify legal manufacturer",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://kapton-tapes.com/double-sided-kapton-tape/",
+        "temperaturePublished": "https://kapton-tapes.com/double-sided-kapton-tape/"
+      }
     },
     {
       "brand": "Kapton Tapes",
@@ -365,10 +397,10 @@
       "peelPublished": "5.25 N/25 mm",
       "shearPublished": null,
       "temperaturePublished": "−30 to +200 °C",
-      "application": null,
-      "source": "https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf",
+      "application": "Bonding and splicing on silicone substrates",
+      "source": "https://scapaindustrial.com/wp-content/uploads/2025/03/V706-technical-data-en.pdf",
       "aliases": [],
-      "dataNote": null,
+      "dataNote": "100 µm total tape thickness, excluding liner; 25 µm polyimide carrier.",
       "reviewStatus": "Preliminary catalogue record"
     },
     {
@@ -398,14 +430,17 @@
       "kind": "grade",
       "thicknessUm": 85,
       "adhesive": "Silicone",
-      "peelPublished": null,
+      "peelPublished": "6.90 / 2.10 N/25 mm (first / second face)",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "High-temperature bonding",
       "source": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=15",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf"
+      }
     },
     {
       "brand": "Teraoka",
@@ -416,14 +451,17 @@
       "kind": "grade",
       "thicknessUm": 85,
       "adhesive": "Silicone",
-      "peelPublished": null,
+      "peelPublished": "11.50 N/25 mm",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "High-temperature bonding",
       "source": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=15",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf"
+      }
     },
     {
       "brand": "Teraoka",
@@ -434,14 +472,17 @@
       "kind": "grade",
       "thicknessUm": 145,
       "adhesive": "Silicone",
-      "peelPublished": null,
+      "peelPublished": "11.03 N/25 mm",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "High-temperature bonding",
       "source": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=15",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf"
+      }
     },
     {
       "brand": "3F",
@@ -581,16 +622,21 @@
       "backingDetail": "PP film, transparent",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
+      "thicknessUm": 135,
       "adhesive": "Hot melt rubber",
-      "peelPublished": "about 1620 to 1670 N/m on stainless steel, ABS and PP, 180°, 72 h (reported as one range)",
+      "peelPublished": "180°, 72 h: steel 1670 N/m, ABS 1640 N/m, PP 1620 N/m",
       "shearPublished": "400 min minimum, 1 in², 1000 g, foil",
       "temperaturePublished": "Short: 60 °C; Long: 55 °C",
       "application": "Splicing, temporary fixing of evaporator plates",
       "source": "https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT%20Y3241/FT-Y3241-TDS-ADPT.pdf",
       "aliases": [],
-      "dataNote": "Regional sources give different thicknesses (135 and 145 µm). Confirm applicable grade and region.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "North American TDS: 135 µm excluding liner. Regional product page: 145 µm; confirm applicable regional specification.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT%20Y3241/FT-Y3241-TDS-ADPT.pdf",
+        "peelPublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT%20Y3241/FT-Y3241-TDS-ADPT.pdf",
+        "dataNote": "https://tapes.averydennison.com/content/dam/averydennison/pt/na/en/Literature/Product%20Information/FT%20Y3241/FT-Y3241-TDS-ADPT.pdf"
+      }
     },
     {
       "brand": "Eurocel",
@@ -783,12 +829,15 @@
       "adhesive": "Acrylic",
       "peelPublished": "22 N/25 mm steel, 90°, 24h",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−40 to +120 °C",
       "application": "Assembly",
       "source": "https://www.gergonne.com/content/uploads/2025/10/DE_01_2413X0X_22_EN.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "temperaturePublished": "https://www.gergonne.com/content/uploads/2025/10/EN_01_2413X0X_22_EN.pdf"
+      }
     },
     {
       "brand": "Lohmann",
@@ -907,9 +956,9 @@
       "kind": "grade",
       "thicknessUm": 215,
       "adhesive": "Modified solvent acrylic",
-      "peelPublished": null,
+      "peelPublished": "28 N/25 mm after 24 h",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−40 to +120 °C",
       "application": "Mounting",
       "source": "https://www.orafol.com/en/europe/products/orabond-1194",
       "aliases": [
@@ -919,7 +968,11 @@
         }
       ],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
+        "temperaturePublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf"
+      }
     },
     {
       "brand": "ORAFOL",
@@ -928,16 +981,21 @@
       "backingDetail": "PP film",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
+      "thicknessUm": 108,
       "adhesive": "Rubber",
-      "peelPublished": null,
+      "peelPublished": "4.57 lb/in after 24 h",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−20 to +70 °C",
       "application": "Mounting",
       "source": "https://www.orafol.com/en/europe/products/orabond-1436",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://www.orafol.com/en/americas/products/orabond-1436",
+        "peelPublished": "https://www.orafol.com/en/americas/products/orabond-1436",
+        "temperaturePublished": "https://www.orafol.com/en/americas/products/orabond-1436"
+      }
     },
     {
       "brand": "ORAFOL",
@@ -964,16 +1022,21 @@
       "backingDetail": "PP film",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
+      "thicknessUm": 76,
       "adhesive": "Rubber",
-      "peelPublished": null,
+      "peelPublished": "2.74 lb/in after 24 h",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−20 to +70 °C",
       "application": "Mounting",
       "source": "https://www.orafol.com/en/europe/products/orabond-1446",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://www.orafol.com/products/americas/en/technical-data-sheet/orabond-1446-id777-technical-data-sheet-americas-en.pdf",
+        "peelPublished": "https://www.orafol.com/products/americas/en/technical-data-sheet/orabond-1446-id777-technical-data-sheet-americas-en.pdf",
+        "temperaturePublished": "https://www.orafol.com/products/americas/en/technical-data-sheet/orabond-1446-id777-technical-data-sheet-americas-en.pdf"
+      }
     },
     {
       "brand": "ORAFOL",
@@ -1004,12 +1067,15 @@
       "adhesive": "Rubber",
       "peelPublished": null,
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−40 to +70 °C",
       "application": "Mounting",
       "source": "https://www.orafol.com/en/europe/products/orabond-1453",
       "aliases": [],
       "dataNote": "Peel values differ (54 versus 30 N/25 mm after 24 h).",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "temperaturePublished": "https://www.orafol.com/products/europe/en/technical-data-sheet/orabond-1453-id1211-technical-data-sheet-europe-en.pdf"
+      }
     },
     {
       "brand": "Scapa",
@@ -1020,14 +1086,18 @@
       "kind": "grade",
       "thicknessUm": 100,
       "adhesive": "Synthetic rubber hot melt",
-      "peelPublished": null,
+      "peelPublished": "12 to 12.5 N/25 mm",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−10 to +50 °C; Short: 65 °C",
       "application": "General fixing",
       "source": "https://scapaindustrial.com/product/808-general-purpose-polypropylene-double-sided-tape-white-0-1mm/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf",
+        "temperaturePublished": "https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf"
+      }
     },
     {
       "brand": "Scapa",
@@ -1056,14 +1126,18 @@
       "kind": "grade",
       "thicknessUm": 200,
       "adhesive": "Acrylic",
-      "peelPublished": null,
+      "peelPublished": "11 N/cm steel initial; 13 N/cm after 14 days",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "110°C short / 60°C long",
       "application": "Cold-environment mounting",
       "source": "https://www.tesa.com/en-sg/files/download/11247811%2C2%2Cmedium-11247811.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://www.tesa.com/en-sg/files/download/11247811%2C2%2Cmedium-11247811.pdf",
+        "temperaturePublished": "https://www.tesa.com/en-sg/files/download/11247811%2C2%2Cmedium-11247811.pdf"
+      }
     },
     {
       "brand": "tesa",
@@ -1206,8 +1280,11 @@
       "application": null,
       "source": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape",
       "aliases": [],
-      "dataNote": "Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Total thickness is not published.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape"
+      }
     },
     {
       "brand": "CS Hyde",
@@ -1224,8 +1301,11 @@
       "application": null,
       "source": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape",
       "aliases": [],
-      "dataNote": "Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Total thickness is not published.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape"
+      }
     },
     {
       "brand": "CS Hyde",
@@ -1242,8 +1322,11 @@
       "application": null,
       "source": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape",
       "aliases": [],
-      "dataNote": "Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Total thickness is not published.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape"
+      }
     },
     {
       "brand": "CS Hyde",
@@ -1260,8 +1343,11 @@
       "application": null,
       "source": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape",
       "aliases": [],
-      "dataNote": "Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Total thickness is not published.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape"
+      }
     },
     {
       "brand": "CS Hyde",
@@ -1278,8 +1364,11 @@
       "application": null,
       "source": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape",
       "aliases": [],
-      "dataNote": "Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Total thickness is not published.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape"
+      }
     },
     {
       "brand": "CS Hyde",
@@ -1296,8 +1385,11 @@
       "application": null,
       "source": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape",
       "aliases": [],
-      "dataNote": "Resolves the baseline family entry into a grade. Total thickness is not published. Widths are not counted.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Total thickness is not published.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://cshyde.com/viewitems/s-ptfe-teflon-products-ptfe-teflon-tapes-4/egories-tapes-with-adhesive-double-sided-ptfe-tape"
+      }
     },
     {
       "brand": "Avery Dennison",
@@ -1308,14 +1400,17 @@
       "kind": "grade",
       "thicknessUm": 118,
       "adhesive": "Acrylic",
-      "peelPublished": null,
+      "peelPublished": ">35.6 N/25 mm both sides on steel, 90° (TDS-04)",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical devices",
       "source": "https://medical.averydennison.com/en/home/product-selector/med-3046.html",
       "aliases": [],
       "dataNote": "Thickness calculated from published layers",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://medical.averydennison.com/en/home/product-selector/med-3046.html"
+      }
     },
     {
       "brand": "Avery Dennison",
@@ -1326,14 +1421,17 @@
       "kind": "grade",
       "thicknessUm": null,
       "adhesive": "Silicone / acrylic",
-      "peelPublished": null,
+      "peelPublished": "Silicone side 1.51 N/25 mm on polycarbonate; acrylic side 10.85 N/25 mm (substrate not stated)",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical devices",
       "source": "https://medical.averydennison.com/en/home/product-selector/med-6001SI.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://medical.averydennison.com/en/home/product-selector/med-6001SI.html"
+      }
     },
     {
       "brand": "Avery Dennison",
@@ -1344,14 +1442,17 @@
       "kind": "grade",
       "thicknessUm": null,
       "adhesive": "Silicone / acrylic",
-      "peelPublished": null,
+      "peelPublished": "Acrylic side 8.0 N/25 mm on steel",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical devices",
       "source": "https://medical.averydennison.com/en/home/product-selector/med-6500si.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://medical.averydennison.com/en/home/product-selector/med-6500si.html"
+      }
     },
     {
       "brand": "Avery Dennison",
@@ -1416,14 +1517,17 @@
       "kind": "grade",
       "thicknessUm": null,
       "adhesive": "Silicone / acrylic",
-      "peelPublished": null,
+      "peelPublished": "Silicone side 2.42 N/25 mm on polycarbonate; acrylic side 8 N/25 mm on steel",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical devices",
-      "source": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-6513si.pdf#page=1",
+      "source": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-6513SI.pdf",
       "aliases": [],
       "dataNote": "Technical data sheet specifies 40 µm PU carrier; total tape thickness is not stated.",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-6513SI.pdf"
+      }
     },
     {
       "brand": "Gergonne",
@@ -1468,16 +1572,21 @@
       "backingDetail": "PU film",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
+      "thicknessUm": 150,
       "adhesive": "Silicone / acrylic",
-      "peelPublished": null,
+      "peelPublished": "180°: silicone side 0.52 N/cm on LDPE; acrylate side 1.99 N/cm on steel",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical devices",
       "source": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2477a-tis-ms-psa-enpdf#page=1",
       "aliases": [],
-      "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Approx. 150 µm calculated from published adhesive and carrier layers; not a published total.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2477a-tis-ms-psa-enpdf#page=1",
+        "dataNote": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2477a-tis-ms-psa-enpdf#page=1",
+        "peelPublished": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2477a-tis-ms-psa-enpdf#page=1"
+      }
     },
     {
       "brand": "Solventum",
@@ -1486,16 +1595,21 @@
       "backingDetail": "PU film",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
+      "thicknessUm": 150,
       "adhesive": "Silicone / acrylic",
-      "peelPublished": null,
+      "peelPublished": "180°: silicone side 1.09 N/cm on LDPE; acrylate side 3.38 N/cm on steel",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Medical devices",
       "source": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2487-technical-info-sheet-ms-mt-enpdf#page=1",
       "aliases": [],
-      "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Approx. 150 µm calculated from published adhesive and carrier layers; not a published total.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2487-technical-info-sheet-ms-mt-enpdf#page=1",
+        "dataNote": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2487-technical-info-sheet-ms-mt-enpdf#page=1",
+        "peelPublished": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2487-technical-info-sheet-ms-mt-enpdf#page=1"
+      }
     },
     {
       "brand": "3M",
@@ -1632,14 +1746,17 @@
       "kind": "grade",
       "thicknessUm": 150,
       "adhesive": "Natural rubber",
-      "peelPublished": null,
+      "peelPublished": "55 oz/in on steel",
       "shearPublished": null,
       "temperaturePublished": null,
       "application": "Mounting / splicing",
       "source": "https://www.itape.com/product/597/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://www.itape.com/wp-content/uploads/brochures/en/double-coated_brochure.pdf"
+      }
     },
     {
       "brand": "IPG",
@@ -1758,14 +1875,18 @@
       "kind": "grade",
       "thicknessUm": 240,
       "adhesive": "Acrylic",
-      "peelPublished": null,
+      "peelPublished": "30 N/25 mm on steel",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−30 to +70 °C",
       "application": "Mounting / splicing",
       "source": "https://scapaindustrial.com/product/4403-medium-soft-ms1-acrylic-adhesive-upvc-double-sided-tape-translucent-0-24mm/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://scapaindustrial.com/products/product-details/GenerateTDS/4403/EN",
+        "temperaturePublished": "https://scapaindustrial.com/products/product-details/GenerateTDS/4403/EN"
+      }
     },
     {
       "brand": "Scapa",
@@ -1794,14 +1915,17 @@
       "kind": "grade",
       "thicknessUm": 210,
       "adhesive": "Acrylic",
-      "peelPublished": null,
+      "peelPublished": "32.5 N/25 mm",
       "shearPublished": null,
       "temperaturePublished": "−40 to +70°C",
       "application": "Mounting",
       "source": "https://scapaindustrial.com/product/d100-upvc-double-sided-adhesive-tape/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf"
+      }
     },
     {
       "brand": "Scapa",
@@ -1810,16 +1934,21 @@
       "backingDetail": "uPVC film",
       "sides": 2,
       "kind": "grade",
-      "thicknessUm": null,
+      "thicknessUm": 216,
       "adhesive": "Acrylic",
-      "peelPublished": null,
+      "peelPublished": "136 oz/in on steel",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "−40 to +93 °C",
       "application": "Mounting",
       "source": "https://scapaindustrial.com/product/s301-double-coated-pressure-sensitive-adhesive-tape-upvc-high-tack-high-peel-acrylic/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "thicknessUm": "https://www.scapaindustrial.com/products/product-details/GenerateTDS/S301/EN",
+        "peelPublished": "https://www.scapaindustrial.com/products/product-details/GenerateTDS/S301/EN",
+        "temperaturePublished": "https://www.scapaindustrial.com/products/product-details/GenerateTDS/S301/EN"
+      }
     },
     {
       "brand": "Scapa",
@@ -1854,8 +1983,11 @@
       "application": "Mounting decorative and promotional material, splicing paper/film/foil; also bag sealing",
       "source": "https://www.tesa.com/en-us/files/download/11253870,2,medium-11253870.pdf",
       "aliases": [],
-      "dataNote": "Held for review in the baseline. Published uses include mounting and splicing, like 51903, so I recommend including both or neither. The tesa double-sided folder says 110 µm and 70/40 °C.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "The tesa double-sided folder gives 110 µm and 70/40 °C.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://www.tesa.com/en-us/files/download/11253870,2,medium-11253870.pdf"
+      }
     },
     {
       "brand": "tesa",
@@ -1870,10 +2002,13 @@
       "shearPublished": null,
       "temperaturePublished": "70°C short / 60°C long",
       "application": "Mirror mounting",
-      "source": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=5",
+      "source": "https://www.tesa.com/en/files/download/11714064,1,medium-11714064.pdf",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "source": "https://www.tesa.com/en/files/download/11714064,1,medium-11714064.pdf"
+      }
     },
     {
       "brand": "tesa",
@@ -1902,14 +2037,18 @@
       "kind": "grade",
       "thicknessUm": 86,
       "adhesive": "Differential acrylic",
-      "peelPublished": null,
+      "peelPublished": "Steel: 3.0 / 4.6 N/cm (differential)",
       "shearPublished": null,
-      "temperaturePublished": null,
+      "temperaturePublished": "70°C short / 60°C long",
       "application": "Mounting / splicing",
       "source": "https://www.tesa.com/en-us/industry/tesa-51903.html",
       "aliases": [],
       "dataNote": "Also used for bag closure; included because manufacturer explicitly lists industrial splicing and mounting.",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
+        "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
+      }
     },
     {
       "brand": "tesa",
@@ -1944,8 +2083,11 @@
       "application": "Flexo plate mounting",
       "source": "https://www.tesa.com/en/industry/tesa-52320.html",
       "aliases": [],
-      "dataNote": "Family listing confirms backing and adhesive; exact thickness to verify.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": null,
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+      }
     },
     {
       "brand": "tesa",
@@ -1962,8 +2104,11 @@
       "application": "Flexo plate mounting",
       "source": "https://www.tesa.com/en/industry/tesa-52320.html",
       "aliases": [],
-      "dataNote": "Family listing confirms backing and adhesive; exact thickness to verify.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": null,
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+      }
     },
     {
       "brand": "tesa",
@@ -1973,7 +2118,7 @@
       "sides": 2,
       "kind": "grade",
       "thicknessUm": 200,
-      "adhesive": "Rubber",
+      "adhesive": "Natural rubber",
       "peelPublished": null,
       "shearPublished": null,
       "temperaturePublished": null,
@@ -1981,7 +2126,10 @@
       "source": "https://www.tesa.com/en/industry/tesa-52320.html",
       "aliases": [],
       "dataNote": "Verify exact variant data before comparison",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "adhesive": "https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+      }
     },
     {
       "brand": "tesa",
@@ -1998,8 +2146,11 @@
       "application": "Flexo plate mounting",
       "source": "https://www.tesa.com/en/industry/tesa-52320.html",
       "aliases": [],
-      "dataNote": "Family listing confirms backing and adhesive; exact thickness to verify.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": null,
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://www.tesa.com/en-us/files/download/135475,17,tesaprint-plate-mounting-with-incompressible-tapes.pdf"
+      }
     },
     {
       "brand": "tesa",
@@ -2092,14 +2243,20 @@
       "kind": "grade",
       "thicknessUm": 87,
       "adhesive": "Rubber",
-      "peelPublished": null,
-      "shearPublished": null,
-      "temperaturePublished": null,
+      "peelPublished": "180°, 24 h: steel 970 N/m, polycarbonate 900 N/m, painted steel 819 N/m, PP 660 N/m",
+      "shearPublished": ">600 min, 1 in², 1000 g, steel, room temperature",
+      "temperaturePublished": "−40 to +105 °C",
       "application": null,
       "source": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-306a-double-coated-tape.html",
       "aliases": [],
-      "dataNote": "Page title and body differ (FM/FT); FT designation confirmed in EPDM guide. Thickness rounded from 86.5 µm.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Manufacturer TDS gives 86.5 µm excluding liner; catalogue thickness rounded to 87 µm.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/TDS-FT-306A-AD.pdf",
+        "temperaturePublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/TDS-FT-306A-AD.pdf",
+        "shearPublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/TDS-FT-306A-AD.pdf",
+        "dataNote": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/TDS-FT-306A-AD.pdf"
+      }
     },
     {
       "brand": "Avery Dennison",
@@ -2110,14 +2267,19 @@
       "kind": "grade",
       "thicknessUm": 200,
       "adhesive": "Modified solvent acrylic",
-      "peelPublished": "1750 N/m stainless steel, 180 degrees, 72 h",
-      "shearPublished": null,
-      "temperaturePublished": "Long: 120 °C",
+      "peelPublished": "180°, 72 h, 300 mm/min, room temperature: steel 1750 N/m, ABS 1700 N/m, PP 1550 N/m",
+      "shearPublished": "2000 min, 1 in², 1000 g, room temperature",
+      "temperaturePublished": "Long: 120 °C; Short: 155 °C",
       "application": null,
       "source": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-B2391-datasheet.pdf",
       "aliases": [],
       "dataNote": "Adhesive plus carrier thickness, excludes liner.",
-      "reviewStatus": "Preliminary catalogue record"
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "peelPublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-B2391-datasheet.pdf",
+        "temperaturePublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-B2391-datasheet.pdf",
+        "shearPublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-B2391-datasheet.pdf"
+      }
     },
     {
       "brand": "Avery Dennison",
@@ -2127,15 +2289,23 @@
       "sides": 2,
       "kind": "grade",
       "thicknessUm": 145,
-      "adhesive": "Rubber",
-      "peelPublished": null,
-      "shearPublished": null,
-      "temperaturePublished": null,
-      "application": null,
+      "adhesive": "Synthetic rubber",
+      "peelPublished": "180°, 24 h: steel 2050 N/m, painted steel 1720 N/m, PP 1400 N/m",
+      "shearPublished": ">1000 min, 1 in², 1000 g, steel, room temperature",
+      "temperaturePublished": "−40 to +80 °C",
+      "application": "Evaporator mounting",
       "source": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf",
       "aliases": [],
-      "dataNote": "Evaporator mounting; thickness corroborated by white goods catalogue.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": null,
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "adhesive": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf",
+        "peelPublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf",
+        "temperaturePublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf",
+        "shearPublished": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf",
+        "application": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf",
+        "dataNote": "https://tapes.averydennison.com/content/dam/averydennison/pt/products/tds/FT-7420-datasheet.pdf"
+      }
     },
     {
       "brand": "3M",
@@ -2152,8 +2322,11 @@
       "application": null,
       "source": "https://multimedia.3m.com/mws/media/2366041O/3M-Double-Coated-Tape-476.pdf?pif=002398",
       "aliases": [],
-      "dataNote": "Verify substrate and current market availability before publication.",
-      "reviewStatus": "Preliminary catalogue record"
+      "dataNote": "Peel substrate not named in TDS; current market availability not verified.",
+      "reviewStatus": "Preliminary catalogue record",
+      "fieldSources": {
+        "dataNote": "https://multimedia.3m.com/mws/media/2366041O/3M-Double-Coated-Tape-476.pdf?pif=002398"
+      }
     }
   ]
 }
