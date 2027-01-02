@@ -16,12 +16,11 @@
       "sourceUrl": "https://www.tesa.com/de-de/industrie/tesafix-4959.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -38,12 +37,11 @@
       "sourceUrl": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=6",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -60,12 +58,11 @@
       "sourceUrl": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf#page=6",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -82,12 +79,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-4987.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -104,12 +100,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51571.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -126,12 +121,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51570.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -148,12 +142,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-52210.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/11883775,3,tesa-converter-assortment-2025-final-online.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/11883775,3,tesa-converter-assortment-2025-final-online.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -170,12 +163,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-52215.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/11883775,3,tesa-converter-assortment-2025-final-online.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/11883775,3,tesa-converter-assortment-2025-final-online.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -192,7 +184,6 @@
       "sourceUrl": "https://www.nitto.com/kr/ko/others/products/file/datasheet/NJ_No.5000ND_EN.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
@@ -212,11 +203,13 @@
       "application": null,
       "sourceUrl": "https://www.nitto.com/tw/en/others/products/group/file/datasheet/NJ_No.5000NS_EN.pdf#page=1",
       "aliases": [
-        "5000NSWH (double liner)",
+        {
+          "grade": "5000NSWH",
+          "note": "double liner"
+        },
         "5000NSU"
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.nitto.com/jp/ja/others/products/file/datasheet/NJ_No.5000NS_JA.pdf"
       },
@@ -237,7 +230,6 @@
       "sourceUrl": "https://www-origin.nitto.com/eu/en/products/double/077/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf",
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
@@ -259,7 +251,6 @@
       "sourceUrl": "https://www-origin.nitto.com/eu/en/products/double/077/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.nitto.com/kr/ko/products/double/"
       },
@@ -280,7 +271,6 @@
       "sourceUrl": "https://www.nitto.com/eu/de/others/faq/products/documents/file/Double_Sided_Tape_en.pdf#page=14",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -298,7 +288,6 @@
       "sourceUrl": "https://www.nitto.com/eu/de/others/faq/products/documents/file/Double_Sided_Tape_en.pdf#page=14",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "adhesive": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
@@ -319,7 +308,6 @@
       "sourceUrl": "https://www.nitto.com/eu/de/others/faq/products/documents/file/Double_Sided_Tape_en.pdf#page=14",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "adhesive": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
@@ -340,7 +328,6 @@
       "sourceUrl": "https://www.nitto.com/sea/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf#page=14",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -358,7 +345,6 @@
       "sourceUrl": "https://www-origin.nitto.com/eu/en/products/double/079/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -376,7 +362,6 @@
       "sourceUrl": "https://www.nitto.com/eu/en/products/double/094/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.nitto.com/kr/ko/products/double/"
       },
@@ -397,7 +382,6 @@
       "sourceUrl": "https://www.nitto.com/eu/en/products/double/094/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.nitto.com/kr/ko/products/double/"
       },
@@ -418,7 +402,6 @@
       "sourceUrl": "https://form.nitto.com/eu/en/products/double/133/index.jsp",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -436,7 +419,6 @@
       "sourceUrl": "https://form.nitto.com/eu/en/products/double/146/index.jsp",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -454,7 +436,6 @@
       "sourceUrl": "https://form.nitto.com/tw/en/products/double/027/index.jsp",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "adhesive": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf",
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
@@ -476,7 +457,6 @@
       "sourceUrl": "https://multimedia.3m.com/mws/media/1037766O/double-coated-tape-ct6348-data-sheet.pdf?fn=Double-Coated-Tape-CT6348_R2.pdf#page=1",
       "aliases": [],
       "dataNote": "TDS gives adhesive thickness 90 µm; total tape thickness not explicit.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -493,10 +473,12 @@
       "application": null,
       "sourceUrl": "https://www.3m.com/3M/el_GR/p/d/v000081919/",
       "aliases": [
-        "9448AB (black color variant)"
+        {
+          "grade": "9448AB",
+          "note": "black color variant"
+        }
       ],
-      "dataNote": "Grouped color variant with 9448A, shared manufacturer TDS.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "9448AB is the black version; consult the manufacturer for variant-specific data.",
       "fieldSources": {
         "temperaturePublished": "https://multimedia.3m.com/mws/media/1910039O/3m-thin-bonding-brochure-en.pdf"
       },
@@ -517,7 +499,6 @@
       "sourceUrl": "https://www.3m.com/3M/en_XW/p/d/b40070507/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "temperaturePublished": "https://multimedia.3m.com/mws/media/1910039O/3m-thin-bonding-brochure-en.pdf"
       },
@@ -538,7 +519,6 @@
       "sourceUrl": "https://multimedia.3m.com/mws/media/228664O/9080-double-coated-tape-high-performance-non-woven.pdf?fn=9080.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -555,8 +535,7 @@
       "application": null,
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7701-double-coated-tape.html",
       "aliases": [],
-      "dataNote": "Body vs construction thickness discrepancy: 150 vs 160 µm; resolve.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Body vs construction thickness discrepancy: 150 vs 160 µm. Values differ between published sources.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -574,7 +553,6 @@
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7508-double-coated-tape.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -591,10 +569,12 @@
       "application": null,
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7700-double-coated-tape.html",
       "aliases": [
-        "FT 7700WN (check if liner-only variant)"
+        {
+          "grade": "FT 7700WN",
+          "note": "check if liner-only variant"
+        }
       ],
-      "dataNote": "Body vs construction thickness discrepancy: 120 vs 130 µm; resolve.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Body vs construction thickness discrepancy: 120 vs 130 µm. Values differ between published sources.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -612,7 +592,6 @@
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-9220-double-coated-tape.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -630,7 +609,6 @@
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-239-double-coated-tape.html",
       "aliases": [],
       "dataNote": "245 µm includes 85 µm liner.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -648,7 +626,6 @@
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7770-x-double-coated-tape.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -666,7 +643,6 @@
       "sourceUrl": "https://www.scapaindustrial.com/docs/default-source/industrialdocuments/productsliterature/scapa-double-sided-products-guide-en.pdf?sfvrsn=50847cd7_4#page=5",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -684,7 +660,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1354n",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -707,7 +682,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1486",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -730,7 +704,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1459",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -753,7 +726,6 @@
       "sourceUrl": "https://www.orafol.com/products/europe/en/technical-data-sheet/orabond-13164-9272-technical-data-sheet-europe-en.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -771,7 +743,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-ad18216",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "temperaturePublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf"
@@ -793,7 +764,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1359",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -816,7 +786,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1358",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -839,7 +808,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1348",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -862,7 +830,6 @@
       "sourceUrl": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=9",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -880,8 +847,7 @@
       "sourceUrl": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=9",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "harness"
     },
     {
@@ -898,7 +864,6 @@
       "sourceUrl": "https://www.gergonne.com/content/uploads/2025/10/EN_01_3950X0X_22_EN.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -916,7 +881,6 @@
       "sourceUrl": "https://www.gergonne.com/content/uploads/2025/10/EN_01_3957X1X-36_EN.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -934,7 +898,6 @@
       "sourceUrl": "https://www.gergonne.com/content/uploads/2025/10/EN_01_3956X0X_22_EN.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -952,7 +915,6 @@
       "sourceUrl": "https://www.gergonne.com/content/uploads/2025/10/EN_01_2958X1X_11_EN.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -970,7 +932,6 @@
       "sourceUrl": "https://www.gerband.de/produkte/produktarten/doppelseitiges-klebeband/gerband-952/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -988,7 +949,6 @@
       "sourceUrl": "https://www.gerband.de/produkte/produktarten/doppelseitiges-klebeband/gerband-947/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -1006,8 +966,7 @@
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1023,11 +982,13 @@
       "application": null,
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [
-        "775BT (thick liner)"
+        {
+          "grade": "775BT",
+          "note": "thick liner"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1043,11 +1004,13 @@
       "application": null,
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [
-        "777 black (color option)"
+        {
+          "grade": "777 black",
+          "note": "color option"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1063,9 +1026,8 @@
       "application": null,
       "sourceUrl": "https://www.teraokatape.co.jp/english/products/catalog/pdf/Adhesive%20Tapes%20for%20Electrical%20Insulation%20and%20Electronic%20Equipment%202016.pdf#page=7",
       "aliases": [],
-      "dataNote": "Manufacturer electrical tape catalogue; confirm current availability and test conditions.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer electrical tape catalogue; current availability is not confirmed and test conditions.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1081,9 +1043,8 @@
       "application": null,
       "sourceUrl": "https://www.teraokatape.co.jp/english/products/catalog/pdf/Adhesive%20Tapes%20for%20Electrical%20Insulation%20and%20Electronic%20Equipment%202016.pdf#page=7",
       "aliases": [],
-      "dataNote": "Manufacturer electrical tape catalogue; confirm current availability and test conditions.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer electrical tape catalogue; current availability is not confirmed and test conditions.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1099,9 +1060,8 @@
       "application": null,
       "sourceUrl": "https://www.teraokatape.co.jp/english/products/catalog/pdf/Adhesive%20Tapes%20for%20Electrical%20Insulation%20and%20Electronic%20Equipment%202016.pdf#page=7",
       "aliases": [],
-      "dataNote": "Manufacturer electrical tape catalogue; confirm current availability and test conditions.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer electrical tape catalogue; current availability is not confirmed and test conditions.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1117,12 +1077,11 @@
       "application": null,
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [],
-      "dataNote": "Current catalogue gives 24.50 N/25 mm; earlier value differed.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Current catalogue gives 24.50 N/25 mm; older catalogue value differed.",
       "fieldSources": {
         "peelPublished": "https://www.teraokatape.co.jp/products/7570/"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1138,9 +1097,8 @@
       "application": "Removable",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1156,9 +1114,8 @@
       "application": "Removable; verify distinction from 8800CH",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1174,9 +1131,8 @@
       "application": "Removable",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1192,9 +1148,8 @@
       "application": "One adhesive face removable",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1210,9 +1165,8 @@
       "application": "General purpose",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1228,9 +1182,8 @@
       "application": "General purpose",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1246,9 +1199,8 @@
       "application": "General purpose",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1264,9 +1216,8 @@
       "application": "Shock resistance",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1282,9 +1233,8 @@
       "application": "Shock resistance",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1300,9 +1250,8 @@
       "application": "Shock resistance, black",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1318,9 +1267,8 @@
       "application": "Low polarity material",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1336,9 +1284,8 @@
       "application": "Low polarity material",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1354,9 +1301,8 @@
       "application": "Removable, low VOC",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1372,9 +1318,8 @@
       "application": "Low VOC, black",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1390,9 +1335,8 @@
       "application": "Low VOC, solvent free",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1408,9 +1352,8 @@
       "application": "Flame retardant",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1426,9 +1369,8 @@
       "application": "Heat resistance",
       "sourceUrl": "https://www.dic-global.com/ap/products/adhesive_tapes/contents/product_material.html",
       "aliases": [],
-      "dataNote": "Manufacturer carrier table. Verify TDS and regional variants.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer carrier table; regional specifications may differ.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1445,12 +1387,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-4962.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1467,8 +1408,7 @@
       "sourceUrl": "https://www.tesa.com/en-gb/industry/tesa-51575.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1485,12 +1425,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-4914.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1507,8 +1446,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51576.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1525,8 +1463,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51014.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1543,8 +1480,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-68646.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1561,12 +1497,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-68645.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1583,8 +1518,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-68614a.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1601,12 +1535,11 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-68644.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/50135%2C10%2Ctesa-double-sided-tape-folder.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1623,8 +1556,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60996.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1641,8 +1573,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-8854.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1659,14 +1590,13 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60999-pv4.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
       "brand": "tesa",
       "grade": "88642",
-      "backing": "nonwoven",
+      "backing": "Nonwoven (tissue)",
       "sides": 2,
       "thicknessUm": 120,
       "adhesive": "tackified acrylic",
@@ -1674,21 +1604,20 @@
       "shearPublished": null,
       "temperaturePublished": "160 °C short / 70 °C long",
       "application": null,
-      "sourceUrl": "https://www.tesa.com/en/industry/tesa-51014.html",
+      "sourceUrl": "https://www.tesa.com/en/files/download/11187436,3,medium-11187436.pdf",
       "aliases": [],
-      "dataNote": "Manufacturer related-product comparison table; individual TDS pending.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Peel adhesion and temperature values are from the individual technical data sheet.",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/11187436,3,medium-11187436.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/11187436,3,medium-11187436.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
       "brand": "tesa",
       "grade": "88644",
-      "backing": "nonwoven",
+      "backing": "Nonwoven (tissue)",
       "sides": 2,
       "thicknessUm": 160,
       "adhesive": "tackified acrylic",
@@ -1696,15 +1625,14 @@
       "shearPublished": null,
       "temperaturePublished": "160 °C short / 80 °C long",
       "application": null,
-      "sourceUrl": "https://www.tesa.com/en/industry/tesa-51014.html",
+      "sourceUrl": "https://www.tesa.com/en/files/download/11187726,4,medium-11187726.pdf",
       "aliases": [],
-      "dataNote": "Manufacturer related-product comparison table; individual TDS pending.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Peel adhesion and temperature values are from the individual technical data sheet.",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en/files/download/11187726,4,medium-11187726.pdf",
         "temperaturePublished": "https://www.tesa.com/en/files/download/11187726,4,medium-11187726.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1721,7 +1649,6 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51618.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en-us/files/download/930483,10,wireharness-solutions-binder.pdf",
         "temperaturePublished": "https://www.tesa.com/en-us/files/download/930483,10,wireharness-solutions-binder.pdf"
@@ -1742,10 +1669,12 @@
       "application": "Automotive wire harness bundling and noise damping",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51616.html",
       "aliases": [
-        "51616 ID (identifier)"
+        {
+          "grade": "51616 ID",
+          "note": "identifier"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.tesa.com/en-us/files/download/930483,10,wireharness-solutions-binder.pdf",
         "temperaturePublished": "https://www.tesa.com/en-us/files/download/930483,10,wireharness-solutions-binder.pdf"
@@ -1767,7 +1696,6 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51608.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "temperaturePublished": "https://www.tesa.com/en-in/files/download/1151597,0,tesa-wire-harnessing-solutions.pdf"
       },
@@ -1788,7 +1716,6 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51616-pv2.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -1806,7 +1733,6 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51619.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "temperaturePublished": "https://www.tesa.com/en-in/files/download/1151597,0,tesa-wire-harnessing-solutions.pdf"
       },
@@ -1826,10 +1752,12 @@
       "application": "Automotive wire harness bundling and noise damping",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51623.html",
       "aliases": [
-        "51623 AT01 (automatic application; check construction)"
+        {
+          "grade": "51623 AT01",
+          "note": "automatic application; check construction"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -1847,7 +1775,6 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51638-pv0vn.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -1865,8 +1792,7 @@
       "sourceUrl": "https://www-origin.nitto.com/sea/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf#page=13",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1883,13 +1809,12 @@
       "sourceUrl": "https://form.nitto.com/jp/ja/products/double/011/index.jsp",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf",
         "adhesive": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf",
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1906,12 +1831,11 @@
       "sourceUrl": "https://www-origin.nitto.com/jp/ja/products/double/039/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "adhesive": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf",
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -1927,8 +1851,7 @@
       "application": null,
       "sourceUrl": "https://www.3m.com/3M/en_US/p/d/b40070502/",
       "aliases": [],
-      "dataNote": "Product page states 5 mil; SKU title states 4 mil; verify TDS.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Product page states 5 mil; SKU title states 4 mil. Published thickness figures differ.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -1945,8 +1868,7 @@
       "application": null,
       "sourceUrl": "https://www.3m.com/3M/en_US/p/d/b5005094008/",
       "aliases": [],
-      "dataNote": "Grey variant; verify relation to 9080 and current TDS.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Grey variant; relationship to 9080 is not confirmed.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -1963,8 +1885,7 @@
       "application": null,
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7512-double-coated-tape.html",
       "aliases": [],
-      "dataNote": "Grade-specific carrier confirmed independently from FT 7512L; thickness conflicts 120/130 µm, FT 7512L stays on hold.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Grade-specific carrier confirmed independently from FT 7512L; thickness conflicts 120/130 µm, the other grade has not been included.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -1981,8 +1902,7 @@
       "application": null,
       "sourceUrl": "https://tapes.averydennison.com/na/en/home/product-selector/ft-7515-l-double-coated-tape.html",
       "aliases": [],
-      "dataNote": "North American grade-specific page confirms tissue; check EU FT 7515 title and regional thickness.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "North American grade-specific page confirms tissue; regional designation and thickness may differ.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -1999,10 +1919,12 @@
       "application": "Foam, felt and textile lamination",
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7770-double-coated-tape.html",
       "aliases": [
-        "FT 7772 (same carrier and coatings, different liner; FM 7772 page heading)"
+        {
+          "grade": "FT 7772",
+          "note": "same carrier and coatings, different liner; FM 7772 page heading"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -2019,8 +1941,7 @@
       "application": null,
       "sourceUrl": "https://tapes.averydennison.com/eu/en/home/product-selector/ft-7773-double-coated-tape.html",
       "aliases": [],
-      "dataNote": "Page heading FM 7773 but title and body FT 7773; confirm exact code.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Page heading FM 7773 but title and body FT 7773; product heading differs.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -2038,7 +1959,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "B",
       "soundDampingClass": "C",
       "fieldSources": {
@@ -2061,7 +1981,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "B",
       "soundDampingClass": "C",
       "fieldSources": {
@@ -2084,7 +2003,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "B",
       "soundDampingClass": "C",
       "fieldSources": {
@@ -2107,7 +2025,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "B",
       "soundDampingClass": "C",
       "fieldSources": {
@@ -2130,7 +2047,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "B",
       "soundDampingClass": "C",
       "fieldSources": {
@@ -2153,7 +2069,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "A",
       "soundDampingClass": "C",
       "fieldSources": {
@@ -2176,7 +2091,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "B",
       "soundDampingClass": "C",
       "fieldSources": {
@@ -2199,7 +2113,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "B",
       "soundDampingClass": "C",
       "fieldSources": {
@@ -2222,7 +2135,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "D",
       "soundDampingClass": "D",
       "fieldSources": {
@@ -2245,7 +2157,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "D",
       "soundDampingClass": "D",
       "fieldSources": {
@@ -2268,7 +2179,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "D",
       "soundDampingClass": "D",
       "fieldSources": {
@@ -2291,7 +2201,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "D",
       "soundDampingClass": "D",
       "fieldSources": {
@@ -2314,7 +2223,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "abrasionClass": "D",
       "soundDampingClass": "D",
       "fieldSources": {
@@ -2336,8 +2244,7 @@
       "application": null,
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8570/",
       "aliases": [],
-      "dataNote": "Listed on another manufacturer regional table, absent from current selected table; confirm current availability.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Listed on another manufacturer regional table, absent from current selected table; current availability is not confirmed.",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -2355,7 +2262,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en/wire-harness-tape/coroplast-8550-rt/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf"
       },
@@ -2376,7 +2282,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en-us/wire-harness-tape/coroplast-856-slx/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf"
       },
@@ -2397,7 +2302,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en-us/wire-harness-tape/coroplast-856-slx/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://images.nuernbergmesse.de/files/46905186-f342-07a1-7b81-3ebc949dbc37.pdf"
       },
@@ -2418,7 +2322,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en-cn/wire-harness-tape/coroplast-8856-slx/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -2436,7 +2339,6 @@
       "sourceUrl": "https://www.coroplast-tape.com/en-cn/wire-harness-tape/coroplast-8856-slx/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -2454,7 +2356,6 @@
       "sourceUrl": "https://certoplast.com/en/products/fleece-tapes/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://certoplast.com/en/?p=3943",
         "adhesive": "https://certoplast.com/en/?p=3943",
@@ -2477,7 +2378,6 @@
       "sourceUrl": "https://certoplast.com/en/produkt/certoplast-533/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -2495,7 +2395,6 @@
       "sourceUrl": "https://certoplast.com/en/produkt/certoplast-535/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -2513,7 +2412,6 @@
       "sourceUrl": "https://certoplast.com/en/produkt/certoplast-538/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "harness"
     },
@@ -2531,14 +2429,13 @@
       "sourceUrl": "https://certoplast.com/en/products/fleece-tapes/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://certoplast.com/en/?p=3936",
         "adhesive": "https://certoplast.com/en/?p=3936",
         "temperaturePublished": "https://certoplast.com/en/?p=3936",
         "backing": "https://certoplast.com/en/?p=3936"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "harness"
     },
     {
@@ -2555,7 +2452,6 @@
       "sourceUrl": "https://scapaindustrial.com/product/3514-non-woven-polyester-adhesive-tape-for-sound-attenuation-0-42mm-thickness/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "temperaturePublished": "https://scapaindustrial.com/product/3514-non-woven-polyester-adhesive-tape-for-sound-attenuation-0-42mm-thickness/"
       },
@@ -2576,8 +2472,7 @@
       "sourceUrl": "https://www.sekisui.co.jp/search/detail-3151.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -2594,8 +2489,7 @@
       "sourceUrl": "https://biz.maxell.com/en/sliontec_tapes/list_double_coated_tapes.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -2612,8 +2506,7 @@
       "sourceUrl": "https://biz.maxell.com/en/sliontec_tapes/list_double_coated_tapes.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -2630,8 +2523,7 @@
       "sourceUrl": "https://biz.maxell.com/en/sliontec_tapes/list_double_coated_tapes.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -2648,8 +2540,7 @@
       "sourceUrl": "https://biz.maxell.com/en/sliontec_tapes/list_double_coated_tapes.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -2666,8 +2557,7 @@
       "sourceUrl": "https://biz.maxell.com/en/sliontec_tapes/list_double_coated_tapes.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -2684,8 +2574,7 @@
       "sourceUrl": "https://biz.maxell.com/en/sliontec_tapes/list_double_coated_tapes.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -2702,8 +2591,7 @@
       "sourceUrl": "https://biz.maxell.com/en/sliontec_tapes/list_double_coated_tapes.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -2719,8 +2607,7 @@
       "application": "Splicing, mounting, laminating",
       "sourceUrl": "https://www.shurtape.com/product/dt-200/",
       "aliases": [],
-      "dataNote": "Older brochure lists 4.5 mil and max service 300°F; verify current TDS",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Older brochure lists 4.5 mil and max service 300°F; current specification may differ",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -2737,8 +2624,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://assets.solventum.com/is/content/mmmspinco/1533L-S-TanRayonNonwovenTISpdf#page=1",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
@@ -2760,12 +2646,11 @@
       "aliases": [
         "9907T"
       ],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -2781,12 +2666,11 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://www.solventum.com/en-us/home/v/v100719003/",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -2802,8 +2686,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://assets.solventum.com/is/content/mmmspinco/msd-medtech-sc-nw-extd-wear-adhesive-tape-4578-tis-en-gblpdf#page=1",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
@@ -2823,8 +2706,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://www.solventum.com/en-ca/home/medical/medical-technologies-oem/medical-wearables/skin-contact-layer/",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
@@ -2844,8 +2726,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://assets.solventum.com/is/content/mmmspinco/medical-silicone-tape-2476a-tis-ms-mt-enpdf#page=1",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "backingCategory": "PET",
       "group": "medical"
     },
@@ -2862,12 +2743,11 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://www.solventum.com/en-us/home/v/v000213486/",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -2883,8 +2763,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://www.solventum.com/en-us/home/v/v000089024/",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
@@ -2904,8 +2783,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://www.solventum.com/en-gb/home/v/v000178465/",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
@@ -2925,12 +2803,11 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://www.solventum.com/en-us/home/v/v100809334/",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group, not with industrial harness tape.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -2946,8 +2823,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/en/home/product-selector/med-5769a.html",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "backingCategory": "PE",
       "group": "medical"
     },
@@ -2964,8 +2840,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-5705a.pdf#page=1",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "backingCategory": "PE",
       "group": "medical"
     },
@@ -2982,9 +2857,8 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-5322p.pdf#page=1",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -3000,9 +2874,8 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/en/home/product-selector/med-5707.html",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -3018,8 +2891,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/en/home/product-selector/med-5741.html",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "backingCategory": "PET",
       "group": "medical"
     },
@@ -3036,9 +2908,8 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/en/home/product-selector/med-5701u.html",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -3054,8 +2925,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-5719p.pdf#page=1",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "backingCategory": "PET",
       "group": "medical"
     },
@@ -3072,8 +2942,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/en/home/product-selector/med-4750U.html",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "backingCategory": "Rayon",
       "group": "medical"
     },
@@ -3090,8 +2959,7 @@
       "application": "Medical device converting / skin contact",
       "sourceUrl": "https://medical.averydennison.com/en/home/product-selector/med-5740.html",
       "aliases": [],
-      "dataNote": "Medical grade; compare only within appropriate use group.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Medical tape; compare only within the intended medical use.",
       "backingCategory": "PU",
       "group": "medical"
     },
@@ -3109,8 +2977,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60975.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3127,8 +2994,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-51914.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3145,8 +3011,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-68618.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3163,8 +3028,7 @@
       "sourceUrl": "https://www.tesa.com/en/files/download/9880237%2C3%2Ctesa-68616-en-us.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3181,8 +3045,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-88656.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3199,8 +3062,7 @@
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60916.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3216,8 +3078,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60260.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3234,8 +3095,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60262.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3252,8 +3112,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60267.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3270,8 +3129,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60272.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3288,8 +3146,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60295.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3306,8 +3163,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60264.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3324,8 +3180,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60388.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3342,8 +3197,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60386.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3360,8 +3214,7 @@
       "application": "Electrical grounding and EMI shielding",
       "sourceUrl": "https://www.tesa.com/en/industry/tesa-60382.html",
       "aliases": [],
-      "dataNote": "Require electrical conductivity data (in-plane and through-thickness) before matching.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Electrical conductivity values are not stated; compare only after checking conductivity requirements.",
       "backingCategory": "Conductive",
       "group": "conductive"
     },
@@ -3379,8 +3232,7 @@
       "sourceUrl": "https://www.nitto.com/eu/en/products/double/155/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3397,8 +3249,7 @@
       "sourceUrl": "https://www-origin.nitto.com/eu/en/products/double/249/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3415,8 +3266,7 @@
       "sourceUrl": "https://form.nitto.com/eu/en/products/double/131/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3432,11 +3282,13 @@
       "application": "Industrial web splicing",
       "sourceUrl": "https://www.nitto.com/eu/en/products/double/141/",
       "aliases": [
-        "R9410 (verify variant)"
+        {
+          "grade": "R9410",
+          "note": "verify variant"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3453,8 +3305,7 @@
       "sourceUrl": "https://form.nitto.com/eu/en/products/double/132/index.jsp",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3471,11 +3322,10 @@
       "sourceUrl": "https://www-origin.nitto.com/eu/en/products/double/080/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.nitto.com/kr/ko/products/double/"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3492,11 +3342,10 @@
       "sourceUrl": "https://www.nitto.com/us/en/others/products/file/datasheet/NJ_No.5000E_EN.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3513,11 +3362,10 @@
       "sourceUrl": "https://www.nitto.com/jp/en/others/products/group/file/datasheet/NJ_No.516_EN.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3533,14 +3381,16 @@
       "application": null,
       "sourceUrl": "https://www-origin.nitto.com/us/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf#page=4",
       "aliases": [
-        "512(M) (regional designation; check construction)"
+        {
+          "grade": "512(M)",
+          "note": "regional designation; check construction"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3557,12 +3407,11 @@
       "sourceUrl": "https://www-origin.nitto.com/us/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf#page=4",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf",
         "peelPublished": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3579,8 +3428,7 @@
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3596,13 +3444,21 @@
       "application": null,
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [
-        "751A (brown liner)",
-        "751B (white liner)",
-        "7511 (single-roll packaging)"
+        {
+          "grade": "751A",
+          "note": "brown liner"
+        },
+        {
+          "grade": "751B",
+          "note": "white liner"
+        },
+        {
+          "grade": "7511",
+          "note": "single-roll packaging"
+        }
       ],
       "dataNote": "Catalogue gives different peel values for 751A (7.38) and 751B (9.00 N/25mm); both kept as named variants within one record.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3619,8 +3475,7 @@
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3637,8 +3492,7 @@
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3655,8 +3509,7 @@
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3673,8 +3526,7 @@
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3694,8 +3546,7 @@
         "778BN"
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3712,8 +3563,7 @@
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/04/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3729,14 +3579,16 @@
       "application": "Removable mounting",
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf#page=11",
       "aliases": [
-        "7221 (same listed thickness/adhesive; verify grade distinction)"
+        {
+          "grade": "7221",
+          "note": "same listed thickness/adhesive; verify grade distinction"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -3753,7 +3605,6 @@
       "sourceUrl": "https://www.teraokatape.co.jp/english/wp-content/uploads/2025/05/Teraoka-Seisakusyo-adhesive-tape-product-catalogue202504.pdf#page=19",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "industrial"
     },
@@ -3771,7 +3622,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1466",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -3794,7 +3644,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1469",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -3817,7 +3666,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1399",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -3840,7 +3688,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1455",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -3858,7 +3705,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/rsm",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "temperaturePublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf"
@@ -3880,7 +3726,6 @@
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1301",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -3902,8 +3747,7 @@
       "application": null,
       "sourceUrl": "https://www.orafol.com/en/europe/products/orabond-1348tm",
       "aliases": [],
-      "dataNote": "Different published peel from 1348; check construction/liner relationship.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Different published peel from 1348; construction or liner relationship not confirmed.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -3921,7 +3765,6 @@
       "sourceUrl": "https://www.orafol.com/ja/japan/products/orabond-1346",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "thicknessUm": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
         "peelPublished": "https://www.orafol.com/Produkte/Brosch%C3%BCren/EN/ATS_SAP2001199_Industrial_Tapes_EN_web.pdf",
@@ -3944,7 +3787,6 @@
       "sourceUrl": "https://www.gerband.de/produkte/produktarten/doppelseitiges-klebeband/gerband-986/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -3962,7 +3804,6 @@
       "sourceUrl": "https://www.lohmann-tapes.com/files/0/1/0/23602.pdf#page=6",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -3980,7 +3821,6 @@
       "sourceUrl": "https://www.lohmann-tapes.com/files_db/1710510708_9123__34.pdf#page=2",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -3998,7 +3838,6 @@
       "sourceUrl": "https://advancetapes.com/wp-content/uploads/2023/09/AT350-ATI.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4016,8 +3855,7 @@
       "sourceUrl": "https://www.lintec.co.jp/products/tape/industry/nonwovens/single.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4033,11 +3871,13 @@
       "application": "Nameplate or component mounting",
       "sourceUrl": "https://www.lintec.co.jp/products/tape/industry/nonwovens/single.html",
       "aliases": [
-        "TL-202S (double liner)"
+        {
+          "grade": "TL-202S",
+          "note": "double liner"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4053,11 +3893,13 @@
       "application": "Nameplate or component mounting",
       "sourceUrl": "https://www.lintec.co.jp/products/tape/industry/nonwovens/single.html",
       "aliases": [
-        "TL-250S (double liner)"
+        {
+          "grade": "TL-250S",
+          "note": "double liner"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4074,8 +3916,7 @@
       "sourceUrl": "https://www.lintec.co.jp/products/tape/industry/nonwovens/single.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4091,9 +3932,8 @@
       "application": null,
       "sourceUrl": "https://kgk-tape.co.jp/english/products/page11",
       "aliases": [],
-      "dataNote": "Check regional availability; some grades made to order.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Regional availability may vary; some grades are made to order.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4110,8 +3950,7 @@
       "sourceUrl": "https://kgk-tape.co.jp/english/products/page11",
       "aliases": [],
       "dataNote": "Catalogue standard grade.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4127,9 +3966,8 @@
       "application": null,
       "sourceUrl": "https://kgk-tape.co.jp/english/products/page11",
       "aliases": [],
-      "dataNote": "Check regional availability; some grades made to order.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Regional availability may vary; some grades are made to order.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4145,9 +3983,8 @@
       "application": null,
       "sourceUrl": "https://kgk-tape.co.jp/english/products/page11",
       "aliases": [],
-      "dataNote": "Check regional availability; some grades made to order.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Regional availability may vary; some grades are made to order.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4163,9 +4000,8 @@
       "application": null,
       "sourceUrl": "https://kgk-tape.co.jp/english/products/page11",
       "aliases": [],
-      "dataNote": "Check regional availability; some grades made to order.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Regional availability may vary; some grades are made to order.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4181,9 +4017,8 @@
       "application": null,
       "sourceUrl": "https://kgk-tape.co.jp/english/products/page11",
       "aliases": [],
-      "dataNote": "Check regional availability; some grades made to order.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Regional availability may vary; some grades are made to order.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4199,10 +4034,12 @@
       "application": null,
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [
-        "W120 (kraft liner; check if variant only)"
+        {
+          "grade": "W120",
+          "note": "kraft liner; check if variant only"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4220,7 +4057,6 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4238,7 +4074,6 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4256,7 +4091,6 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4274,7 +4108,6 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4292,7 +4125,6 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4310,7 +4142,6 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4328,8 +4159,7 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -4346,8 +4176,7 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4364,8 +4193,7 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4382,8 +4210,7 @@
       "sourceUrl": "https://www.protape1.com/eng/product/read?no=16",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4400,7 +4227,6 @@
       "sourceUrl": "https://www.crown.com.cn/Product_2/103.html",
       "aliases": [],
       "dataNote": "Thickness tolerance ±5 µm.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4418,7 +4244,6 @@
       "sourceUrl": "https://www.crown.com.cn/Product_2/103.html",
       "aliases": [],
       "dataNote": "Thickness tolerance ±5 µm.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4436,7 +4261,6 @@
       "sourceUrl": "https://www.crown.com.cn/Product_2/103.html",
       "aliases": [],
       "dataNote": "Thickness tolerance ±5 µm.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4453,8 +4277,7 @@
       "application": "Automotive foam bonding",
       "sourceUrl": "https://www.crown.com.cn/Product_2/108.html",
       "aliases": [],
-      "dataNote": "Thickness range 130–160 µm; individual variant specification pending.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Thickness range 130–160 µm; individual variant thickness is not stated.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4472,7 +4295,6 @@
       "sourceUrl": "https://www.crown.com.cn/Product_2/108.html",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4490,7 +4312,6 @@
       "sourceUrl": "https://www.crown.com.cn/Product_2/94.html",
       "aliases": [],
       "dataNote": "English descriptor translates Chinese catalogue grade suffix 绣花.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4508,7 +4329,6 @@
       "sourceUrl": "https://www.crown.com.cn/Product_2/94.html",
       "aliases": [],
       "dataNote": "English descriptor translates Chinese catalogue grade suffix 绣花.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4526,7 +4346,6 @@
       "sourceUrl": "https://www.achem.com.tw/en/dl/file/mJKdfIONhbuYHmvC#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4543,8 +4362,7 @@
       "application": null,
       "sourceUrl": "https://www.achem.com.tw/en/dl/file/mJKdfIONhbuYHmvC#page=11",
       "aliases": [],
-      "dataNote": "Catalogue lists same grade twice, 90 µm 0.8 kg/25mm and 85 µm 0.7; hold single thickness.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Catalogue lists same grade twice, 90 µm 0.8 kg/25mm and 85 µm 0.7; no single thickness can be confirmed.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4562,7 +4380,6 @@
       "sourceUrl": "https://www.achem.com.tw/en/dl/file/mJKdfIONhbuYHmvC#page=11",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4579,9 +4396,8 @@
       "application": "UL-certified bonding",
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm",
       "aliases": [],
-      "dataNote": "Manufacturer table includes merged cells; grade-specific TDS pending.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer table includes merged cells; individual grade data are not stated.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4597,8 +4413,7 @@
       "application": "Foam lamination",
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm",
       "aliases": [],
-      "dataNote": "Manufacturer table includes merged cells; grade-specific TDS pending.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Manufacturer table includes merged cells; individual grade data are not stated.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4615,9 +4430,8 @@
       "application": "General bonding",
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm",
       "aliases": [],
-      "dataNote": "Manufacturer table includes merged cells; grade-specific TDS pending.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer table includes merged cells; individual grade data are not stated.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4633,8 +4447,7 @@
       "application": "Light shielding",
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm",
       "aliases": [],
-      "dataNote": "Manufacturer table includes merged cells; grade-specific TDS pending.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Manufacturer table includes merged cells; individual grade data are not stated.",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4651,9 +4464,8 @@
       "application": "Porous surfaces/light shielding",
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/132.htm",
       "aliases": [],
-      "dataNote": "Manufacturer table includes merged cells; grade-specific TDS pending.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "dataNote": "Manufacturer table includes merged cells; individual grade data are not stated.",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4670,7 +4482,6 @@
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/162.htm",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4688,7 +4499,6 @@
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/90.htm",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4705,10 +4515,12 @@
       "application": "Flame-retardant bonding",
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/90.htm",
       "aliases": [
-        "W242B (verify variant)"
+        {
+          "grade": "W242B",
+          "note": "verify variant"
+        }
       ],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4726,7 +4538,6 @@
       "sourceUrl": "https://en.vhimark.com.tw/products_detail/90.htm",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "Tissue",
       "group": "industrial"
     },
@@ -4744,8 +4555,7 @@
       "sourceUrl": "https://www.3m.co.kr/3M/ko_KR/p/dc/v101473071/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4762,7 +4572,6 @@
       "sourceUrl": "https://multimedia.3m.com/mws/media/2365559O/3m-double-coated-splicing-tape-9738.pdf?fn=3M-Double-Coated-Splicing-Tape-9738.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://multimedia.3m.com/mws/media/489359O/3m-tm-double-coated-tapes-9737-9737r-9738-9738r.pdf",
         "temperaturePublished": "https://multimedia.3m.com/mws/media/489359O/3m-tm-double-coated-tapes-9737-9737r-9738-9738r.pdf"
@@ -4784,8 +4593,7 @@
       "sourceUrl": "https://www.3m.com/3M/en_XW/p/d/v101610002/",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "industrial"
     },
     {
@@ -4801,12 +4609,11 @@
       "application": "Medical device converting",
       "sourceUrl": "https://www.solventum.com/en-ie/home/v/v000176405/",
       "aliases": [],
-      "dataNote": "Sources report 300 and 330 µm; check regional specification.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
+      "dataNote": "Sources report 300 and 330 µm; regional specification may differ.",
       "fieldSources": {
         "thicknessUm": "https://assets.solventum.com/is/content/mmmspinco/product-selection-guide-cmyk-ms-mt-en-uspdf"
       },
-      "backingCategory": "Other",
+      "backingCategory": "Tissue",
       "group": "medical"
     },
     {
@@ -4823,7 +4630,6 @@
       "sourceUrl": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-5720p.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "medical"
     },
@@ -4841,7 +4647,6 @@
       "sourceUrl": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-5762a.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "medical"
     },
@@ -4859,7 +4664,6 @@
       "sourceUrl": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med_5744.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PET",
       "group": "medical"
     },
@@ -4877,7 +4681,6 @@
       "sourceUrl": "https://medical.averydennison.com/content/dam/medical/medicalproducts/TDS/tds_med-5743.pdf#page=1",
       "aliases": [],
       "dataNote": null,
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "backingCategory": "PU",
       "group": "medical"
     },
@@ -4900,7 +4703,7 @@
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -4916,14 +4719,17 @@
       "group": "industrial",
       "sourceUrl": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf",
       "aliases": [
-        "EW-514DB (black)"
+        {
+          "grade": "EW-514DB",
+          "note": "black"
+        }
       ],
       "confidence": "published",
       "dataNote": "EW-514DB is the black version. Nitto regional web pages show 0.14 mm; both catalogues give 0.28 mm.",
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -4944,7 +4750,7 @@
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -4965,7 +4771,7 @@
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -4986,7 +4792,7 @@
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5003,11 +4809,11 @@
       "sourceUrl": "https://form.nitto.com/eu/en/others/faq/products/documents/file/Double_Sided_Tape_en.pdf",
       "aliases": [],
       "confidence": "published",
-      "dataNote": "VR-5300 and VR-5300H are not added: carrier per grade is not clear.",
+      "dataNote": null,
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5028,7 +4834,7 @@
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5050,7 +4856,7 @@
         "adhesive",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5072,7 +4878,7 @@
         "adhesive",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5094,7 +4900,7 @@
         "adhesive",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5116,7 +4922,7 @@
         "adhesive",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5138,7 +4944,7 @@
         "adhesive",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5160,7 +4966,7 @@
         "adhesive",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5182,7 +4988,7 @@
         "adhesive",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5199,12 +5005,12 @@
       "sourceUrl": "https://www.nitto.com/kr/ko/products/double/",
       "aliases": [],
       "confidence": "published",
-      "dataNote": "Splicing. On hold in checkpoint 03; two regional pages list it with nonwoven carrier. Regional page gives the force without unit basis, substrate or angle.",
+      "dataNote": "Splicing. Two regional manufacturer pages list a nonwoven carrier. Regional page gives the force without unit basis, substrate or angle.",
       "missing": [
         "adhesive",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5227,7 +5033,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Nitto",
@@ -5250,7 +5056,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Teraoka",
@@ -5267,11 +5073,11 @@
       "sourceUrl": "https://www.teraokatape.co.jp/wp-content/uploads/2025/09/%E7%B2%98%E7%9D%80%E3%83%86%E3%83%BC%E3%83%97%E7%B7%8F%E5%90%88%E3%82%AB%E3%82%BF%E3%83%AD%E3%82%B0202508.pdf",
       "aliases": [],
       "confidence": "published",
-      "dataNote": "On hold in checkpoint 03; the August 2025 catalogue lists the full row.",
+      "dataNote": "Source: August 2025 manufacturer catalogue.",
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Teraoka",
@@ -5294,7 +5100,7 @@
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -5313,7 +5119,7 @@
       "confidence": "published",
       "dataNote": "The other Japanese guide gives 7.5, measured at 90°.",
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -5332,7 +5138,7 @@
       "confidence": "published",
       "dataNote": "Japan. Low VOC.",
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -5351,7 +5157,7 @@
       "confidence": "published",
       "dataNote": "Japan.",
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -5370,7 +5176,7 @@
       "confidence": "published",
       "dataNote": "Listed as LVC99015 in Japan. Peel from https://multimedia.3m.com/mws/media/2062217O/thin-bonding-tapes-catalog.pdf",
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -5391,7 +5197,7 @@
       "missing": [
         "peelPublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -5412,7 +5218,7 @@
       "missing": [
         "peelPublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -5434,7 +5240,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -5455,7 +5261,7 @@
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5474,7 +5280,7 @@
       "confidence": "published",
       "dataNote": null,
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5493,7 +5299,7 @@
       "confidence": "published",
       "dataNote": "On hold in checkpoint 03; only found in the double-sided folder.",
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5515,7 +5321,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5534,7 +5340,7 @@
       "confidence": "published",
       "dataNote": null,
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5553,7 +5359,7 @@
       "confidence": "published",
       "dataNote": null,
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5575,7 +5381,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5594,7 +5400,7 @@
       "confidence": "published",
       "dataNote": null,
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5613,7 +5419,7 @@
       "confidence": "published",
       "dataNote": null,
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5632,7 +5438,7 @@
       "confidence": "published",
       "dataNote": null,
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5651,7 +5457,7 @@
       "confidence": "published",
       "dataNote": null,
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5670,7 +5476,7 @@
       "confidence": "published",
       "dataNote": null,
       "missing": [],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "tesa",
@@ -5974,7 +5780,10 @@
       "group": "industrial",
       "sourceUrl": "https://label.averydennison.com/content/dam/averydennison/lpm-responsive/asia-pacific/en-sa/documents/products/select-solutions/select-solutions-portfolio/po/sthasia/po-select-solutions-tapes-core-south-asia-2021.pdf",
       "aliases": [
-        "FT 7500L (printed liner)"
+        {
+          "grade": "FT 7500L",
+          "note": "printed liner"
+        }
       ],
       "confidence": "published",
       "dataNote": "India.",
@@ -5999,7 +5808,10 @@
       "group": "industrial",
       "sourceUrl": "https://label.averydennison.com/content/dam/averydennison/lpm-responsive/asia-pacific/en-sa/documents/products/select-solutions/select-solutions-portfolio/po/sthasia/po-select-solutions-tapes-core-south-asia-2021.pdf",
       "aliases": [
-        "FT 7505L (printed liner)"
+        {
+          "grade": "FT 7505L",
+          "note": "printed liner"
+        }
       ],
       "confidence": "published",
       "dataNote": "India.",
@@ -6147,7 +5959,7 @@
       "missing": [
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Coroplast",
@@ -6263,7 +6075,7 @@
       "missing": [
         "peelPublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Scapa",
@@ -6285,7 +6097,7 @@
         "adhesive",
         "peelPublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Scapa",
@@ -6307,7 +6119,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Scapa",
@@ -6329,7 +6141,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Scapa",
@@ -6350,7 +6162,7 @@
       "missing": [
         "peelPublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Scapa",
@@ -6371,7 +6183,7 @@
       "missing": [
         "peelPublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Lohmann",
@@ -6393,7 +6205,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "Lohmann",
@@ -6593,7 +6405,7 @@
         "peelPublished",
         "temperaturePublished"
       ],
-      "backingCategory": "Other"
+      "backingCategory": "Tissue"
     },
     {
       "brand": "3M",
@@ -6609,7 +6421,6 @@
       "sourceUrl": "https://multimedia.3m.com/mws/media/489359O/3m-tm-double-coated-tapes-9737-9737r-9738-9738r.pdf",
       "aliases": [],
       "dataNote": "Red variant of 9738 with lower published peel.",
-      "reviewStatus": "carrier confirmed; full technical review pending",
       "fieldSources": {
         "peelPublished": "https://multimedia.3m.com/mws/media/489359O/3m-tm-double-coated-tapes-9737-9737r-9738-9738r.pdf",
         "temperaturePublished": "https://multimedia.3m.com/mws/media/489359O/3m-tm-double-coated-tapes-9737-9737r-9738-9738r.pdf"
