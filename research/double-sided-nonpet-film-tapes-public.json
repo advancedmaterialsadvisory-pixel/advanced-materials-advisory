@@ -397,10 +397,10 @@
       "peelPublished": "5.25 N/25 mm",
       "shearPublished": null,
       "temperaturePublished": "−30 to +200 °C",
-      "application": null,
-      "source": "https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf",
+      "application": "Bonding and splicing on silicone substrates",
+      "source": "https://scapaindustrial.com/wp-content/uploads/2025/03/V706-technical-data-en.pdf",
       "aliases": [],
-      "dataNote": null,
+      "dataNote": "100 µm total tape thickness, excluding liner; 25 µm polyimide carrier.",
       "reviewStatus": "Preliminary catalogue record"
     },
     {
