@@ -228,12 +228,10 @@ export default function App() {
           <div>
             <p className="ama-eyebrow">Free comparison tool</p>
             <h2>Find an alternative to your tape.</h2>
+            <p className="ama-finder-count"><strong>{Number(import.meta.env.VITE_TAPE_COUNT).toLocaleString("en-US")} tapes</strong> in our database.</p>
             <p>Search by tape type, manufacturer or product number. Compare published technical values, check the differences and open the manufacturer sources. Start with a product you already use.</p>
             <div className="ama-actions">
               <Button href="/tape-finder/" variant="bright">Open Tape Finder</Button>
-              <a className="ama-light-link" href="/tape-finder/?brand=3m&tape=4941">Try 3M 4941 →</a>
-              <a className="ama-light-link" href="/tape-finder/?type=pet-film&amp;brand=tesa&amp;tape=4965">Try tesa 4965 →</a>
-              <a className="ama-light-link" href="/tape-finder/?foam=pe">Browse PE foam tapes →</a>
             </div>
           </div>
           <div className="ama-finder-snapshot">
