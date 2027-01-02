@@ -1,0 +1,15 @@
+brand,grade,reason,source
+3M,98010LVC,Scrim-reinforced: separate category.,https://multimedia.3m.com/mws/media/1868856O/3m-thin-bonding-selection-guide-en.pdf
+3M,927 thickness,"Guide prints 0.058 mm, the 927 data sheet 0.05 mm. Your 50 is kept.",
+3M,Y9417,Adhesive type not stated.,
+tesa,66007 / 66013 / 66022 / 75007 / 75013,PET scrim inside: separate category.,"https://www.tesa.com/en/files/download/12371890,1,medium-12288716.pdf"
+Nitto,LUCIACS CS986 (13 numbers),"Optically clear, 0.025 to 0.25 mm, but the page does not assign a thickness to each number.",https://form.nitto.com/jp/en/products/optical/structure011/index.jsp
+Nitto,FB-ML80,"Heat-activated, not pressure-sensitive: exclude.",
+ATP,S-7705 HS 63w,Heat-activated: exclude.,
+Saint-Gobain,"prolink 1000 r, prolink 2000 r, translink 50 r, 65 rx10, 130 r","On the current ""unsupported"" page, but without thickness in the list.",https://www.tapesolutions.saint-gobain.com/en-gb/products/adhesive-tapes/unsupported
+Saint-Gobain,unilink 5150 hs,"Listed under ""unsupported"", but the text says nonwoven carrier: exclude.",
+Scapa,4472,Polyester grid carrier: separate category.,https://scapaindustrial.com/wp-content/uploads/2025/04/scapa-double-sided-products-guide-en.pdf
+LINTEC,"TL-85S, TL-430S-06, TL-450S-16, TL-4100S-50",All have a polyester film carrier: exclude. No carrierless grade found.,https://lintec-global.com/products/industry/industrial_use_adhesive_tapes
+Sekisui,(none),No source for a carrierless grade found.,
+Lohmann,DuploCOLL 330,Polyester film carrier: exclude.,
+Lohmann,DuploCOLL 74 / 78 / 746 TC,"Thermal transfer tapes, already published.",
